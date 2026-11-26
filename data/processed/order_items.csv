@@ -1,0 +1,1542 @@
+order_id,order_date,year_month,country,platform,seller,item_seq,qty,item_name,parent_item,is_subitem,line_price
+TR-001,2023-12-28,2023-12,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,207.0
+TR-001,2023-12-28,2023-12,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-001,2023-12-28,2023-12,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-001,2023-12-28,2023-12,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-001,2023-12-28,2023-12,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Büyük Boy),Maxi XL Menü,True,0.0
+TR-001,2023-12-28,2023-12,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola (33 cl.),Maxi XL Menü,True,0.0
+TR-001,2023-12-28,2023-12,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-001,2023-12-28,2023-12,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-001,2023-12-28,2023-12,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-001,2023-12-28,2023-12,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-001,2023-12-28,2023-12,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-002,2024-01-06,2024-01,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,207.0
+TR-002,2024-01-06,2024-01,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-002,2024-01-06,2024-01,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-002,2024-01-06,2024-01,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-002,2024-01-06,2024-01,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Büyük Boy),Maxi XL Menü,True,0.0
+TR-002,2024-01-06,2024-01,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola (33 cl.),Maxi XL Menü,True,0.0
+TR-002,2024-01-06,2024-01,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-002,2024-01-06,2024-01,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-002,2024-01-06,2024-01,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-002,2024-01-06,2024-01,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-002,2024-01-06,2024-01,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-003,2024-01-06,2024-01,TR,Yemeksepeti,McDonald's,1,1,Milkshake Çilekli (Büyük),Milkshake Çilekli (Büyük),False,55.0
+TR-003,2024-01-06,2024-01,TR,Yemeksepeti,McDonald's,2,1,Milkshake Kahveli (Orta),Milkshake Kahveli (Orta),False,50.0
+TR-003,2024-01-06,2024-01,TR,Yemeksepeti,McDonald's,3,1,McFlurry™ Bonibon,McFlurry™ Bonibon,False,50.0
+TR-003,2024-01-06,2024-01,TR,Yemeksepeti,McDonald's,4,1,McFlurry™ Böğürtlenli,McFlurry™ Böğürtlenli,False,50.0
+TR-004,2024-01-15,2024-01,TR,Yemeksepeti,Aydınlı Zurna Dürüm,1,2,Zurna Tavuk Döner Dürüm (35 cm.) (1+1),Zurna Tavuk Döner Dürüm (35 cm.) (1+1),False,230.0
+TR-004,2024-01-15,2024-01,TR,Yemeksepeti,Aydınlı Zurna Dürüm,2,1,Zurna Tavuk Döner Dürüm (35 cm.),Zurna Tavuk Döner Dürüm (35 cm.) (1+1),True,0.0
+TR-004,2024-01-15,2024-01,TR,Yemeksepeti,Aydınlı Zurna Dürüm,3,1,Zurna Tavuk Döner Dürüm (35 cm.),Zurna Tavuk Döner Dürüm (35 cm.) (1+1),True,0.0
+TR-004,2024-01-15,2024-01,TR,Yemeksepeti,Aydınlı Zurna Dürüm,4,2,Patates Kızartması,Patates Kızartması,False,70.0
+TR-005,2024-02-13,2024-02,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,222.0
+TR-005,2024-02-13,2024-02,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-005,2024-02-13,2024-02,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-005,2024-02-13,2024-02,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-005,2024-02-13,2024-02,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-005,2024-02-13,2024-02,TR,Yemeksepeti,Popeyes,6,1,Fuse Tea Şeftali (33 cl.),Maxi XL Menü,True,0.0
+TR-005,2024-02-13,2024-02,TR,Yemeksepeti,Popeyes,7,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-005,2024-02-13,2024-02,TR,Yemeksepeti,Popeyes,8,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-005,2024-02-13,2024-02,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-005,2024-02-13,2024-02,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-005,2024-02-13,2024-02,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-006,2024-02-23,2024-02,TR,Yemeksepeti,Komagene Etsiz Çiğ Köfte,1,1,Mega Doy! Menü,Mega Doy! Menü,False,185.0
+TR-006,2024-02-23,2024-02,TR,Yemeksepeti,Komagene Etsiz Çiğ Köfte,2,1,Mega Çiğ Köfte Dürüm,Mega Doy! Menü,True,0.0
+TR-006,2024-02-23,2024-02,TR,Yemeksepeti,Komagene Etsiz Çiğ Köfte,3,1,Mega Çiğ Köfte Dürüm,Mega Doy! Menü,True,0.0
+TR-006,2024-02-23,2024-02,TR,Yemeksepeti,Komagene Etsiz Çiğ Köfte,4,1,Komagene Ayran (17 cl.),Mega Doy! Menü,True,0.0
+TR-006,2024-02-23,2024-02,TR,Yemeksepeti,Komagene Etsiz Çiğ Köfte,5,1,Komagene Ayran (17 cl.),Mega Doy! Menü,True,0.0
+TR-006,2024-02-23,2024-02,TR,Yemeksepeti,Komagene Etsiz Çiğ Köfte,6,1,Promosyon İstemiyorum,Mega Doy! Menü,True,0.0
+TR-007,2024-02-24,2024-02,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,222.0
+TR-007,2024-02-24,2024-02,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-007,2024-02-24,2024-02,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-007,2024-02-24,2024-02,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-007,2024-02-24,2024-02,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-007,2024-02-24,2024-02,TR,Yemeksepeti,Popeyes,6,1,Fuse Tea Şeftali (33 cl.),Maxi XL Menü,True,0.0
+TR-007,2024-02-24,2024-02,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-007,2024-02-24,2024-02,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-007,2024-02-24,2024-02,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-007,2024-02-24,2024-02,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-007,2024-02-24,2024-02,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-008,2024-03-03,2024-03,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,222.0
+TR-008,2024-03-03,2024-03,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-008,2024-03-03,2024-03,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-008,2024-03-03,2024-03,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-008,2024-03-03,2024-03,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-008,2024-03-03,2024-03,TR,Yemeksepeti,Popeyes,6,1,Fuse Tea Şeftali (33 cl.),Maxi XL Menü,True,0.0
+TR-008,2024-03-03,2024-03,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-008,2024-03-03,2024-03,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-008,2024-03-03,2024-03,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-008,2024-03-03,2024-03,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-008,2024-03-03,2024-03,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-009,2024-03-21,2024-03,TR,Yemeksepeti,Popeyes,1,1,Maxi Smoky XL Menü,Maxi Smoky XL Menü,False,262.0
+TR-009,2024-03-21,2024-03,TR,Yemeksepeti,Popeyes,2,1,Smoky XL Sandviç,Maxi Smoky XL Menü,True,0.0
+TR-009,2024-03-21,2024-03,TR,Yemeksepeti,Popeyes,3,1,4'lü Soğan Halkası,Maxi Smoky XL Menü,True,0.0
+TR-009,2024-03-21,2024-03,TR,Yemeksepeti,Popeyes,4,1,Nuggets (3'lü),Maxi Smoky XL Menü,True,0.0
+TR-009,2024-03-21,2024-03,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi Smoky XL Menü,True,0.0
+TR-009,2024-03-21,2024-03,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola (33 cl.),Maxi Smoky XL Menü,True,0.0
+TR-009,2024-03-21,2024-03,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi Smoky XL Menü,True,0.0
+TR-009,2024-03-21,2024-03,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi Smoky XL Menü,True,0.0
+TR-009,2024-03-21,2024-03,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi Smoky XL Menü,True,0.0
+TR-009,2024-03-21,2024-03,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi Smoky XL Menü,True,0.0
+TR-009,2024-03-21,2024-03,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi Smoky XL Menü,True,0.0
+TR-009,2024-03-21,2024-03,TR,Yemeksepeti,Popeyes,12,1,Cheese Sticks (6'lı),Cheese Sticks (6'lı),False,67.0
+TR-010,2024-03-29,2024-03,TR,Yemeksepeti,McDonald's,1,1,Milkshake Çilekli (Büyük),Milkshake Çilekli (Büyük),False,55.0
+TR-010,2024-03-29,2024-03,TR,Yemeksepeti,McDonald's,2,1,McFlurry™ Böğürtlenli,McFlurry™ Böğürtlenli,False,50.0
+TR-010,2024-03-29,2024-03,TR,Yemeksepeti,McDonald's,3,1,Milkshake Kahveli (Büyük),Milkshake Kahveli (Büyük),False,55.0
+TR-010,2024-03-29,2024-03,TR,Yemeksepeti,McDonald's,4,1,McFlurry™ Bonibon,McFlurry™ Bonibon,False,50.0
+TR-010,2024-03-29,2024-03,TR,Yemeksepeti,McDonald's,5,1,Fındıklı Cookie,Fındıklı Cookie,False,60.0
+TR-011,2024-05-21,2024-05,TR,Yemeksepeti,Pizza Bulls,1,1,Pizza Kentucky (Orta),Pizza Kentucky (Orta),False,269.9
+TR-012,2024-05-26,2024-05,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,252.0
+TR-012,2024-05-26,2024-05,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-012,2024-05-26,2024-05,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-012,2024-05-26,2024-05,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-012,2024-05-26,2024-05,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-012,2024-05-26,2024-05,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola (33 cl.),Maxi XL Menü,True,0.0
+TR-012,2024-05-26,2024-05,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-012,2024-05-26,2024-05,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-012,2024-05-26,2024-05,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-012,2024-05-26,2024-05,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-012,2024-05-26,2024-05,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-013,2024-06-09,2024-06,TR,Yemeksepeti,Pizza Bulls,1,1,Pizza Kentucky (Büyük),Pizza Kentucky (Büyük),False,449.9
+TR-013,2024-06-09,2024-06,TR,Yemeksepeti,Pizza Bulls,2,1,Coca-Cola (1 L.),Coca-Cola (1 L.),False,79.9
+TR-013,2024-06-09,2024-06,TR,Yemeksepeti,Pizza Bulls,3,1,Soğan Halkası (8 Adet),Soğan Halkası (8 Adet),False,49.9
+TR-014,2024-10-05,2024-10,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,327.0
+TR-014,2024-10-05,2024-10,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-014,2024-10-05,2024-10,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-014,2024-10-05,2024-10,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-014,2024-10-05,2024-10,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Kova Boy),Maxi XL Menü,True,0.0
+TR-014,2024-10-05,2024-10,TR,Yemeksepeti,Popeyes,6,1,Fuse Tea Şeftali (1 L.),Maxi XL Menü,True,0.0
+TR-014,2024-10-05,2024-10,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-014,2024-10-05,2024-10,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-014,2024-10-05,2024-10,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-014,2024-10-05,2024-10,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-014,2024-10-05,2024-10,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-015,2024-10-15,2024-10,TR,Yemeksepeti,Burger King,1,1,Coca-Cola Fırsatı (Burger King® Coca-Cola Zero Sugar (33 cl.)),Coca-Cola Fırsatı (Burger King® Coca-Cola Zero Sugar (33 cl.)),False,257.0
+TR-015,2024-10-15,2024-10,TR,Yemeksepeti,Burger King,2,1,King Chicken®,Coca-Cola Fırsatı (Burger King® Coca-Cola Zero Sugar (33 cl.)),True,0.0
+TR-015,2024-10-15,2024-10,TR,Yemeksepeti,Burger King,3,1,Patates Kızartması (Büyük),Coca-Cola Fırsatı (Burger King® Coca-Cola Zero Sugar (33 cl.)),True,0.0
+TR-015,2024-10-15,2024-10,TR,Yemeksepeti,Burger King,4,1,Soğan Halkaları (4'lü),Coca-Cola Fırsatı (Burger King® Coca-Cola Zero Sugar (33 cl.)),True,0.0
+TR-015,2024-10-15,2024-10,TR,Yemeksepeti,Burger King,5,1,Coca-Cola Zero Sugar (33 cl.),Coca-Cola Fırsatı (Burger King® Coca-Cola Zero Sugar (33 cl.)),True,0.0
+TR-015,2024-10-15,2024-10,TR,Yemeksepeti,Burger King,6,1,Sarımsaklı Mayonez,Coca-Cola Fırsatı (Burger King® Coca-Cola Zero Sugar (33 cl.)),True,0.0
+TR-015,2024-10-15,2024-10,TR,Yemeksepeti,Burger King,7,1,Ketçap,Coca-Cola Fırsatı (Burger King® Coca-Cola Zero Sugar (33 cl.)),True,0.0
+TR-015,2024-10-15,2024-10,TR,Yemeksepeti,Burger King,8,1,BK King Nuggets® (9’lu),Coca-Cola Fırsatı (Burger King® Coca-Cola Zero Sugar (33 cl.)),True,0.0
+TR-015,2024-10-15,2024-10,TR,Yemeksepeti,Burger King,9,1,Promosyon Tatlı İstemiyorum,Coca-Cola Fırsatı (Burger King® Coca-Cola Zero Sugar (33 cl.)),True,0.0
+TR-015,2024-10-15,2024-10,TR,Yemeksepeti,Burger King,10,1,Promosyon Ekstra İçecek İstemiyorum,Coca-Cola Fırsatı (Burger King® Coca-Cola Zero Sugar (33 cl.)),True,0.0
+TR-015,2024-10-15,2024-10,TR,Yemeksepeti,Burger King,11,1,Promosyon Sos İstemiyorum,Coca-Cola Fırsatı (Burger King® Coca-Cola Zero Sugar (33 cl.)),True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,287.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,6,1,Fuse Tea Şeftali (33 cl.),Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,12,1,Maxi XL Menü,Maxi XL Menü,False,287.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,13,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,14,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,15,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,16,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,17,1,Coca-Cola Zero Sugar (33 cl.),Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,18,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,19,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,20,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,21,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-016,2024-10-20,2024-10,TR,Yemeksepeti,Popeyes,22,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-017,2024-10-21,2024-10,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,287.0
+TR-017,2024-10-21,2024-10,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-017,2024-10-21,2024-10,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-017,2024-10-21,2024-10,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-017,2024-10-21,2024-10,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-017,2024-10-21,2024-10,TR,Yemeksepeti,Popeyes,6,1,Fuse Tea Şeftali (33 cl.),Maxi XL Menü,True,0.0
+TR-017,2024-10-21,2024-10,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-017,2024-10-21,2024-10,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-017,2024-10-21,2024-10,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-017,2024-10-21,2024-10,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-017,2024-10-21,2024-10,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-018,2024-10-27,2024-10,TR,Yemeksepeti,McDonald's,1,1,Double Big Mac™ Menü,Double Big Mac™ Menü,False,445.0
+TR-018,2024-10-27,2024-10,TR,Yemeksepeti,McDonald's,2,1,Double Big Mac™,Double Big Mac™ Menü,True,0.0
+TR-018,2024-10-27,2024-10,TR,Yemeksepeti,McDonald's,3,1,Büyük,Double Big Mac™ Menü,True,0.0
+TR-018,2024-10-27,2024-10,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Double Big Mac™ Menü,True,0.0
+TR-018,2024-10-27,2024-10,TR,Yemeksepeti,McDonald's,5,1,Ketçap,Double Big Mac™ Menü,True,0.0
+TR-018,2024-10-27,2024-10,TR,Yemeksepeti,McDonald's,6,1,Promosyon Ballı Hardal Sos,Double Big Mac™ Menü,True,0.0
+TR-018,2024-10-27,2024-10,TR,Yemeksepeti,McDonald's,7,1,No,Double Big Mac™ Menü,True,0.0
+TR-018,2024-10-27,2024-10,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 6 Parça,Double Big Mac™ Menü,True,0.0
+TR-018,2024-10-27,2024-10,TR,Yemeksepeti,McDonald's,9,1,Barbekü Sos,Barbekü Sos,False,5.0
+TR-019,2024-11-01,2024-11,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,302.0
+TR-019,2024-11-01,2024-11,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-019,2024-11-01,2024-11,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-019,2024-11-01,2024-11,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-019,2024-11-01,2024-11,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-019,2024-11-01,2024-11,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola (33 cl.),Maxi XL Menü,True,0.0
+TR-019,2024-11-01,2024-11,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-019,2024-11-01,2024-11,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-019,2024-11-01,2024-11,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-019,2024-11-01,2024-11,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-019,2024-11-01,2024-11,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-020,2024-11-09,2024-11,TR,Yemeksepeti,McDonald's,1,1,Double Big Mac™ Menü,Double Big Mac™ Menü,False,482.0
+TR-020,2024-11-09,2024-11,TR,Yemeksepeti,McDonald's,2,1,Double Big Mac™,Double Big Mac™ Menü,True,0.0
+TR-020,2024-11-09,2024-11,TR,Yemeksepeti,McDonald's,3,1,Büyük,Double Big Mac™ Menü,True,0.0
+TR-020,2024-11-09,2024-11,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Double Big Mac™ Menü,True,0.0
+TR-020,2024-11-09,2024-11,TR,Yemeksepeti,McDonald's,5,1,Ketçap,Double Big Mac™ Menü,True,0.0
+TR-020,2024-11-09,2024-11,TR,Yemeksepeti,McDonald's,6,1,No,Double Big Mac™ Menü,True,0.0
+TR-020,2024-11-09,2024-11,TR,Yemeksepeti,McDonald's,7,1,No,Double Big Mac™ Menü,True,0.0
+TR-020,2024-11-09,2024-11,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 9 Parça,Double Big Mac™ Menü,True,0.0
+TR-020,2024-11-09,2024-11,TR,Yemeksepeti,McDonald's,9,1,Buffalo Sos,Buffalo Sos,False,5.0
+TR-021,2024-11-14,2024-11,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,332.0
+TR-021,2024-11-14,2024-11,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-021,2024-11-14,2024-11,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-021,2024-11-14,2024-11,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-021,2024-11-14,2024-11,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-021,2024-11-14,2024-11,TR,Yemeksepeti,Popeyes,6,1,Fuse Tea Şeftali (33 cl.),Maxi XL Menü,True,0.0
+TR-021,2024-11-14,2024-11,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-021,2024-11-14,2024-11,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-021,2024-11-14,2024-11,TR,Yemeksepeti,Popeyes,9,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-021,2024-11-14,2024-11,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-021,2024-11-14,2024-11,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-021,2024-11-14,2024-11,TR,Yemeksepeti,Popeyes,12,1,Biscuit,Biscuit,False,15.0
+TR-021,2024-11-14,2024-11,TR,Yemeksepeti,Popeyes,13,1,Buffalo Sos,Buffalo Sos,False,6.0
+TR-022,2024-11-18,2024-11,TR,Yemeksepeti,McDonald's,1,1,Double Big Mac™ Menü,Double Big Mac™ Menü,False,460.0
+TR-022,2024-11-18,2024-11,TR,Yemeksepeti,McDonald's,2,1,Double Big Mac™,Double Big Mac™ Menü,True,0.0
+TR-022,2024-11-18,2024-11,TR,Yemeksepeti,McDonald's,3,1,Büyük,Double Big Mac™ Menü,True,0.0
+TR-022,2024-11-18,2024-11,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Double Big Mac™ Menü,True,0.0
+TR-022,2024-11-18,2024-11,TR,Yemeksepeti,McDonald's,5,1,Ketçap,Double Big Mac™ Menü,True,0.0
+TR-022,2024-11-18,2024-11,TR,Yemeksepeti,McDonald's,6,1,No,Double Big Mac™ Menü,True,0.0
+TR-022,2024-11-18,2024-11,TR,Yemeksepeti,McDonald's,7,1,No,Double Big Mac™ Menü,True,0.0
+TR-022,2024-11-18,2024-11,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 9 Parça,Double Big Mac™ Menü,True,0.0
+TR-022,2024-11-18,2024-11,TR,Yemeksepeti,McDonald's,9,1,Buffalo Sos,Buffalo Sos,False,5.0
+TR-023,2024-11-23,2024-11,TR,Yemeksepeti,Burger King,1,1,Tavuklu Barbekü Brioche® Menü,Tavuklu Barbekü Brioche® Menü,False,302.0
+TR-023,2024-11-23,2024-11,TR,Yemeksepeti,Burger King,2,1,Tavuklu Barbekü Brioche®,Tavuklu Barbekü Brioche® Menü,True,0.0
+TR-023,2024-11-23,2024-11,TR,Yemeksepeti,Burger King,3,1,Patates Kızartması (Büyük),Tavuklu Barbekü Brioche® Menü,True,0.0
+TR-023,2024-11-23,2024-11,TR,Yemeksepeti,Burger King,4,1,Coca-Cola (33 cl.),Tavuklu Barbekü Brioche® Menü,True,0.0
+TR-023,2024-11-23,2024-11,TR,Yemeksepeti,Burger King,5,1,Sarımsaklı Mayonez,Tavuklu Barbekü Brioche® Menü,True,0.0
+TR-023,2024-11-23,2024-11,TR,Yemeksepeti,Burger King,6,1,Ketçap,Tavuklu Barbekü Brioche® Menü,True,0.0
+TR-023,2024-11-23,2024-11,TR,Yemeksepeti,Burger King,7,1,BK King Nuggets® (9’lu),Tavuklu Barbekü Brioche® Menü,True,0.0
+TR-023,2024-11-23,2024-11,TR,Yemeksepeti,Burger King,8,1,Promosyon Tatlı İstemiyorum,Tavuklu Barbekü Brioche® Menü,True,0.0
+TR-024,2024-11-28,2024-11,TR,Yemeksepeti,Domino's Pizza,1,1,Büyük Boy Pizza + Tavuk + X-Large Sos + Litrelik İçecek,Büyük Boy Pizza + Tavuk + X-Large Sos + Litrelik İçecek,False,535.0
+TR-024,2024-11-28,2024-11,TR,Yemeksepeti,Domino's Pizza,2,1,Büyük Boy Pizza,Büyük Boy Pizza + Tavuk + X-Large Sos + Litrelik İçecek,True,0.0
+TR-024,2024-11-28,2024-11,TR,Yemeksepeti,Domino's Pizza,3,1,20'li Çıtır Tavuk Topları,Büyük Boy Pizza + Tavuk + X-Large Sos + Litrelik İçecek,True,0.0
+TR-024,2024-11-28,2024-11,TR,Yemeksepeti,Domino's Pizza,4,1,X-Large Chipotle Sos (80 gr.),Büyük Boy Pizza + Tavuk + X-Large Sos + Litrelik İçecek,True,0.0
+TR-024,2024-11-28,2024-11,TR,Yemeksepeti,Domino's Pizza,5,1,Coca-Cola (1 L.),Büyük Boy Pizza + Tavuk + X-Large Sos + Litrelik İçecek,True,0.0
+TR-024,2024-11-28,2024-11,TR,Yemeksepeti,Domino's Pizza,6,1,Promosyon İstemiyorum,Büyük Boy Pizza + Tavuk + X-Large Sos + Litrelik İçecek,True,0.0
+TR-024,2024-11-28,2024-11,TR,Yemeksepeti,Domino's Pizza,7,1,Promosyon İçecek İstemiyorum,Büyük Boy Pizza + Tavuk + X-Large Sos + Litrelik İçecek,True,0.0
+TR-024,2024-11-28,2024-11,TR,Yemeksepeti,Domino's Pizza,8,1,Promosyon Tatlı İstemiyorum,Büyük Boy Pizza + Tavuk + X-Large Sos + Litrelik İçecek,True,0.0
+TR-024,2024-11-28,2024-11,TR,Yemeksepeti,Domino's Pizza,9,1,Promosyon Sos İstemiyorum,Büyük Boy Pizza + Tavuk + X-Large Sos + Litrelik İçecek,True,0.0
+TR-025,2024-12-01,2024-12,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,302.0
+TR-025,2024-12-01,2024-12,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-025,2024-12-01,2024-12,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-025,2024-12-01,2024-12,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-025,2024-12-01,2024-12,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-025,2024-12-01,2024-12,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola Zero Sugar (33 cl.),Maxi XL Menü,True,0.0
+TR-025,2024-12-01,2024-12,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-025,2024-12-01,2024-12,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-025,2024-12-01,2024-12,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-025,2024-12-01,2024-12,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-025,2024-12-01,2024-12,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-025,2024-12-01,2024-12,TR,Yemeksepeti,Popeyes,12,1,Cheese Sticks (6'lı),Cheese Sticks (6'lı),False,82.0
+TR-026,2024-12-02,2024-12,TR,Yemeksepeti,McDonald's,1,1,Double McChicken Menü,Double McChicken Menü,False,395.0
+TR-026,2024-12-02,2024-12,TR,Yemeksepeti,McDonald's,2,1,Double McChicken,Double McChicken Menü,True,0.0
+TR-026,2024-12-02,2024-12,TR,Yemeksepeti,McDonald's,3,1,Büyük,Double McChicken Menü,True,0.0
+TR-026,2024-12-02,2024-12,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Double McChicken Menü,True,0.0
+TR-026,2024-12-02,2024-12,TR,Yemeksepeti,McDonald's,5,1,Ketçap,Double McChicken Menü,True,0.0
+TR-026,2024-12-02,2024-12,TR,Yemeksepeti,McDonald's,6,1,No,Double McChicken Menü,True,0.0
+TR-026,2024-12-02,2024-12,TR,Yemeksepeti,McDonald's,7,1,No,Double McChicken Menü,True,0.0
+TR-026,2024-12-02,2024-12,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 9 Parça,Double McChicken Menü,True,0.0
+TR-026,2024-12-02,2024-12,TR,Yemeksepeti,McDonald's,9,1,Buffalo Sos,Buffalo Sos,False,7.0
+TR-027,2024-12-04,2024-12,TR,Yemeksepeti,Pizza Bulls,1,1,Pizza Kentucky (Büyük),Pizza Kentucky (Büyük),False,439.9
+TR-027,2024-12-04,2024-12,TR,Yemeksepeti,Pizza Bulls,2,1,Coca-Cola (1 L.),Coca-Cola (1 L.),False,89.9
+TR-028,2024-12-06,2024-12,TR,Yemeksepeti,McDonald's,1,1,Double Big Mac™ Menü,Double Big Mac™ Menü,False,470.0
+TR-028,2024-12-06,2024-12,TR,Yemeksepeti,McDonald's,2,1,Double Big Mac™,Double Big Mac™ Menü,True,0.0
+TR-028,2024-12-06,2024-12,TR,Yemeksepeti,McDonald's,3,1,Büyük,Double Big Mac™ Menü,True,0.0
+TR-028,2024-12-06,2024-12,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Double Big Mac™ Menü,True,0.0
+TR-028,2024-12-06,2024-12,TR,Yemeksepeti,McDonald's,5,1,Ketçap,Double Big Mac™ Menü,True,0.0
+TR-028,2024-12-06,2024-12,TR,Yemeksepeti,McDonald's,6,1,No,Double Big Mac™ Menü,True,0.0
+TR-028,2024-12-06,2024-12,TR,Yemeksepeti,McDonald's,7,1,No,Double Big Mac™ Menü,True,0.0
+TR-028,2024-12-06,2024-12,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 9 Parça,Double Big Mac™ Menü,True,0.0
+TR-028,2024-12-06,2024-12,TR,Yemeksepeti,McDonald's,9,1,Buffalo Sos,Buffalo Sos,False,7.0
+TR-029,2024-12-07,2024-12,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,332.0
+TR-029,2024-12-07,2024-12,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-029,2024-12-07,2024-12,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-029,2024-12-07,2024-12,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-029,2024-12-07,2024-12,TR,Yemeksepeti,Popeyes,5,1,Cage Fries Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-029,2024-12-07,2024-12,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola Zero Sugar (33 cl.),Maxi XL Menü,True,0.0
+TR-029,2024-12-07,2024-12,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-029,2024-12-07,2024-12,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-029,2024-12-07,2024-12,TR,Yemeksepeti,Popeyes,9,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-029,2024-12-07,2024-12,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-029,2024-12-07,2024-12,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-030,2024-12-08,2024-12,TR,Yemeksepeti,Chinese & Sushi Express,1,2,82. Dana Etli Erişte,82. Dana Etli Erişte,False,784.0
+TR-030,2024-12-08,2024-12,TR,Yemeksepeti,Chinese & Sushi Express,2,1,Çin Acı Sos / Chinese Hot Sauce,Çin Acı Sos / Chinese Hot Sauce,False,9.0
+TR-030,2024-12-08,2024-12,TR,Yemeksepeti,Chinese & Sushi Express,3,2,Tatlı Ekşi Sos / Sweet Sour Sauce,Tatlı Ekşi Sos / Sweet Sour Sauce,False,18.0
+TR-030,2024-12-08,2024-12,TR,Yemeksepeti,Chinese & Sushi Express,4,1,Teriyaki Sos,Teriyaki Sos,False,9.0
+TR-030,2024-12-08,2024-12,TR,Yemeksepeti,Chinese & Sushi Express,5,1,81. Tavuklu Erişte,81. Tavuklu Erişte,False,346.0
+TR-031,2024-12-10,2024-12,TR,Yemeksepeti,McDonald's,1,1,Double Quarter Pounder Menü,Double Quarter Pounder Menü,False,420.0
+TR-031,2024-12-10,2024-12,TR,Yemeksepeti,McDonald's,2,1,Double Quarter Pounder,Double Quarter Pounder Menü,True,0.0
+TR-031,2024-12-10,2024-12,TR,Yemeksepeti,McDonald's,3,1,Orta,Double Quarter Pounder Menü,True,0.0
+TR-031,2024-12-10,2024-12,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Double Quarter Pounder Menü,True,0.0
+TR-031,2024-12-10,2024-12,TR,Yemeksepeti,McDonald's,5,1,Ketçap,Double Quarter Pounder Menü,True,0.0
+TR-031,2024-12-10,2024-12,TR,Yemeksepeti,McDonald's,6,1,No,Double Quarter Pounder Menü,True,0.0
+TR-031,2024-12-10,2024-12,TR,Yemeksepeti,McDonald's,7,1,No,Double Quarter Pounder Menü,True,0.0
+TR-031,2024-12-10,2024-12,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 6 Parça,Double Quarter Pounder Menü,True,0.0
+TR-032,2024-12-12,2024-12,TR,Yemeksepeti,McDonald's,1,1,Double Big Mac™ Menü,Double Big Mac™ Menü,False,497.0
+TR-032,2024-12-12,2024-12,TR,Yemeksepeti,McDonald's,2,1,Double Big Mac™,Double Big Mac™ Menü,True,0.0
+TR-032,2024-12-12,2024-12,TR,Yemeksepeti,McDonald's,3,1,Büyük,Double Big Mac™ Menü,True,0.0
+TR-032,2024-12-12,2024-12,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Double Big Mac™ Menü,True,0.0
+TR-032,2024-12-12,2024-12,TR,Yemeksepeti,McDonald's,5,1,Ketçap,Double Big Mac™ Menü,True,0.0
+TR-032,2024-12-12,2024-12,TR,Yemeksepeti,McDonald's,6,1,No,Double Big Mac™ Menü,True,0.0
+TR-032,2024-12-12,2024-12,TR,Yemeksepeti,McDonald's,7,1,No,Double Big Mac™ Menü,True,0.0
+TR-032,2024-12-12,2024-12,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 9 Parça,Double Big Mac™ Menü,True,0.0
+TR-032,2024-12-12,2024-12,TR,Yemeksepeti,McDonald's,9,1,Buffalo Sos,Buffalo Sos,False,7.0
+TR-033,2024-12-13,2024-12,TR,Yemeksepeti,Domino's Pizza,1,1,Large Size Pizza Chicken X-Large Sauce Liter Drink,Large Size Pizza Chicken X-Large Sauce Liter Drink,False,545.0
+TR-033,2024-12-13,2024-12,TR,Yemeksepeti,Domino's Pizza,2,1,XL Boy Pizza,Large Size Pizza Chicken X-Large Sauce Liter Drink,True,0.0
+TR-033,2024-12-13,2024-12,TR,Yemeksepeti,Domino's Pizza,3,1,30'lu Çıtır Tavuk Topları,Large Size Pizza Chicken X-Large Sauce Liter Drink,True,0.0
+TR-033,2024-12-13,2024-12,TR,Yemeksepeti,Domino's Pizza,4,1,X-Large Chipotle Sos (80 gr.),Large Size Pizza Chicken X-Large Sauce Liter Drink,True,0.0
+TR-033,2024-12-13,2024-12,TR,Yemeksepeti,Domino's Pizza,5,1,Coca-Cola (1 L.),Large Size Pizza Chicken X-Large Sauce Liter Drink,True,0.0
+TR-033,2024-12-13,2024-12,TR,Yemeksepeti,Domino's Pizza,6,1,Promosyon İstemiyorum,Large Size Pizza Chicken X-Large Sauce Liter Drink,True,0.0
+TR-033,2024-12-13,2024-12,TR,Yemeksepeti,Domino's Pizza,7,1,Promosyon İçecek İstemiyorum,Large Size Pizza Chicken X-Large Sauce Liter Drink,True,0.0
+TR-033,2024-12-13,2024-12,TR,Yemeksepeti,Domino's Pizza,8,1,Promosyon Tatlı İstemiyorum,Large Size Pizza Chicken X-Large Sauce Liter Drink,True,0.0
+TR-033,2024-12-13,2024-12,TR,Yemeksepeti,Domino's Pizza,9,1,Promosyon Sos İstemiyorum,Large Size Pizza Chicken X-Large Sauce Liter Drink,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,312.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,5,1,Cage Fries Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,6,1,Fuse Tea Şeftali (33 cl.),Maxi XL Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,12,1,Ekonomix Menü,Ekonomix Menü,False,260.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,13,1,Popeyes® XL Sandviç,Ekonomix Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,14,1,Tavukburger®,Ekonomix Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,15,1,Patates Kızartması (Orta Boy),Ekonomix Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,16,1,Fanta (1 L.),Ekonomix Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,17,1,Mayonez,Ekonomix Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,18,1,Mayonez,Ekonomix Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,19,1,Promosyon İstemiyorum,Ekonomix Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,20,1,Promosyon Tatlı İstemiyorum,Ekonomix Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,21,1,Promosyon Ekstra İçecek İstemiyorum,Ekonomix Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,22,1,Ekonomix Menü,Ekonomix Menü,False,290.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,23,1,Popeyes® XL Sandviç,Ekonomix Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,24,1,Popeyes® XL Sandviç,Ekonomix Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,25,1,Patates Kızartması (Orta Boy),Ekonomix Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,26,1,Fanta (1 L.),Ekonomix Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,27,1,Mayonez,Ekonomix Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,28,1,Sarımsaklı Mayonez,Ekonomix Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,29,1,Promosyon İstemiyorum,Ekonomix Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,30,1,Promosyon Tatlı İstemiyorum,Ekonomix Menü,True,0.0
+TR-034,2024-12-17,2024-12,TR,Yemeksepeti,Popeyes,31,1,Promosyon Ekstra İçecek İstemiyorum,Ekonomix Menü,True,0.0
+TR-035,2024-12-22,2024-12,TR,Yemeksepeti,Popeyes,1,1,4 Kişilik Parça Tavuk Kova Menü,4 Kişilik Parça Tavuk Kova Menü,False,685.0
+TR-035,2024-12-22,2024-12,TR,Yemeksepeti,Popeyes,2,1,8 Parça Tavuk,4 Kişilik Parça Tavuk Kova Menü,True,0.0
+TR-035,2024-12-22,2024-12,TR,Yemeksepeti,Popeyes,3,1,Patates Kızartması (Kova Boy),4 Kişilik Parça Tavuk Kova Menü,True,0.0
+TR-035,2024-12-22,2024-12,TR,Yemeksepeti,Popeyes,4,1,Coca-Cola Zero Sugar (1 L.),4 Kişilik Parça Tavuk Kova Menü,True,0.0
+TR-035,2024-12-22,2024-12,TR,Yemeksepeti,Popeyes,5,1,Sarımsaklı Mayonez,4 Kişilik Parça Tavuk Kova Menü,True,0.0
+TR-035,2024-12-22,2024-12,TR,Yemeksepeti,Popeyes,6,1,Chipotle Sos,4 Kişilik Parça Tavuk Kova Menü,True,0.0
+TR-035,2024-12-22,2024-12,TR,Yemeksepeti,Popeyes,7,1,Chipotle Sos,4 Kişilik Parça Tavuk Kova Menü,True,0.0
+TR-035,2024-12-22,2024-12,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,4 Kişilik Parça Tavuk Kova Menü,True,0.0
+TR-035,2024-12-22,2024-12,TR,Yemeksepeti,Popeyes,9,1,2'li Acılı Kanat,4 Kişilik Parça Tavuk Kova Menü,True,0.0
+TR-035,2024-12-22,2024-12,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,4 Kişilik Parça Tavuk Kova Menü,True,0.0
+TR-035,2024-12-22,2024-12,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,4 Kişilik Parça Tavuk Kova Menü,True,0.0
+TR-035,2024-12-22,2024-12,TR,Yemeksepeti,Popeyes,12,2,Blackened Ranch Sos,Blackened Ranch Sos,False,12.0
+TR-036,2024-12-24,2024-12,TR,Yemeksepeti,Pizza Bulls,1,1,Pizza Kentucky (Büyük),Pizza Kentucky (Büyük),False,459.9
+TR-036,2024-12-24,2024-12,TR,Yemeksepeti,Pizza Bulls,2,1,Coca-Cola (1 L.),Coca-Cola (1 L.),False,89.9
+TR-037,2024-12-25,2024-12,TR,Yemeksepeti,Popeyes,1,2,Maxi XL Menü,Maxi XL Menü,False,624.0
+TR-037,2024-12-25,2024-12,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-037,2024-12-25,2024-12,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-037,2024-12-25,2024-12,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-037,2024-12-25,2024-12,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-037,2024-12-25,2024-12,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola Zero Sugar (33 cl.),Maxi XL Menü,True,0.0
+TR-037,2024-12-25,2024-12,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-037,2024-12-25,2024-12,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-037,2024-12-25,2024-12,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-037,2024-12-25,2024-12,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-037,2024-12-25,2024-12,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-038,2024-12-27,2024-12,TR,Yemeksepeti,Domino's Pizza,1,1,3 Orta Boy Pizza + Tavuk + Patates + Litrelik İçecek,3 Orta Boy Pizza + Tavuk + Patates + Litrelik İçecek,False,840.0
+TR-038,2024-12-27,2024-12,TR,Yemeksepeti,Domino's Pizza,2,1,Orta Boy Pizza,3 Orta Boy Pizza + Tavuk + Patates + Litrelik İçecek,True,0.0
+TR-038,2024-12-27,2024-12,TR,Yemeksepeti,Domino's Pizza,3,1,Orta Boy Pizza,3 Orta Boy Pizza + Tavuk + Patates + Litrelik İçecek,True,0.0
+TR-038,2024-12-27,2024-12,TR,Yemeksepeti,Domino's Pizza,4,1,Büyük Boy Pizza,3 Orta Boy Pizza + Tavuk + Patates + Litrelik İçecek,True,0.0
+TR-038,2024-12-27,2024-12,TR,Yemeksepeti,Domino's Pizza,5,1,10'lu Çıtır Tavuk Topları,3 Orta Boy Pizza + Tavuk + Patates + Litrelik İçecek,True,0.0
+TR-038,2024-12-27,2024-12,TR,Yemeksepeti,Domino's Pizza,6,1,Orta Boy Patates,3 Orta Boy Pizza + Tavuk + Patates + Litrelik İçecek,True,0.0
+TR-038,2024-12-27,2024-12,TR,Yemeksepeti,Domino's Pizza,7,1,Coca-Cola Zero Sugar (1 L.),3 Orta Boy Pizza + Tavuk + Patates + Litrelik İçecek,True,0.0
+TR-038,2024-12-27,2024-12,TR,Yemeksepeti,Domino's Pizza,8,1,Promosyon İstemiyorum,3 Orta Boy Pizza + Tavuk + Patates + Litrelik İçecek,True,0.0
+TR-038,2024-12-27,2024-12,TR,Yemeksepeti,Domino's Pizza,9,1,Promosyon İçecek İstemiyorum,3 Orta Boy Pizza + Tavuk + Patates + Litrelik İçecek,True,0.0
+TR-038,2024-12-27,2024-12,TR,Yemeksepeti,Domino's Pizza,10,1,Promosyon Tatlı İstemiyorum,3 Orta Boy Pizza + Tavuk + Patates + Litrelik İçecek,True,0.0
+TR-038,2024-12-27,2024-12,TR,Yemeksepeti,Domino's Pizza,11,1,Promosyon Sos İstemiyorum,3 Orta Boy Pizza + Tavuk + Patates + Litrelik İçecek,True,0.0
+TR-039,2024-12-27,2024-12,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,362.0
+TR-039,2024-12-27,2024-12,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-039,2024-12-27,2024-12,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-039,2024-12-27,2024-12,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-039,2024-12-27,2024-12,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-039,2024-12-27,2024-12,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola (33 cl.),Maxi XL Menü,True,0.0
+TR-039,2024-12-27,2024-12,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-039,2024-12-27,2024-12,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-039,2024-12-27,2024-12,TR,Yemeksepeti,Popeyes,9,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-039,2024-12-27,2024-12,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-039,2024-12-27,2024-12,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-040,2024-12-28,2024-12,TR,Yemeksepeti,Domino's Pizza,1,1,2 Adet Orta Boy Pizza,2 Adet Orta Boy Pizza,False,498.0
+TR-040,2024-12-28,2024-12,TR,Yemeksepeti,Domino's Pizza,2,1,Orta Boy Pizza,2 Adet Orta Boy Pizza,True,0.0
+TR-040,2024-12-28,2024-12,TR,Yemeksepeti,Domino's Pizza,3,1,Büyük Boy Pizza,2 Adet Orta Boy Pizza,True,0.0
+TR-040,2024-12-28,2024-12,TR,Yemeksepeti,Domino's Pizza,4,1,Promosyon İstemiyorum,2 Adet Orta Boy Pizza,True,0.0
+TR-040,2024-12-28,2024-12,TR,Yemeksepeti,Domino's Pizza,5,1,Promosyon İçecek İstemiyorum,2 Adet Orta Boy Pizza,True,0.0
+TR-040,2024-12-28,2024-12,TR,Yemeksepeti,Domino's Pizza,6,1,Promosyon Tatlı İstemiyorum,2 Adet Orta Boy Pizza,True,0.0
+TR-040,2024-12-28,2024-12,TR,Yemeksepeti,Domino's Pizza,7,1,Promosyon Sos İstemiyorum,2 Adet Orta Boy Pizza,True,0.0
+TR-040,2024-12-28,2024-12,TR,Yemeksepeti,Domino's Pizza,8,1,Coca-Cola (1 L.),Coca-Cola (1 L.),False,95.0
+TR-041,2025-01-02,2025-01,TR,Yemeksepeti,Domino's Pizza,1,1,Coca-Cola Fırsatı (Pizza X-Large),Coca-Cola Fırsatı (Pizza X-Large),False,390.0
+TR-041,2025-01-02,2025-01,TR,Yemeksepeti,Domino's Pizza,2,1,Ballı Hardallı Tavuklu Pizza (XL),Coca-Cola Fırsatı (Pizza X-Large),True,0.0
+TR-041,2025-01-02,2025-01,TR,Yemeksepeti,Domino's Pizza,3,1,Coca-Cola (1 L.),Coca-Cola Fırsatı (Pizza X-Large),True,0.0
+TR-041,2025-01-02,2025-01,TR,Yemeksepeti,Domino's Pizza,4,1,Promosyon İstemiyorum,Coca-Cola Fırsatı (Pizza X-Large),True,0.0
+TR-041,2025-01-02,2025-01,TR,Yemeksepeti,Domino's Pizza,5,1,Promosyon İçecek İstemiyorum,Coca-Cola Fırsatı (Pizza X-Large),True,0.0
+TR-041,2025-01-02,2025-01,TR,Yemeksepeti,Domino's Pizza,6,1,Promosyon Tatlı İstemiyorum,Coca-Cola Fırsatı (Pizza X-Large),True,0.0
+TR-041,2025-01-02,2025-01,TR,Yemeksepeti,Domino's Pizza,7,1,Promosyon Sos İstemiyorum,Coca-Cola Fırsatı (Pizza X-Large),True,0.0
+TR-042,2025-01-03,2025-01,TR,Yemeksepeti,McDonald's,1,1,Double Big Mac™ Menü,Double Big Mac™ Menü,False,475.0
+TR-042,2025-01-03,2025-01,TR,Yemeksepeti,McDonald's,2,1,Double Big Mac™,Double Big Mac™ Menü,True,0.0
+TR-042,2025-01-03,2025-01,TR,Yemeksepeti,McDonald's,3,1,Büyük,Double Big Mac™ Menü,True,0.0
+TR-042,2025-01-03,2025-01,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Double Big Mac™ Menü,True,0.0
+TR-042,2025-01-03,2025-01,TR,Yemeksepeti,McDonald's,5,1,Ketçap,Double Big Mac™ Menü,True,0.0
+TR-042,2025-01-03,2025-01,TR,Yemeksepeti,McDonald's,6,1,No,Double Big Mac™ Menü,True,0.0
+TR-042,2025-01-03,2025-01,TR,Yemeksepeti,McDonald's,7,1,No,Double Big Mac™ Menü,True,0.0
+TR-042,2025-01-03,2025-01,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 9 Parça,Double Big Mac™ Menü,True,0.0
+TR-042,2025-01-03,2025-01,TR,Yemeksepeti,McDonald's,9,1,Buffalo Sos,Buffalo Sos,False,7.0
+TR-043,2025-01-04,2025-01,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,372.0
+TR-043,2025-01-04,2025-01,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-043,2025-01-04,2025-01,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-043,2025-01-04,2025-01,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-043,2025-01-04,2025-01,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-043,2025-01-04,2025-01,TR,Yemeksepeti,Popeyes,6,1,Fuse Tea Şeftali (1 L.),Maxi XL Menü,True,0.0
+TR-043,2025-01-04,2025-01,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-043,2025-01-04,2025-01,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-043,2025-01-04,2025-01,TR,Yemeksepeti,Popeyes,9,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-043,2025-01-04,2025-01,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-043,2025-01-04,2025-01,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-044,2025-01-04,2025-01,TR,Yemeksepeti,Domino's Pizza,1,1,Coca-Cola Fırsatı (Pizza X-Large),Coca-Cola Fırsatı (Pizza X-Large),False,390.0
+TR-044,2025-01-04,2025-01,TR,Yemeksepeti,Domino's Pizza,2,1,Tavuklu Pizza (XL),Coca-Cola Fırsatı (Pizza X-Large),True,0.0
+TR-044,2025-01-04,2025-01,TR,Yemeksepeti,Domino's Pizza,3,1,Fanta (1 L.),Coca-Cola Fırsatı (Pizza X-Large),True,0.0
+TR-044,2025-01-04,2025-01,TR,Yemeksepeti,Domino's Pizza,4,1,Promosyon İstemiyorum,Coca-Cola Fırsatı (Pizza X-Large),True,0.0
+TR-044,2025-01-04,2025-01,TR,Yemeksepeti,Domino's Pizza,5,1,Promosyon İçecek İstemiyorum,Coca-Cola Fırsatı (Pizza X-Large),True,0.0
+TR-044,2025-01-04,2025-01,TR,Yemeksepeti,Domino's Pizza,6,1,Promosyon Tatlı İstemiyorum,Coca-Cola Fırsatı (Pizza X-Large),True,0.0
+TR-044,2025-01-04,2025-01,TR,Yemeksepeti,Domino's Pizza,7,1,Promosyon Sos İstemiyorum,Coca-Cola Fırsatı (Pizza X-Large),True,0.0
+TR-045,2025-01-05,2025-01,TR,Yemeksepeti,Burger King,1,1,Papara Menü,Papara Menü,False,367.0
+TR-045,2025-01-05,2025-01,TR,Yemeksepeti,Burger King,2,1,Texas Smokehouse Burger®,Papara Menü,True,0.0
+TR-045,2025-01-05,2025-01,TR,Yemeksepeti,Burger King,3,1,Tırtıklı Patates Kızartması (King),Papara Menü,True,0.0
+TR-045,2025-01-05,2025-01,TR,Yemeksepeti,Burger King,4,1,Coca-Cola Zero Sugar (33 cl.),Papara Menü,True,0.0
+TR-045,2025-01-05,2025-01,TR,Yemeksepeti,Burger King,5,1,Soğan Halkaları (6'lı),Papara Menü,True,0.0
+TR-045,2025-01-05,2025-01,TR,Yemeksepeti,Burger King,6,1,Sarımsaklı Mayonez,Papara Menü,True,0.0
+TR-045,2025-01-05,2025-01,TR,Yemeksepeti,Burger King,7,1,Ketçap,Papara Menü,True,0.0
+TR-045,2025-01-05,2025-01,TR,Yemeksepeti,Burger King,8,1,BK King Nuggets® (9’lu),Papara Menü,True,0.0
+TR-045,2025-01-05,2025-01,TR,Yemeksepeti,Burger King,9,1,Promosyon Tatlı İstemiyorum,Papara Menü,True,0.0
+TR-045,2025-01-05,2025-01,TR,Yemeksepeti,Burger King,10,1,Promosyon Ekstra İçecek İstemiyorum,Papara Menü,True,0.0
+TR-045,2025-01-05,2025-01,TR,Yemeksepeti,Burger King,11,1,Promosyon Sos İstemiyorum,Papara Menü,True,0.0
+TR-045,2025-01-05,2025-01,TR,Yemeksepeti,Burger King,12,1,Büyük Boy Çilekli Milkshake,Büyük Boy Çilekli Milkshake,False,70.0
+TR-045,2025-01-05,2025-01,TR,Yemeksepeti,Burger King,13,1,Chicken Tenders® (6’lı),Chicken Tenders® (6’lı),False,75.0
+TR-046,2025-01-07,2025-01,TR,Yemeksepeti,Pizza Bulls,1,1,Pizza Kentucky (Büyük),Pizza Kentucky (Büyük),False,459.9
+TR-047,2025-01-08,2025-01,TR,Yemeksepeti,Burger King,1,1,Double Big King® Menü,Double Big King® Menü,False,447.0
+TR-047,2025-01-08,2025-01,TR,Yemeksepeti,Burger King,2,1,Double Big King®,Double Big King® Menü,True,0.0
+TR-047,2025-01-08,2025-01,TR,Yemeksepeti,Burger King,3,1,Patates Kızartması (Büyük),Double Big King® Menü,True,0.0
+TR-047,2025-01-08,2025-01,TR,Yemeksepeti,Burger King,4,1,Sprite (33 cl.),Double Big King® Menü,True,0.0
+TR-047,2025-01-08,2025-01,TR,Yemeksepeti,Burger King,5,1,Sarımsaklı Mayonez,Double Big King® Menü,True,0.0
+TR-047,2025-01-08,2025-01,TR,Yemeksepeti,Burger King,6,1,Ketçap,Double Big King® Menü,True,0.0
+TR-047,2025-01-08,2025-01,TR,Yemeksepeti,Burger King,7,1,Promosyon Tatlı İstemiyorum,Double Big King® Menü,True,0.0
+TR-047,2025-01-08,2025-01,TR,Yemeksepeti,Burger King,8,1,BK King Nuggets® (9’lu),Double Big King® Menü,True,0.0
+TR-047,2025-01-08,2025-01,TR,Yemeksepeti,Burger King,9,1,Çıtır Peynir (6'lı),Çıtır Peynir (6'lı),False,85.0
+TR-048,2025-01-10,2025-01,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,372.0
+TR-048,2025-01-10,2025-01,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-048,2025-01-10,2025-01,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-048,2025-01-10,2025-01,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-048,2025-01-10,2025-01,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-048,2025-01-10,2025-01,TR,Yemeksepeti,Popeyes,6,1,Fuse Tea Şeftali (33 cl.),Maxi XL Menü,True,0.0
+TR-048,2025-01-10,2025-01,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-048,2025-01-10,2025-01,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-048,2025-01-10,2025-01,TR,Yemeksepeti,Popeyes,9,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-048,2025-01-10,2025-01,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-048,2025-01-10,2025-01,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-049,2025-01-12,2025-01,TR,Yemeksepeti,McDonald's,1,1,Double Big Mac™ Menü,Double Big Mac™ Menü,False,505.0
+TR-049,2025-01-12,2025-01,TR,Yemeksepeti,McDonald's,2,1,Double Big Mac™,Double Big Mac™ Menü,True,0.0
+TR-049,2025-01-12,2025-01,TR,Yemeksepeti,McDonald's,3,1,Büyük,Double Big Mac™ Menü,True,0.0
+TR-049,2025-01-12,2025-01,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Double Big Mac™ Menü,True,0.0
+TR-049,2025-01-12,2025-01,TR,Yemeksepeti,McDonald's,5,1,Ketçap,Double Big Mac™ Menü,True,0.0
+TR-049,2025-01-12,2025-01,TR,Yemeksepeti,McDonald's,6,1,No,Double Big Mac™ Menü,True,0.0
+TR-049,2025-01-12,2025-01,TR,Yemeksepeti,McDonald's,7,1,No,Double Big Mac™ Menü,True,0.0
+TR-049,2025-01-12,2025-01,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 9 Parça,Double Big Mac™ Menü,True,0.0
+TR-049,2025-01-12,2025-01,TR,Yemeksepeti,McDonald's,9,1,Buffalo Sos,Buffalo Sos,False,7.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,372.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola Zero Sugar (33 cl.),Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,9,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,12,1,Maxi XL Menü,Maxi XL Menü,False,322.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,13,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,14,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,15,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,16,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,17,1,Coca-Cola Zero Sugar (33 cl.),Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,18,1,Chipotle Sos,Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,19,1,Acı Sos,Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,20,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,21,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-050,2025-01-12,2025-01,TR,Yemeksepeti,Popeyes,22,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-051,2025-01-14,2025-01,TR,Yemeksepeti,McDonald's,1,1,Tavuklu Big Tasty Menü,Tavuklu Big Tasty Menü,False,465.0
+TR-051,2025-01-14,2025-01,TR,Yemeksepeti,McDonald's,2,1,Tavuklu Big Tasty,Tavuklu Big Tasty Menü,True,0.0
+TR-051,2025-01-14,2025-01,TR,Yemeksepeti,McDonald's,3,1,Büyük,Tavuklu Big Tasty Menü,True,0.0
+TR-051,2025-01-14,2025-01,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Tavuklu Big Tasty Menü,True,0.0
+TR-051,2025-01-14,2025-01,TR,Yemeksepeti,McDonald's,5,1,Ketçap,Tavuklu Big Tasty Menü,True,0.0
+TR-051,2025-01-14,2025-01,TR,Yemeksepeti,McDonald's,6,1,No,Tavuklu Big Tasty Menü,True,0.0
+TR-051,2025-01-14,2025-01,TR,Yemeksepeti,McDonald's,7,1,No,Tavuklu Big Tasty Menü,True,0.0
+TR-051,2025-01-14,2025-01,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 9 Parça,Tavuklu Big Tasty Menü,True,0.0
+TR-051,2025-01-14,2025-01,TR,Yemeksepeti,McDonald's,9,1,Buffalo Sos,Buffalo Sos,False,7.0
+TR-052,2025-02-10,2025-02,TR,Yemeksepeti,McDonald's,1,1,Double Big Mac™ Menü,Double Big Mac™ Menü,False,535.0
+TR-052,2025-02-10,2025-02,TR,Yemeksepeti,McDonald's,2,1,Double Big Mac™,Double Big Mac™ Menü,True,0.0
+TR-052,2025-02-10,2025-02,TR,Yemeksepeti,McDonald's,3,1,Büyük,Double Big Mac™ Menü,True,0.0
+TR-052,2025-02-10,2025-02,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Double Big Mac™ Menü,True,0.0
+TR-052,2025-02-10,2025-02,TR,Yemeksepeti,McDonald's,5,1,Ketçap,Double Big Mac™ Menü,True,0.0
+TR-052,2025-02-10,2025-02,TR,Yemeksepeti,McDonald's,6,1,No,Double Big Mac™ Menü,True,0.0
+TR-052,2025-02-10,2025-02,TR,Yemeksepeti,McDonald's,7,1,No,Double Big Mac™ Menü,True,0.0
+TR-052,2025-02-10,2025-02,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 9 Parça,Double Big Mac™ Menü,True,0.0
+TR-052,2025-02-10,2025-02,TR,Yemeksepeti,McDonald's,9,1,Buffalo Sos,Buffalo Sos,False,10.0
+TR-053,2025-02-13,2025-02,TR,Yemeksepeti,Domino's Pizza,1,1,Large Size Pizza Chicken X-Large Sauce Liter Drink,Large Size Pizza Chicken X-Large Sauce Liter Drink,False,610.0
+TR-053,2025-02-13,2025-02,TR,Yemeksepeti,Domino's Pizza,2,1,XL Boy Pizza,Large Size Pizza Chicken X-Large Sauce Liter Drink,True,0.0
+TR-053,2025-02-13,2025-02,TR,Yemeksepeti,Domino's Pizza,3,1,30'lu Çıtır Tavuk Topları,Large Size Pizza Chicken X-Large Sauce Liter Drink,True,0.0
+TR-053,2025-02-13,2025-02,TR,Yemeksepeti,Domino's Pizza,4,1,X-Large Chipotle Sos (80 gr.),Large Size Pizza Chicken X-Large Sauce Liter Drink,True,0.0
+TR-053,2025-02-13,2025-02,TR,Yemeksepeti,Domino's Pizza,5,1,Coca-Cola (1 L.),Large Size Pizza Chicken X-Large Sauce Liter Drink,True,0.0
+TR-053,2025-02-13,2025-02,TR,Yemeksepeti,Domino's Pizza,6,1,Promosyon İstemiyorum,Large Size Pizza Chicken X-Large Sauce Liter Drink,True,0.0
+TR-053,2025-02-13,2025-02,TR,Yemeksepeti,Domino's Pizza,7,1,Promosyon İçecek İstemiyorum,Large Size Pizza Chicken X-Large Sauce Liter Drink,True,0.0
+TR-053,2025-02-13,2025-02,TR,Yemeksepeti,Domino's Pizza,8,1,Promosyon Tatlı İstemiyorum,Large Size Pizza Chicken X-Large Sauce Liter Drink,True,0.0
+TR-053,2025-02-13,2025-02,TR,Yemeksepeti,Domino's Pizza,9,1,Promosyon Sos İstemiyorum,Large Size Pizza Chicken X-Large Sauce Liter Drink,True,0.0
+TR-054,2025-02-14,2025-02,TR,Yemeksepeti,McDonald's,1,1,Efsane İkili (Big Mac™ + McChicken™ ),Efsane İkili (Big Mac™ + McChicken™ ),False,620.0
+TR-054,2025-02-14,2025-02,TR,Yemeksepeti,McDonald's,2,1,Big Mac™,Efsane İkili (Big Mac™ + McChicken™ ),True,0.0
+TR-054,2025-02-14,2025-02,TR,Yemeksepeti,McDonald's,3,1,McChicken™,Efsane İkili (Big Mac™ + McChicken™ ),True,0.0
+TR-054,2025-02-14,2025-02,TR,Yemeksepeti,McDonald's,4,1,Patates Kızartması (Orta),Efsane İkili (Big Mac™ + McChicken™ ),True,0.0
+TR-054,2025-02-14,2025-02,TR,Yemeksepeti,McDonald's,5,1,Coca-Cola (1 L.),Efsane İkili (Big Mac™ + McChicken™ ),True,0.0
+TR-054,2025-02-14,2025-02,TR,Yemeksepeti,McDonald's,6,1,Sarımsaklı Mayonez,Efsane İkili (Big Mac™ + McChicken™ ),True,0.0
+TR-054,2025-02-14,2025-02,TR,Yemeksepeti,McDonald's,7,1,Ketçap,Efsane İkili (Big Mac™ + McChicken™ ),True,0.0
+TR-054,2025-02-14,2025-02,TR,Yemeksepeti,McDonald's,8,1,No,Efsane İkili (Big Mac™ + McChicken™ ),True,0.0
+TR-054,2025-02-14,2025-02,TR,Yemeksepeti,McDonald's,9,1,No,Efsane İkili (Big Mac™ + McChicken™ ),True,0.0
+TR-054,2025-02-14,2025-02,TR,Yemeksepeti,McDonald's,10,1,Promosyon Chicken McNuggets™ - 9 Parça,Efsane İkili (Big Mac™ + McChicken™ ),True,0.0
+TR-054,2025-02-14,2025-02,TR,Yemeksepeti,McDonald's,11,1,Buffalo Sos,Buffalo Sos,False,10.0
+TR-055,2025-02-17,2025-02,TR,Yemeksepeti,McDonald's,1,1,Klasik Big Tasty Menü,Klasik Big Tasty Menü,False,495.0
+TR-055,2025-02-17,2025-02,TR,Yemeksepeti,McDonald's,2,1,Klasik Big Tasty,Klasik Big Tasty Menü,True,0.0
+TR-055,2025-02-17,2025-02,TR,Yemeksepeti,McDonald's,3,1,Büyük,Klasik Big Tasty Menü,True,0.0
+TR-055,2025-02-17,2025-02,TR,Yemeksepeti,McDonald's,4,1,Ketçap,Klasik Big Tasty Menü,True,0.0
+TR-055,2025-02-17,2025-02,TR,Yemeksepeti,McDonald's,5,1,Sarımsaklı Mayonez,Klasik Big Tasty Menü,True,0.0
+TR-055,2025-02-17,2025-02,TR,Yemeksepeti,McDonald's,6,1,Promosyon Barbekü & Buffalo & Ballı Hardal & Ranch Sos,Klasik Big Tasty Menü,True,0.0
+TR-055,2025-02-17,2025-02,TR,Yemeksepeti,McDonald's,7,1,No,Klasik Big Tasty Menü,True,0.0
+TR-055,2025-02-17,2025-02,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 9 Parça,Klasik Big Tasty Menü,True,0.0
+TR-055,2025-02-17,2025-02,TR,Yemeksepeti,McDonald's,9,1,Ketçap (Poşet),Ketçap (Poşet),False,5.0
+TR-056,2025-02-19,2025-02,TR,Yemeksepeti,McDonald's,1,1,Double Big Mac™ Menü,Double Big Mac™ Menü,False,580.0
+TR-056,2025-02-19,2025-02,TR,Yemeksepeti,McDonald's,2,1,Double Big Mac™,Double Big Mac™ Menü,True,0.0
+TR-056,2025-02-19,2025-02,TR,Yemeksepeti,McDonald's,3,1,Büyük,Double Big Mac™ Menü,True,0.0
+TR-056,2025-02-19,2025-02,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Double Big Mac™ Menü,True,0.0
+TR-056,2025-02-19,2025-02,TR,Yemeksepeti,McDonald's,5,1,Ketçap,Double Big Mac™ Menü,True,0.0
+TR-056,2025-02-19,2025-02,TR,Yemeksepeti,McDonald's,6,1,Promosyon Barbekü & Buffalo & Ballı Hardal & Ranch Sos,Double Big Mac™ Menü,True,0.0
+TR-056,2025-02-19,2025-02,TR,Yemeksepeti,McDonald's,7,1,No,Double Big Mac™ Menü,True,0.0
+TR-056,2025-02-19,2025-02,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 9 Parça,Double Big Mac™ Menü,True,0.0
+TR-057,2025-02-21,2025-02,TR,Yemeksepeti,Pizza Bulls,1,1,2 Adet Büyük Boy Pizza + İçecek (1 L.) + Sos (419 + 419),2 Adet Büyük Boy Pizza + İçecek (1 L.) + Sos (419 + 419),False,1109.7
+TR-057,2025-02-21,2025-02,TR,Yemeksepeti,Pizza Bulls,2,1,Pizza Kentucky (Büyük),2 Adet Büyük Boy Pizza + İçecek (1 L.) + Sos (419 + 419),True,0.0
+TR-057,2025-02-21,2025-02,TR,Yemeksepeti,Pizza Bulls,3,1,Pizza Boston (Büyük),2 Adet Büyük Boy Pizza + İçecek (1 L.) + Sos (419 + 419),True,0.0
+TR-057,2025-02-21,2025-02,TR,Yemeksepeti,Pizza Bulls,4,1,Sprite (1 L.),2 Adet Büyük Boy Pizza + İçecek (1 L.) + Sos (419 + 419),True,0.0
+TR-058,2025-02-26,2025-02,TR,Yemeksepeti,McDonald's,1,1,Double Big Mac™ Menü,Double Big Mac™ Menü,False,602.0
+TR-058,2025-02-26,2025-02,TR,Yemeksepeti,McDonald's,2,1,Double Big Mac™,Double Big Mac™ Menü,True,0.0
+TR-058,2025-02-26,2025-02,TR,Yemeksepeti,McDonald's,3,1,Büyük,Double Big Mac™ Menü,True,0.0
+TR-058,2025-02-26,2025-02,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Double Big Mac™ Menü,True,0.0
+TR-058,2025-02-26,2025-02,TR,Yemeksepeti,McDonald's,5,1,Ketçap,Double Big Mac™ Menü,True,0.0
+TR-058,2025-02-26,2025-02,TR,Yemeksepeti,McDonald's,6,1,Promosyon Barbekü & Buffalo & Ballı Hardal & Ranch Sos,Double Big Mac™ Menü,True,0.0
+TR-058,2025-02-26,2025-02,TR,Yemeksepeti,McDonald's,7,1,No,Double Big Mac™ Menü,True,0.0
+TR-058,2025-02-26,2025-02,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 9 Parça,Double Big Mac™ Menü,True,0.0
+TR-059,2025-02-28,2025-02,TR,Yemeksepeti,Pizza Bulls,1,1,Coca-Cola Fırsatı 5,Coca-Cola Fırsatı 5,False,669.8
+TR-059,2025-02-28,2025-02,TR,Yemeksepeti,Pizza Bulls,2,1,Pizza Kentucky (Büyük),Coca-Cola Fırsatı 5,True,0.0
+TR-059,2025-02-28,2025-02,TR,Yemeksepeti,Pizza Bulls,3,1,Coca-Cola Light (1 L.),Coca-Cola Fırsatı 5,True,0.0
+TR-060,2025-03-08,2025-03,TR,Yemeksepeti,McDonald's,1,1,Double Big Mac™ Menü,Double Big Mac™ Menü,False,602.0
+TR-060,2025-03-08,2025-03,TR,Yemeksepeti,McDonald's,2,1,Double Big Mac™,Double Big Mac™ Menü,True,0.0
+TR-060,2025-03-08,2025-03,TR,Yemeksepeti,McDonald's,3,1,Büyük,Double Big Mac™ Menü,True,0.0
+TR-060,2025-03-08,2025-03,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Double Big Mac™ Menü,True,0.0
+TR-060,2025-03-08,2025-03,TR,Yemeksepeti,McDonald's,5,1,Ketçap,Double Big Mac™ Menü,True,0.0
+TR-060,2025-03-08,2025-03,TR,Yemeksepeti,McDonald's,6,1,Promosyon Barbekü & Buffalo & Ballı Hardal & Ranch Sos,Double Big Mac™ Menü,True,0.0
+TR-060,2025-03-08,2025-03,TR,Yemeksepeti,McDonald's,7,1,No,Double Big Mac™ Menü,True,0.0
+TR-060,2025-03-08,2025-03,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 9 Parça,Double Big Mac™ Menü,True,0.0
+TR-061,2025-03-09,2025-03,TR,Yemeksepeti,Pizza Bulls,1,1,Büyük Boy Pizza + 2 Adet Sos,Büyük Boy Pizza + 2 Adet Sos,False,579.9
+TR-061,2025-03-09,2025-03,TR,Yemeksepeti,Pizza Bulls,2,1,Pizza Kentucky (Büyük),Büyük Boy Pizza + 2 Adet Sos,True,0.0
+TR-061,2025-03-09,2025-03,TR,Yemeksepeti,Pizza Bulls,3,1,Çikolatalı Sufle,Çikolatalı Sufle,False,99.9
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,325.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola (33 cl.),Maxi XL Menü,True,0.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,8,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,12,1,10'lu Nuggets Menü,10'lu Nuggets Menü,False,214.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,13,1,Nuggets (10'lu),10'lu Nuggets Menü,True,0.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,14,1,Patates Kızartması (Orta Boy),10'lu Nuggets Menü,True,0.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,15,1,Fuse Tea Şeftali (33 cl.),10'lu Nuggets Menü,True,0.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,16,1,Chipotle Sos,10'lu Nuggets Menü,True,0.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,17,1,Chipotle Sos,10'lu Nuggets Menü,True,0.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,18,1,Promosyon İstemiyorum,10'lu Nuggets Menü,True,0.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,19,1,Promosyon Tatlı İstemiyorum,10'lu Nuggets Menü,True,0.0
+TR-062,2025-03-12,2025-03,TR,Yemeksepeti,Popeyes,20,1,Promosyon Ekstra İçecek İstemiyorum,10'lu Nuggets Menü,True,0.0
+TR-063,2025-03-14,2025-03,TR,Yemeksepeti,Domino's Pizza,1,1,Pizza X-Large (12 Dilim) + Litrelik İçecek + Seçili Lezzetler,Pizza X-Large (12 Dilim) + Litrelik İçecek + Seçili Lezzetler,False,505.0
+TR-063,2025-03-14,2025-03,TR,Yemeksepeti,Domino's Pizza,2,1,Tavuklu Pizza (XL),Pizza X-Large (12 Dilim) + Litrelik İçecek + Seçili Lezzetler,True,0.0
+TR-063,2025-03-14,2025-03,TR,Yemeksepeti,Domino's Pizza,3,1,Coca-Cola (1 L.),Pizza X-Large (12 Dilim) + Litrelik İçecek + Seçili Lezzetler,True,0.0
+TR-063,2025-03-14,2025-03,TR,Yemeksepeti,Domino's Pizza,4,1,10'lu-Çıtır-Tavuk-Topları,Pizza X-Large (12 Dilim) + Litrelik İçecek + Seçili Lezzetler,True,0.0
+TR-063,2025-03-14,2025-03,TR,Yemeksepeti,Domino's Pizza,5,1,Promosyon İstemiyorum,Pizza X-Large (12 Dilim) + Litrelik İçecek + Seçili Lezzetler,True,0.0
+TR-063,2025-03-14,2025-03,TR,Yemeksepeti,Domino's Pizza,6,1,Promosyon İçecek İstemiyorum,Pizza X-Large (12 Dilim) + Litrelik İçecek + Seçili Lezzetler,True,0.0
+TR-063,2025-03-14,2025-03,TR,Yemeksepeti,Domino's Pizza,7,1,Promosyon Tatlı İstemiyorum,Pizza X-Large (12 Dilim) + Litrelik İçecek + Seçili Lezzetler,True,0.0
+TR-063,2025-03-14,2025-03,TR,Yemeksepeti,Domino's Pizza,8,1,Promosyon Sos İstemiyorum,Pizza X-Large (12 Dilim) + Litrelik İçecek + Seçili Lezzetler,True,0.0
+TR-064,2025-03-16,2025-03,TR,Yemeksepeti,Eyvan Kebap & Pide & Lahmacun,1,1,Ayran (1 L.),Ayran (1 L.),False,90.0
+TR-064,2025-03-16,2025-03,TR,Yemeksepeti,Eyvan Kebap & Pide & Lahmacun,2,1,Tavuk Şiş,Tavuk Şiş,False,330.0
+TR-064,2025-03-16,2025-03,TR,Yemeksepeti,Eyvan Kebap & Pide & Lahmacun,3,1,Izgara Köfte,Izgara Köfte,False,470.0
+TR-065,2025-03-19,2025-03,TR,Yemeksepeti,McDonald's,1,1,Double Big Mac™ Menü,Double Big Mac™ Menü,False,612.0
+TR-065,2025-03-19,2025-03,TR,Yemeksepeti,McDonald's,2,1,Double Big Mac™,Double Big Mac™ Menü,True,0.0
+TR-065,2025-03-19,2025-03,TR,Yemeksepeti,McDonald's,3,1,Büyük,Double Big Mac™ Menü,True,0.0
+TR-065,2025-03-19,2025-03,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Double Big Mac™ Menü,True,0.0
+TR-065,2025-03-19,2025-03,TR,Yemeksepeti,McDonald's,5,1,Ketçap,Double Big Mac™ Menü,True,0.0
+TR-065,2025-03-19,2025-03,TR,Yemeksepeti,McDonald's,6,1,Promosyon Barbekü & Buffalo & Ballı Hardal & Ranch Sos,Double Big Mac™ Menü,True,0.0
+TR-065,2025-03-19,2025-03,TR,Yemeksepeti,McDonald's,7,1,No,Double Big Mac™ Menü,True,0.0
+TR-065,2025-03-19,2025-03,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 9 Parça,Double Big Mac™ Menü,True,0.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,325.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola (33 cl.),Maxi XL Menü,True,0.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,8,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,12,1,10'lu Nuggets Menü,10'lu Nuggets Menü,False,212.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,13,1,Nuggets (10'lu),10'lu Nuggets Menü,True,0.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,14,1,Patates Kızartması (Orta Boy),10'lu Nuggets Menü,True,0.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,15,1,Fuse Tea Şeftali (33 cl.),10'lu Nuggets Menü,True,0.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,16,1,Chipotle Sos,10'lu Nuggets Menü,True,0.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,17,1,Sarımsaklı Mayonez,10'lu Nuggets Menü,True,0.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,18,1,Promosyon İstemiyorum,10'lu Nuggets Menü,True,0.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,19,1,Promosyon Tatlı İstemiyorum,10'lu Nuggets Menü,True,0.0
+TR-066,2025-03-23,2025-03,TR,Yemeksepeti,Popeyes,20,1,Promosyon Ekstra İçecek İstemiyorum,10'lu Nuggets Menü,True,0.0
+TR-067,2025-03-26,2025-03,TR,Yemeksepeti,Domino's Pizza,1,1,Pizza X-Large (12 Dilim) + Litrelik İçecek + Seçili Lezzetler,Pizza X-Large (12 Dilim) + Litrelik İçecek + Seçili Lezzetler,False,505.0
+TR-067,2025-03-26,2025-03,TR,Yemeksepeti,Domino's Pizza,2,1,Tavuklu Pizza (XL),Pizza X-Large (12 Dilim) + Litrelik İçecek + Seçili Lezzetler,True,0.0
+TR-067,2025-03-26,2025-03,TR,Yemeksepeti,Domino's Pizza,3,1,Coca-Cola Zero Sugar (1 L.),Pizza X-Large (12 Dilim) + Litrelik İçecek + Seçili Lezzetler,True,0.0
+TR-067,2025-03-26,2025-03,TR,Yemeksepeti,Domino's Pizza,4,1,10'lu-Çıtır-Tavuk-Topları,Pizza X-Large (12 Dilim) + Litrelik İçecek + Seçili Lezzetler,True,0.0
+TR-067,2025-03-26,2025-03,TR,Yemeksepeti,Domino's Pizza,5,1,Promosyon İstemiyorum,Pizza X-Large (12 Dilim) + Litrelik İçecek + Seçili Lezzetler,True,0.0
+TR-067,2025-03-26,2025-03,TR,Yemeksepeti,Domino's Pizza,6,1,Promosyon İçecek İstemiyorum,Pizza X-Large (12 Dilim) + Litrelik İçecek + Seçili Lezzetler,True,0.0
+TR-067,2025-03-26,2025-03,TR,Yemeksepeti,Domino's Pizza,7,1,Promosyon Tatlı İstemiyorum,Pizza X-Large (12 Dilim) + Litrelik İçecek + Seçili Lezzetler,True,0.0
+TR-067,2025-03-26,2025-03,TR,Yemeksepeti,Domino's Pizza,8,1,Promosyon Sos İstemiyorum,Pizza X-Large (12 Dilim) + Litrelik İçecek + Seçili Lezzetler,True,0.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,325.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,6,1,Sprite (33 cl.),Maxi XL Menü,True,0.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,8,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,12,1,10'lu Nuggets Menü,10'lu Nuggets Menü,False,212.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,13,1,Nuggets (10'lu),10'lu Nuggets Menü,True,0.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,14,1,Patates Kızartması (Orta Boy),10'lu Nuggets Menü,True,0.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,15,1,Fuse Tea Şeftali (33 cl.),10'lu Nuggets Menü,True,0.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,16,1,Chipotle Sos,10'lu Nuggets Menü,True,0.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,17,1,Sarımsaklı Mayonez,10'lu Nuggets Menü,True,0.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,18,1,Promosyon İstemiyorum,10'lu Nuggets Menü,True,0.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,19,1,Promosyon Tatlı İstemiyorum,10'lu Nuggets Menü,True,0.0
+TR-068,2025-03-29,2025-03,TR,Yemeksepeti,Popeyes,20,1,Promosyon Ekstra İçecek İstemiyorum,10'lu Nuggets Menü,True,0.0
+TR-069,2025-04-04,2025-04,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,325.0
+TR-069,2025-04-04,2025-04,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-069,2025-04-04,2025-04,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-069,2025-04-04,2025-04,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-069,2025-04-04,2025-04,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-069,2025-04-04,2025-04,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola Zero Sugar (33 cl.),Maxi XL Menü,True,0.0
+TR-069,2025-04-04,2025-04,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-069,2025-04-04,2025-04,TR,Yemeksepeti,Popeyes,8,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-069,2025-04-04,2025-04,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-069,2025-04-04,2025-04,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-069,2025-04-04,2025-04,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-070,2025-04-06,2025-04,TR,Yemeksepeti,Maydonoz Döner,1,1,Algida Menüsü (Tavuk Döner Large Dürüm (45 cm.)),Algida Menüsü (Tavuk Döner Large Dürüm (45 cm.)),False,360.0
+TR-070,2025-04-06,2025-04,TR,Yemeksepeti,Maydonoz Döner,2,1,Tavuk Döner Large Dürüm (45 cm.),Algida Menüsü (Tavuk Döner Large Dürüm (45 cm.)),True,0.0
+TR-070,2025-04-06,2025-04,TR,Yemeksepeti,Maydonoz Döner,3,1,Algida Maraş Usulü Cup Dondurma (100 ml.),Algida Menüsü (Tavuk Döner Large Dürüm (45 cm.)),True,0.0
+TR-070,2025-04-06,2025-04,TR,Yemeksepeti,Maydonoz Döner,4,1,Pepsi Max (33 cl.),Algida Menüsü (Tavuk Döner Large Dürüm (45 cm.)),True,0.0
+TR-070,2025-04-06,2025-04,TR,Yemeksepeti,Maydonoz Döner,5,1,Garlic Sos,Garlic Sos,False,10.0
+TR-070,2025-04-06,2025-04,TR,Yemeksepeti,Maydonoz Döner,6,1,Barbeque Sos,Barbeque Sos,False,10.0
+TR-071,2025-04-08,2025-04,TR,Yemeksepeti,Burger King,1,1,Trüf Mayonezli King Beef Burger Menü,Trüf Mayonezli King Beef Burger Menü,False,482.0
+TR-071,2025-04-08,2025-04,TR,Yemeksepeti,Burger King,2,1,Trüf Mayonezli King Beef Burger,Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-071,2025-04-08,2025-04,TR,Yemeksepeti,Burger King,3,1,Patates Kızartması (Orta),Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-071,2025-04-08,2025-04,TR,Yemeksepeti,Burger King,4,1,Coca-Cola Zero Sugar (33 cl.),Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-071,2025-04-08,2025-04,TR,Yemeksepeti,Burger King,5,1,Sarımsaklı Mayonez,Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-071,2025-04-08,2025-04,TR,Yemeksepeti,Burger King,6,1,Ketçap,Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-071,2025-04-08,2025-04,TR,Yemeksepeti,Burger King,7,1,BK King Nuggets® (9’lu),Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-071,2025-04-08,2025-04,TR,Yemeksepeti,Burger King,8,1,Promosyon Tatlı İstemiyorum,Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-071,2025-04-08,2025-04,TR,Yemeksepeti,Burger King,9,1,Buffalo Sos,Buffalo Sos,False,8.0
+TR-071,2025-04-08,2025-04,TR,Yemeksepeti,Burger King,10,1,Ranch Sos,Ranch Sos,False,8.0
+TR-071,2025-04-08,2025-04,TR,Yemeksepeti,Burger King,11,1,Barbekü Sos,Barbekü Sos,False,8.0
+TR-072,2025-04-10,2025-04,TR,Yemeksepeti,Subway,1,1,Tavuk Fileto Sandviç (30 cm.),Tavuk Fileto Sandviç (30 cm.),False,355.0
+TR-072,2025-04-10,2025-04,TR,Yemeksepeti,Subway,2,1,Duble Çikolatalı Kurabiye,Duble Çikolatalı Kurabiye,False,65.0
+TR-072,2025-04-10,2025-04,TR,Yemeksepeti,Subway,3,1,Yer Fıstıklı Kurabiye,Yer Fıstıklı Kurabiye,False,65.0
+TR-073,2025-04-12,2025-04,TR,Yemeksepeti,Domino's Pizza,1,1,Büyük Boy Pizza + Çikolatalı Sufle,Büyük Boy Pizza + Çikolatalı Sufle,False,410.0
+TR-073,2025-04-12,2025-04,TR,Yemeksepeti,Domino's Pizza,2,1,Büyük Boy Pizza,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-073,2025-04-12,2025-04,TR,Yemeksepeti,Domino's Pizza,3,1,Çikolatalı Sufle,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-073,2025-04-12,2025-04,TR,Yemeksepeti,Domino's Pizza,4,1,Promosyon İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-073,2025-04-12,2025-04,TR,Yemeksepeti,Domino's Pizza,5,1,Promosyon İçecek İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-073,2025-04-12,2025-04,TR,Yemeksepeti,Domino's Pizza,6,1,Promosyon Tatlı İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-073,2025-04-12,2025-04,TR,Yemeksepeti,Domino's Pizza,7,1,Promosyon Sos İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-073,2025-04-12,2025-04,TR,Yemeksepeti,Domino's Pizza,8,1,Coca-Cola Zero Sugar (1 L.),Coca-Cola Zero Sugar (1 L.),False,95.0
+TR-074,2025-04-13,2025-04,TR,Yemeksepeti,Burger King,1,1,Trüf Mayonezli King Beef Burger Menü,Trüf Mayonezli King Beef Burger Menü,False,482.0
+TR-074,2025-04-13,2025-04,TR,Yemeksepeti,Burger King,2,1,Trüf Mayonezli King Beef Burger,Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-074,2025-04-13,2025-04,TR,Yemeksepeti,Burger King,3,1,Patates Kızartması (Orta),Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-074,2025-04-13,2025-04,TR,Yemeksepeti,Burger King,4,1,Fuse Tea Şeftali (33 cl.),Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-074,2025-04-13,2025-04,TR,Yemeksepeti,Burger King,5,1,Sarımsaklı Mayonez,Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-074,2025-04-13,2025-04,TR,Yemeksepeti,Burger King,6,1,Mayonez,Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-074,2025-04-13,2025-04,TR,Yemeksepeti,Burger King,7,1,BK King Nuggets® (9’lu),Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-074,2025-04-13,2025-04,TR,Yemeksepeti,Burger King,8,1,Promosyon Tatlı İstemiyorum,Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-074,2025-04-13,2025-04,TR,Yemeksepeti,Burger King,9,1,Barbekü Sos,Barbekü Sos,False,8.0
+TR-074,2025-04-13,2025-04,TR,Yemeksepeti,Burger King,10,1,Buffalo Sos,Buffalo Sos,False,8.0
+TR-074,2025-04-13,2025-04,TR,Yemeksepeti,Burger King,11,1,Ranch Sos,Ranch Sos,False,8.0
+TR-075,2025-04-15,2025-04,TR,Yemeksepeti,Pizza Bulls,1,1,Büyük Boy Pizza + 2 Adet Sos,Büyük Boy Pizza + 2 Adet Sos,False,539.9
+TR-075,2025-04-15,2025-04,TR,Yemeksepeti,Pizza Bulls,2,1,Pizza Kentucky (Büyük),Büyük Boy Pizza + 2 Adet Sos,True,0.0
+TR-076,2025-04-19,2025-04,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,325.0
+TR-076,2025-04-19,2025-04,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-076,2025-04-19,2025-04,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-076,2025-04-19,2025-04,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-076,2025-04-19,2025-04,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-076,2025-04-19,2025-04,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola Zero Sugar (33 cl.),Maxi XL Menü,True,0.0
+TR-076,2025-04-19,2025-04,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-076,2025-04-19,2025-04,TR,Yemeksepeti,Popeyes,8,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-076,2025-04-19,2025-04,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-076,2025-04-19,2025-04,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-076,2025-04-19,2025-04,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-077,2025-04-21,2025-04,TR,Yemeksepeti,Pizza Bulls,1,1,Büyük Boy Pizza + 2 Adet Sos,Büyük Boy Pizza + 2 Adet Sos,False,579.9
+TR-077,2025-04-21,2025-04,TR,Yemeksepeti,Pizza Bulls,2,1,Pizza Kentucky (Büyük),Büyük Boy Pizza + 2 Adet Sos,True,0.0
+TR-077,2025-04-21,2025-04,TR,Yemeksepeti,Pizza Bulls,3,1,Tavuk But (4 Adet),Tavuk But (4 Adet),False,159.9
+TR-077,2025-04-21,2025-04,TR,Yemeksepeti,Pizza Bulls,4,1,Coca-Cola (1 L.),Coca-Cola (1 L.),False,89.9
+TR-077,2025-04-21,2025-04,TR,Yemeksepeti,Pizza Bulls,5,1,Soğan Halkası (8 Adet),Soğan Halkası (8 Adet),False,49.9
+TR-078,2025-04-23,2025-04,TR,Yemeksepeti,Burger King,1,1,Trüf Mayonezli King Beef Burger Menü,Trüf Mayonezli King Beef Burger Menü,False,482.0
+TR-078,2025-04-23,2025-04,TR,Yemeksepeti,Burger King,2,1,Trüf Mayonezli King Beef Burger,Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-078,2025-04-23,2025-04,TR,Yemeksepeti,Burger King,3,1,Patates Kızartması (Orta),Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-078,2025-04-23,2025-04,TR,Yemeksepeti,Burger King,4,1,Coca-Cola Zero Sugar (33 cl.),Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-078,2025-04-23,2025-04,TR,Yemeksepeti,Burger King,5,1,Mayonez,Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-078,2025-04-23,2025-04,TR,Yemeksepeti,Burger King,6,1,Acı Sos,Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-078,2025-04-23,2025-04,TR,Yemeksepeti,Burger King,7,1,BK King Nuggets® (9’lu),Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-078,2025-04-23,2025-04,TR,Yemeksepeti,Burger King,8,1,Promosyon Tatlı İstemiyorum,Trüf Mayonezli King Beef Burger Menü,True,0.0
+TR-078,2025-04-23,2025-04,TR,Yemeksepeti,Burger King,9,1,Barbekü Sos,Barbekü Sos,False,8.0
+TR-078,2025-04-23,2025-04,TR,Yemeksepeti,Burger King,10,1,Ranch Sos,Ranch Sos,False,8.0
+TR-078,2025-04-23,2025-04,TR,Yemeksepeti,Burger King,11,1,Buffalo Sos,Buffalo Sos,False,8.0
+TR-079,2025-04-24,2025-04,TR,Yemeksepeti,Subway,1,1,Tex-Mex (30 cm.) Menü,Tex-Mex (30 cm.) Menü,False,395.0
+TR-079,2025-04-24,2025-04,TR,Yemeksepeti,Subway,2,1,Tex-Mex (30 cm.),Tex-Mex (30 cm.) Menü,True,0.0
+TR-079,2025-04-24,2025-04,TR,Yemeksepeti,Subway,3,1,Duble Çikolatalı Kurabiye,Tex-Mex (30 cm.) Menü,True,0.0
+TR-079,2025-04-24,2025-04,TR,Yemeksepeti,Subway,4,1,Coca-Cola (33 cl.),Tex-Mex (30 cm.) Menü,True,0.0
+TR-079,2025-04-24,2025-04,TR,Yemeksepeti,Subway,5,1,Promosyon Yan Ürün İstemiyorum,Tex-Mex (30 cm.) Menü,True,0.0
+TR-080,2025-04-25,2025-04,TR,Yemeksepeti,Maydonoz Döner,1,1,Algida Menüsü (Maytako (Et Dönerden)),Algida Menüsü (Maytako (Et Dönerden)),False,385.0
+TR-080,2025-04-25,2025-04,TR,Yemeksepeti,Maydonoz Döner,2,1,Maytako (Et Dönerden),Algida Menüsü (Maytako (Et Dönerden)),True,0.0
+TR-080,2025-04-25,2025-04,TR,Yemeksepeti,Maydonoz Döner,3,1,Maytako (Et Dönerden),Algida Menüsü (Maytako (Et Dönerden)),True,0.0
+TR-080,2025-04-25,2025-04,TR,Yemeksepeti,Maydonoz Döner,4,1,Magnum Mini Cookie (60 gr.),Algida Menüsü (Maytako (Et Dönerden)),True,0.0
+TR-080,2025-04-25,2025-04,TR,Yemeksepeti,Maydonoz Döner,5,1,Pepsi Max (33 cl.),Algida Menüsü (Maytako (Et Dönerden)),True,0.0
+TR-080,2025-04-25,2025-04,TR,Yemeksepeti,Maydonoz Döner,6,1,Su (50 cl.),Su (50 cl.),False,15.0
+TR-081,2025-04-27,2025-04,TR,Yemeksepeti,Maydonoz Döner,1,1,Algida Menüsü (Maytako (Et Dönerden)),Algida Menüsü (Maytako (Et Dönerden)),False,385.0
+TR-081,2025-04-27,2025-04,TR,Yemeksepeti,Maydonoz Döner,2,1,Maytako (Et Dönerden),Algida Menüsü (Maytako (Et Dönerden)),True,0.0
+TR-081,2025-04-27,2025-04,TR,Yemeksepeti,Maydonoz Döner,3,1,Maytako (Et Dönerden),Algida Menüsü (Maytako (Et Dönerden)),True,0.0
+TR-081,2025-04-27,2025-04,TR,Yemeksepeti,Maydonoz Döner,4,1,Magnum Mini Cookie (60 gr.),Algida Menüsü (Maytako (Et Dönerden)),True,0.0
+TR-081,2025-04-27,2025-04,TR,Yemeksepeti,Maydonoz Döner,5,1,Pepsi Max (33 cl.),Algida Menüsü (Maytako (Et Dönerden)),True,0.0
+TR-081,2025-04-27,2025-04,TR,Yemeksepeti,Maydonoz Döner,6,1,Garlic Sos,Garlic Sos,False,10.0
+TR-082,2025-04-29,2025-04,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,325.0
+TR-082,2025-04-29,2025-04,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-082,2025-04-29,2025-04,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-082,2025-04-29,2025-04,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-082,2025-04-29,2025-04,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-082,2025-04-29,2025-04,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola Zero Sugar (33 cl.),Maxi XL Menü,True,0.0
+TR-082,2025-04-29,2025-04,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-082,2025-04-29,2025-04,TR,Yemeksepeti,Popeyes,8,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-082,2025-04-29,2025-04,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-082,2025-04-29,2025-04,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-082,2025-04-29,2025-04,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,335.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola Zero Sugar (33 cl.),Maxi XL Menü,True,0.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,8,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,12,1,10'lu Nuggets Menü,10'lu Nuggets Menü,False,224.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,13,1,Nuggets (10'lu),10'lu Nuggets Menü,True,0.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,14,1,Patates Kızartması (Orta Boy),10'lu Nuggets Menü,True,0.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,15,1,Fuse Tea Şeftali (33 cl.),10'lu Nuggets Menü,True,0.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,16,1,Buffalo Sos,10'lu Nuggets Menü,True,0.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,17,1,Chipotle Sos,10'lu Nuggets Menü,True,0.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,18,1,Promosyon İstemiyorum,10'lu Nuggets Menü,True,0.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,19,1,Promosyon Tatlı İstemiyorum,10'lu Nuggets Menü,True,0.0
+TR-083,2025-05-01,2025-05,TR,Yemeksepeti,Popeyes,20,1,Promosyon Ekstra İçecek İstemiyorum,10'lu Nuggets Menü,True,0.0
+TR-084,2025-05-02,2025-05,TR,Yemeksepeti,Subway,1,1,Teriyaki Tavuk Sandviç (30 cm.),Teriyaki Tavuk Sandviç (30 cm.),False,430.0
+TR-084,2025-05-02,2025-05,TR,Yemeksepeti,Subway,2,1,Duble Çikolatalı Kurabiye,Duble Çikolatalı Kurabiye,False,65.0
+TR-085,2025-05-03,2025-05,TR,Yemeksepeti,McDonald's,1,1,Double Big Mac™ Menü,Double Big Mac™ Menü,False,625.0
+TR-085,2025-05-03,2025-05,TR,Yemeksepeti,McDonald's,2,1,Double Big Mac™,Double Big Mac™ Menü,True,0.0
+TR-085,2025-05-03,2025-05,TR,Yemeksepeti,McDonald's,3,1,Büyük,Double Big Mac™ Menü,True,0.0
+TR-085,2025-05-03,2025-05,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Double Big Mac™ Menü,True,0.0
+TR-085,2025-05-03,2025-05,TR,Yemeksepeti,McDonald's,5,1,Ketçap,Double Big Mac™ Menü,True,0.0
+TR-085,2025-05-03,2025-05,TR,Yemeksepeti,McDonald's,6,1,Promosyon Barbekü & Buffalo & Ballı Hardal & Ranch Sos,Double Big Mac™ Menü,True,0.0
+TR-085,2025-05-03,2025-05,TR,Yemeksepeti,McDonald's,7,1,No,Double Big Mac™ Menü,True,0.0
+TR-085,2025-05-03,2025-05,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 9 Parça,Double Big Mac™ Menü,True,0.0
+TR-086,2025-05-04,2025-05,TR,Yemeksepeti,Pizza Bulls,1,1,Orta Boy Pizza + Kutu İçecek + Sufle + Sos,Orta Boy Pizza + Kutu İçecek + Sufle + Sos,False,569.7
+TR-086,2025-05-04,2025-05,TR,Yemeksepeti,Pizza Bulls,2,1,Pizza Kentucky (Orta),Orta Boy Pizza + Kutu İçecek + Sufle + Sos,True,0.0
+TR-086,2025-05-04,2025-05,TR,Yemeksepeti,Pizza Bulls,3,1,Fuse Tea Şeftali (33 cl.),Orta Boy Pizza + Kutu İçecek + Sufle + Sos,True,0.0
+TR-086,2025-05-04,2025-05,TR,Yemeksepeti,Pizza Bulls,4,1,Çikolatalı Sufle,Orta Boy Pizza + Kutu İçecek + Sufle + Sos,True,0.0
+TR-086,2025-05-04,2025-05,TR,Yemeksepeti,Pizza Bulls,5,1,Pet Su (500 ml.),Pet Su (500 ml.),False,20.0
+TR-087,2025-05-06,2025-05,TR,Yemeksepeti,McDonald's,1,1,Double Big Mac™ Menü,Double Big Mac™ Menü,False,570.0
+TR-087,2025-05-06,2025-05,TR,Yemeksepeti,McDonald's,2,1,Double Big Mac™,Double Big Mac™ Menü,True,0.0
+TR-087,2025-05-06,2025-05,TR,Yemeksepeti,McDonald's,3,1,Orta,Double Big Mac™ Menü,True,0.0
+TR-087,2025-05-06,2025-05,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Double Big Mac™ Menü,True,0.0
+TR-087,2025-05-06,2025-05,TR,Yemeksepeti,McDonald's,5,1,Mayonez,Double Big Mac™ Menü,True,0.0
+TR-087,2025-05-06,2025-05,TR,Yemeksepeti,McDonald's,6,1,Promosyon Barbekü & Buffalo & Ballı Hardal & Ranch Sos,Double Big Mac™ Menü,True,0.0
+TR-087,2025-05-06,2025-05,TR,Yemeksepeti,McDonald's,7,1,No,Double Big Mac™ Menü,True,0.0
+TR-087,2025-05-06,2025-05,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 9 Parça,Double Big Mac™ Menü,True,0.0
+TR-088,2025-05-08,2025-05,TR,Yemeksepeti,Maydonoz Döner,1,1,Maytako (Et Dönerden) 2 Adet,Maytako (Et Dönerden) 2 Adet,False,340.0
+TR-088,2025-05-08,2025-05,TR,Yemeksepeti,Maydonoz Döner,2,1,Maytako (Et Dönerden),Maytako (Et Dönerden) 2 Adet,True,0.0
+TR-088,2025-05-08,2025-05,TR,Yemeksepeti,Maydonoz Döner,3,1,Maytako (Et Dönerden),Maytako (Et Dönerden) 2 Adet,True,0.0
+TR-088,2025-05-08,2025-05,TR,Yemeksepeti,Maydonoz Döner,4,1,No,Maytako (Et Dönerden) 2 Adet,True,0.0
+TR-088,2025-05-08,2025-05,TR,Yemeksepeti,Maydonoz Döner,5,1,Tavuk Döner Medium Dürüm Menü,Tavuk Döner Medium Dürüm Menü,False,260.0
+TR-088,2025-05-08,2025-05,TR,Yemeksepeti,Maydonoz Döner,6,1,Tavuk Döner Medium Dürüm,Tavuk Döner Medium Dürüm Menü,True,0.0
+TR-088,2025-05-08,2025-05,TR,Yemeksepeti,Maydonoz Döner,7,1,Ayran (27 cl.),Tavuk Döner Medium Dürüm Menü,True,0.0
+TR-088,2025-05-08,2025-05,TR,Yemeksepeti,Maydonoz Döner,8,1,No,Tavuk Döner Medium Dürüm Menü,True,0.0
+TR-089,2025-05-10,2025-05,TR,Yemeksepeti,Domino's Pizza,1,1,Büyük Boy Pizza + Çikolatalı Sufle,Büyük Boy Pizza + Çikolatalı Sufle,False,535.0
+TR-089,2025-05-10,2025-05,TR,Yemeksepeti,Domino's Pizza,2,1,Büyük Boy Pizza,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-089,2025-05-10,2025-05,TR,Yemeksepeti,Domino's Pizza,3,1,Çikolatalı Sufle,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-089,2025-05-10,2025-05,TR,Yemeksepeti,Domino's Pizza,4,1,Promosyon İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-089,2025-05-10,2025-05,TR,Yemeksepeti,Domino's Pizza,5,1,Promosyon İçecek İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-089,2025-05-10,2025-05,TR,Yemeksepeti,Domino's Pizza,6,1,Promosyon Tatlı İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-089,2025-05-10,2025-05,TR,Yemeksepeti,Domino's Pizza,7,1,Promosyon Sos İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,335.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola Zero Sugar (33 cl.),Maxi XL Menü,True,0.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,8,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,12,1,10'lu Nuggets Menü,10'lu Nuggets Menü,False,224.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,13,1,Nuggets (10'lu),10'lu Nuggets Menü,True,0.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,14,1,Patates Kızartması (Orta Boy),10'lu Nuggets Menü,True,0.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,15,1,Fuse Tea Şeftali (33 cl.),10'lu Nuggets Menü,True,0.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,16,1,Chipotle Sos,10'lu Nuggets Menü,True,0.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,17,1,Chipotle Sos,10'lu Nuggets Menü,True,0.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,18,1,Promosyon İstemiyorum,10'lu Nuggets Menü,True,0.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,19,1,Promosyon Tatlı İstemiyorum,10'lu Nuggets Menü,True,0.0
+TR-090,2025-05-12,2025-05,TR,Yemeksepeti,Popeyes,20,1,Promosyon Ekstra İçecek İstemiyorum,10'lu Nuggets Menü,True,0.0
+TR-091,2025-05-14,2025-05,TR,Yemeksepeti,Domino's Pizza,1,1,Büyük Boy Pizza + Çikolatalı Sufle,Büyük Boy Pizza + Çikolatalı Sufle,False,515.0
+TR-091,2025-05-14,2025-05,TR,Yemeksepeti,Domino's Pizza,2,1,Büyük Boy Pizza,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-091,2025-05-14,2025-05,TR,Yemeksepeti,Domino's Pizza,3,1,Çikolatalı Sufle,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-091,2025-05-14,2025-05,TR,Yemeksepeti,Domino's Pizza,4,1,Promosyon İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-091,2025-05-14,2025-05,TR,Yemeksepeti,Domino's Pizza,5,1,Promosyon İçecek İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-091,2025-05-14,2025-05,TR,Yemeksepeti,Domino's Pizza,6,1,Promosyon Tatlı İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-091,2025-05-14,2025-05,TR,Yemeksepeti,Domino's Pizza,7,1,Promosyon Sos İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menü,Maxi XL Menü,False,335.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Maxi XL Menü,True,0.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,3,1,2'li Acılı Kanat,Maxi XL Menü,True,0.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,4,1,4'lü Nuggets,Maxi XL Menü,True,0.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Orta Boy),Maxi XL Menü,True,0.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola Zero Sugar (33 cl.),Maxi XL Menü,True,0.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,7,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,8,1,Sarımsaklı Mayonez,Maxi XL Menü,True,0.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,9,1,Promosyon İstemiyorum,Maxi XL Menü,True,0.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,10,1,Promosyon Tatlı İstemiyorum,Maxi XL Menü,True,0.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,11,1,Promosyon Ekstra İçecek İstemiyorum,Maxi XL Menü,True,0.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,12,1,10'lu Nuggets Menü,10'lu Nuggets Menü,False,224.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,13,1,Nuggets (10'lu),10'lu Nuggets Menü,True,0.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,14,1,Patates Kızartması (Orta Boy),10'lu Nuggets Menü,True,0.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,15,1,Coca-Cola Zero Sugar (33 cl.),10'lu Nuggets Menü,True,0.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,16,1,Chipotle Sos,10'lu Nuggets Menü,True,0.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,17,1,Chipotle Sos,10'lu Nuggets Menü,True,0.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,18,1,Promosyon İstemiyorum,10'lu Nuggets Menü,True,0.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,19,1,Promosyon Tatlı İstemiyorum,10'lu Nuggets Menü,True,0.0
+TR-092,2025-05-16,2025-05,TR,Yemeksepeti,Popeyes,20,1,Promosyon Ekstra İçecek İstemiyorum,10'lu Nuggets Menü,True,0.0
+TR-093,2025-05-17,2025-05,TR,Yemeksepeti,Domino's Pizza,1,1,2 Orta Boy Pizza + 2 Çikolatalı Sufle,2 Orta Boy Pizza + 2 Çikolatalı Sufle,False,610.0
+TR-093,2025-05-17,2025-05,TR,Yemeksepeti,Domino's Pizza,2,1,Orta Boy Pizza,2 Orta Boy Pizza + 2 Çikolatalı Sufle,True,0.0
+TR-093,2025-05-17,2025-05,TR,Yemeksepeti,Domino's Pizza,3,1,Orta Boy Pizza,2 Orta Boy Pizza + 2 Çikolatalı Sufle,True,0.0
+TR-093,2025-05-17,2025-05,TR,Yemeksepeti,Domino's Pizza,4,1,Çikolatalı Sufle,2 Orta Boy Pizza + 2 Çikolatalı Sufle,True,0.0
+TR-093,2025-05-17,2025-05,TR,Yemeksepeti,Domino's Pizza,5,1,Çikolatalı Sufle,2 Orta Boy Pizza + 2 Çikolatalı Sufle,True,0.0
+TR-093,2025-05-17,2025-05,TR,Yemeksepeti,Domino's Pizza,6,1,Promosyon İstemiyorum,2 Orta Boy Pizza + 2 Çikolatalı Sufle,True,0.0
+TR-093,2025-05-17,2025-05,TR,Yemeksepeti,Domino's Pizza,7,1,Promosyon İçecek İstemiyorum,2 Orta Boy Pizza + 2 Çikolatalı Sufle,True,0.0
+TR-093,2025-05-17,2025-05,TR,Yemeksepeti,Domino's Pizza,8,1,Promosyon Tatlı İstemiyorum,2 Orta Boy Pizza + 2 Çikolatalı Sufle,True,0.0
+TR-093,2025-05-17,2025-05,TR,Yemeksepeti,Domino's Pizza,9,1,Promosyon Sos İstemiyorum,2 Orta Boy Pizza + 2 Çikolatalı Sufle,True,0.0
+TR-094,2025-05-18,2025-05,TR,Yemeksepeti,McDonald's,1,1,Double Quarter Pounder® with Cheese Menü,Double Quarter Pounder® with Cheese Menü,False,635.0
+TR-094,2025-05-18,2025-05,TR,Yemeksepeti,McDonald's,2,1,Double Quarter Pounder® with Cheese,Double Quarter Pounder® with Cheese Menü,True,0.0
+TR-094,2025-05-18,2025-05,TR,Yemeksepeti,McDonald's,3,1,Büyük,Double Quarter Pounder® with Cheese Menü,True,0.0
+TR-094,2025-05-18,2025-05,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Double Quarter Pounder® with Cheese Menü,True,0.0
+TR-094,2025-05-18,2025-05,TR,Yemeksepeti,McDonald's,5,1,Ketçap,Double Quarter Pounder® with Cheese Menü,True,0.0
+TR-094,2025-05-18,2025-05,TR,Yemeksepeti,McDonald's,6,1,Promosyon 2 Buffalo & 2 Ranch Sos,Double Quarter Pounder® with Cheese Menü,True,0.0
+TR-094,2025-05-18,2025-05,TR,Yemeksepeti,McDonald's,7,1,No,Double Quarter Pounder® with Cheese Menü,True,0.0
+TR-094,2025-05-18,2025-05,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 9 Parça,Double Quarter Pounder® with Cheese Menü,True,0.0
+TR-094,2025-05-18,2025-05,TR,Yemeksepeti,McDonald's,9,1,Milkshake Çikolatalı (Büyük),Milkshake Çikolatalı (Büyük),False,95.0
+TR-095,2025-05-20,2025-05,TR,Yemeksepeti,Subway,1,1,Teriyaki Tavuk Sandviç (30 cm.),Teriyaki Tavuk Sandviç (30 cm.),False,430.0
+TR-095,2025-05-20,2025-05,TR,Yemeksepeti,Subway,2,1,Duble Çikolatalı Kurabiye,Duble Çikolatalı Kurabiye,False,65.0
+TR-096,2025-05-23,2025-05,TR,Yemeksepeti,McDonald's,1,1,Double Quarter Pounder® with Cheese Menü,Double Quarter Pounder® with Cheese Menü,False,605.0
+TR-096,2025-05-23,2025-05,TR,Yemeksepeti,McDonald's,2,1,Double Quarter Pounder® with Cheese,Double Quarter Pounder® with Cheese Menü,True,0.0
+TR-096,2025-05-23,2025-05,TR,Yemeksepeti,McDonald's,3,1,Büyük,Double Quarter Pounder® with Cheese Menü,True,0.0
+TR-096,2025-05-23,2025-05,TR,Yemeksepeti,McDonald's,4,1,Sarımsaklı Mayonez,Double Quarter Pounder® with Cheese Menü,True,0.0
+TR-096,2025-05-23,2025-05,TR,Yemeksepeti,McDonald's,5,1,Mayonez,Double Quarter Pounder® with Cheese Menü,True,0.0
+TR-096,2025-05-23,2025-05,TR,Yemeksepeti,McDonald's,6,1,Promosyon Barbekü & Buffalo & Ballı Hardal & Ranch Sos,Double Quarter Pounder® with Cheese Menü,True,0.0
+TR-096,2025-05-23,2025-05,TR,Yemeksepeti,McDonald's,7,1,No,Double Quarter Pounder® with Cheese Menü,True,0.0
+TR-096,2025-05-23,2025-05,TR,Yemeksepeti,McDonald's,8,1,Promosyon Chicken McNuggets™ - 9 Parça,Double Quarter Pounder® with Cheese Menü,True,0.0
+TR-097,2025-05-24,2025-05,TR,Yemeksepeti,Köfteci Yusuf,1,1,Welcome Menu Full Portion Between Bread,Welcome Menu Full Portion Between Bread,False,315.0
+TR-097,2025-05-24,2025-05,TR,Yemeksepeti,Köfteci Yusuf,2,1,Tam Porsiyon Ekmek Arası Izgara Köfte,Welcome Menu Full Portion Between Bread,True,0.0
+TR-097,2025-05-24,2025-05,TR,Yemeksepeti,Köfteci Yusuf,3,1,Small Potatoes,Welcome Menu Full Portion Between Bread,True,0.0
+TR-097,2025-05-24,2025-05,TR,Yemeksepeti,Köfteci Yusuf,4,1,Onion Rings (3 Pieces),Welcome Menu Full Portion Between Bread,True,0.0
+TR-097,2025-05-24,2025-05,TR,Yemeksepeti,Köfteci Yusuf,5,1,Buttermilk (25 cl.),Welcome Menu Full Portion Between Bread,True,0.0
+TR-097,2025-05-24,2025-05,TR,Yemeksepeti,Köfteci Yusuf,6,1,İstemiyorum,Welcome Menu Full Portion Between Bread,True,0.0
+TR-097,2025-05-24,2025-05,TR,Yemeksepeti,Köfteci Yusuf,7,1,İstemiyorum,Welcome Menu Full Portion Between Bread,True,0.0
+TR-097,2025-05-24,2025-05,TR,Yemeksepeti,Köfteci Yusuf,8,1,İstemiyorum,Welcome Menu Full Portion Between Bread,True,0.0
+TR-097,2025-05-24,2025-05,TR,Yemeksepeti,Köfteci Yusuf,9,1,İstemiyorum,Welcome Menu Full Portion Between Bread,True,0.0
+TR-097,2025-05-24,2025-05,TR,Yemeksepeti,Köfteci Yusuf,10,1,Promosyon İstemiyorum,Welcome Menu Full Portion Between Bread,True,0.0
+TR-097,2025-05-24,2025-05,TR,Yemeksepeti,Köfteci Yusuf,11,1,Burger Menu (Double Meatballs),Burger Menu (Double Meatballs),False,240.0
+TR-097,2025-05-24,2025-05,TR,Yemeksepeti,Köfteci Yusuf,12,1,Çiftli Burger,Burger Menu (Double Meatballs),True,0.0
+TR-097,2025-05-24,2025-05,TR,Yemeksepeti,Köfteci Yusuf,13,1,Coca-Cola (20 cl.),Burger Menu (Double Meatballs),True,0.0
+TR-097,2025-05-24,2025-05,TR,Yemeksepeti,Köfteci Yusuf,14,1,İstemiyorum,Burger Menu (Double Meatballs),True,0.0
+TR-097,2025-05-24,2025-05,TR,Yemeksepeti,Köfteci Yusuf,15,1,İstemiyorum,Burger Menu (Double Meatballs),True,0.0
+TR-097,2025-05-24,2025-05,TR,Yemeksepeti,Köfteci Yusuf,16,1,İstemiyorum,Burger Menu (Double Meatballs),True,0.0
+TR-097,2025-05-24,2025-05,TR,Yemeksepeti,Köfteci Yusuf,17,1,İstemiyorum,Burger Menu (Double Meatballs),True,0.0
+TR-097,2025-05-24,2025-05,TR,Yemeksepeti,Köfteci Yusuf,18,1,Promosyon İstemiyorum,Burger Menu (Double Meatballs),True,0.0
+TR-098,2025-05-26,2025-05,TR,Yemeksepeti,Popeyes,1,1,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,False,489.0
+TR-098,2025-05-26,2025-05,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-098,2025-05-26,2025-05,TR,Yemeksepeti,Popeyes,3,1,Popeyes® XL Sandviç,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-098,2025-05-26,2025-05,TR,Yemeksepeti,Popeyes,4,1,8'li Nuggets,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-098,2025-05-26,2025-05,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Kova Boy),Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-098,2025-05-26,2025-05,TR,Yemeksepeti,Popeyes,6,1,4'lü Soğan Halkası,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-098,2025-05-26,2025-05,TR,Yemeksepeti,Popeyes,7,1,Coca-Cola (1 L.),Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-098,2025-05-26,2025-05,TR,Yemeksepeti,Popeyes,8,1,Acılı Mayonez Sos,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-098,2025-05-26,2025-05,TR,Yemeksepeti,Popeyes,9,1,Acılı Mayonez Sos,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-098,2025-05-26,2025-05,TR,Yemeksepeti,Popeyes,10,1,4'lü Nuggets,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-098,2025-05-26,2025-05,TR,Yemeksepeti,Popeyes,11,1,Promosyon Tatlı İstemiyorum,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-098,2025-05-26,2025-05,TR,Yemeksepeti,Popeyes,12,1,Promosyon Ekstra İçecek İstemiyorum,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-099,2025-05-27,2025-05,TR,Yemeksepeti,Domino's Pizza,1,1,Büyük Boy Pizza + Çikolatalı Sufle,Büyük Boy Pizza + Çikolatalı Sufle,False,515.0
+TR-099,2025-05-27,2025-05,TR,Yemeksepeti,Domino's Pizza,2,1,XL Boy Pizza,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-099,2025-05-27,2025-05,TR,Yemeksepeti,Domino's Pizza,3,1,Çikolatalı Sufle,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-099,2025-05-27,2025-05,TR,Yemeksepeti,Domino's Pizza,4,1,Promosyon İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-099,2025-05-27,2025-05,TR,Yemeksepeti,Domino's Pizza,5,1,Promosyon İçecek İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-099,2025-05-27,2025-05,TR,Yemeksepeti,Domino's Pizza,6,1,Promosyon Tatlı İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-099,2025-05-27,2025-05,TR,Yemeksepeti,Domino's Pizza,7,1,Promosyon Sos İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-100,2025-05-30,2025-05,TR,Yemeksepeti,Popeyes,1,1,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,False,485.0
+TR-100,2025-05-30,2025-05,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-100,2025-05-30,2025-05,TR,Yemeksepeti,Popeyes,3,1,Popeyes® XL Sandviç,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-100,2025-05-30,2025-05,TR,Yemeksepeti,Popeyes,4,1,8'li Nuggets,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-100,2025-05-30,2025-05,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Kova Boy),Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-100,2025-05-30,2025-05,TR,Yemeksepeti,Popeyes,6,1,4'lü Soğan Halkası,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-100,2025-05-30,2025-05,TR,Yemeksepeti,Popeyes,7,1,Coca-Cola (1 L.),Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-100,2025-05-30,2025-05,TR,Yemeksepeti,Popeyes,8,1,Sarımsaklı Mayonez,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-100,2025-05-30,2025-05,TR,Yemeksepeti,Popeyes,9,1,Sarımsaklı Mayonez,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-100,2025-05-30,2025-05,TR,Yemeksepeti,Popeyes,10,1,4'lü Nuggets,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-100,2025-05-30,2025-05,TR,Yemeksepeti,Popeyes,11,1,Promosyon Tatlı İstemiyorum,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-100,2025-05-30,2025-05,TR,Yemeksepeti,Popeyes,12,1,Promosyon Ekstra İçecek İstemiyorum,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-101,2025-06-03,2025-06,TR,Yemeksepeti,Popeyes,1,1,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,False,470.0
+TR-101,2025-06-03,2025-06,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-101,2025-06-03,2025-06,TR,Yemeksepeti,Popeyes,3,1,Popeyes® XL Sandviç,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-101,2025-06-03,2025-06,TR,Yemeksepeti,Popeyes,4,1,8'li Nuggets,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-101,2025-06-03,2025-06,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Mega Boy),Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-101,2025-06-03,2025-06,TR,Yemeksepeti,Popeyes,6,1,4'lü Soğan Halkası,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-101,2025-06-03,2025-06,TR,Yemeksepeti,Popeyes,7,1,Coca-Cola (1 L.),Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-101,2025-06-03,2025-06,TR,Yemeksepeti,Popeyes,8,1,Sarımsaklı Mayonez,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-101,2025-06-03,2025-06,TR,Yemeksepeti,Popeyes,9,1,Sarımsaklı Mayonez,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-101,2025-06-03,2025-06,TR,Yemeksepeti,Popeyes,10,1,4'lü Nuggets,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-101,2025-06-03,2025-06,TR,Yemeksepeti,Popeyes,11,1,Promosyon Tatlı İstemiyorum,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-101,2025-06-03,2025-06,TR,Yemeksepeti,Popeyes,12,1,Promosyon Ekstra İçecek İstemiyorum,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-102,2025-06-05,2025-06,TR,Yemeksepeti,Maydonoz Döner,1,2,Maytako (Tavuk Dönerden) 2 Adet,Maytako (Tavuk Dönerden) 2 Adet,False,440.0
+TR-102,2025-06-05,2025-06,TR,Yemeksepeti,Maydonoz Döner,2,1,Maytako (Tavuk Dönerden),Maytako (Tavuk Dönerden) 2 Adet,True,0.0
+TR-102,2025-06-05,2025-06,TR,Yemeksepeti,Maydonoz Döner,3,1,Maytako (Tavuk Dönerden),Maytako (Tavuk Dönerden) 2 Adet,True,0.0
+TR-102,2025-06-05,2025-06,TR,Yemeksepeti,Maydonoz Döner,4,1,No,Maytako (Tavuk Dönerden) 2 Adet,True,0.0
+TR-103,2025-06-06,2025-06,TR,Yemeksepeti,Popeyes,1,1,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,False,510.0
+TR-103,2025-06-06,2025-06,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-103,2025-06-06,2025-06,TR,Yemeksepeti,Popeyes,3,1,Popeyes® XL Sandviç,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-103,2025-06-06,2025-06,TR,Yemeksepeti,Popeyes,4,1,8'li Nuggets,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-103,2025-06-06,2025-06,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Kova Boy),Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-103,2025-06-06,2025-06,TR,Yemeksepeti,Popeyes,6,1,12'li Soğan Halkası,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-103,2025-06-06,2025-06,TR,Yemeksepeti,Popeyes,7,1,Coca-Cola Zero Sugar (1 L.),Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-103,2025-06-06,2025-06,TR,Yemeksepeti,Popeyes,8,1,Sarımsaklı Mayonez,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-103,2025-06-06,2025-06,TR,Yemeksepeti,Popeyes,9,1,Sarımsaklı Mayonez,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-103,2025-06-06,2025-06,TR,Yemeksepeti,Popeyes,10,1,4'lü Nuggets,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-103,2025-06-06,2025-06,TR,Yemeksepeti,Popeyes,11,1,Promosyon Tatlı İstemiyorum,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-103,2025-06-06,2025-06,TR,Yemeksepeti,Popeyes,12,1,Promosyon Ekstra İçecek İstemiyorum,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-103,2025-06-06,2025-06,TR,Yemeksepeti,Popeyes,13,2,Chipotle Sos,Chipotle Sos,False,16.0
+TR-103,2025-06-06,2025-06,TR,Yemeksepeti,Popeyes,14,1,Acılı Barbekü Sos,Acılı Barbekü Sos,False,8.0
+TR-104,2025-06-07,2025-06,TR,Yemeksepeti,Maydonoz Döner,1,2,Maytako (Tavuk Dönerden) 2 Adet,Maytako (Tavuk Dönerden) 2 Adet,False,440.0
+TR-104,2025-06-07,2025-06,TR,Yemeksepeti,Maydonoz Döner,2,1,Maytako (Tavuk Dönerden),Maytako (Tavuk Dönerden) 2 Adet,True,0.0
+TR-104,2025-06-07,2025-06,TR,Yemeksepeti,Maydonoz Döner,3,1,Maytako (Tavuk Dönerden),Maytako (Tavuk Dönerden) 2 Adet,True,0.0
+TR-104,2025-06-07,2025-06,TR,Yemeksepeti,Maydonoz Döner,4,1,No,Maytako (Tavuk Dönerden) 2 Adet,True,0.0
+TR-105,2025-06-10,2025-06,TR,Yemeksepeti,Popeyes,1,1,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,False,485.0
+TR-105,2025-06-10,2025-06,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-105,2025-06-10,2025-06,TR,Yemeksepeti,Popeyes,3,1,Popeyes® XL Sandviç,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-105,2025-06-10,2025-06,TR,Yemeksepeti,Popeyes,4,1,8'li Nuggets,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-105,2025-06-10,2025-06,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Kova Boy),Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-105,2025-06-10,2025-06,TR,Yemeksepeti,Popeyes,6,1,4'lü Soğan Halkası,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-105,2025-06-10,2025-06,TR,Yemeksepeti,Popeyes,7,1,Coca-Cola (1 L.),Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-105,2025-06-10,2025-06,TR,Yemeksepeti,Popeyes,8,1,Sarımsaklı Mayonez,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-105,2025-06-10,2025-06,TR,Yemeksepeti,Popeyes,9,1,Sarımsaklı Mayonez,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-105,2025-06-10,2025-06,TR,Yemeksepeti,Popeyes,10,1,4'lü Nuggets,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-105,2025-06-10,2025-06,TR,Yemeksepeti,Popeyes,11,1,Promosyon Tatlı İstemiyorum,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-105,2025-06-10,2025-06,TR,Yemeksepeti,Popeyes,12,1,Promosyon Ekstra İçecek İstemiyorum,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-106,2025-06-10,2025-06,TR,Yemeksepeti,Subway,1,1,Teriyaki Tavuk Sandviç (30 cm.) Menü,Teriyaki Tavuk Sandviç (30 cm.) Menü,False,415.0
+TR-106,2025-06-10,2025-06,TR,Yemeksepeti,Subway,2,1,Teriyaki Tavuk Sandviç (30 cm.),Teriyaki Tavuk Sandviç (30 cm.) Menü,True,0.0
+TR-106,2025-06-10,2025-06,TR,Yemeksepeti,Subway,3,1,Fırında Patates,Teriyaki Tavuk Sandviç (30 cm.) Menü,True,0.0
+TR-106,2025-06-10,2025-06,TR,Yemeksepeti,Subway,4,1,Fuse Tea Mango (33 cl. ),Teriyaki Tavuk Sandviç (30 cm.) Menü,True,0.0
+TR-106,2025-06-10,2025-06,TR,Yemeksepeti,Subway,5,1,Fırında Patates,Teriyaki Tavuk Sandviç (30 cm.) Menü,True,0.0
+TR-106,2025-06-10,2025-06,TR,Yemeksepeti,Subway,6,1,Promosyon Dondurma İstemiyorum,Teriyaki Tavuk Sandviç (30 cm.) Menü,True,0.0
+TR-106,2025-06-10,2025-06,TR,Yemeksepeti,Subway,7,1,Duble Çikolatalı Kurabiye,Duble Çikolatalı Kurabiye,False,65.0
+TR-107,2025-06-13,2025-06,TR,Yemeksepeti,Domino's Pizza,1,1,Büyük Boy Pizza + Çikolatalı Sufle,Büyük Boy Pizza + Çikolatalı Sufle,False,515.0
+TR-107,2025-06-13,2025-06,TR,Yemeksepeti,Domino's Pizza,2,1,Büyük Boy Pizza,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-107,2025-06-13,2025-06,TR,Yemeksepeti,Domino's Pizza,3,1,Çikolatalı Sufle,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-107,2025-06-13,2025-06,TR,Yemeksepeti,Domino's Pizza,4,1,Promosyon İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-107,2025-06-13,2025-06,TR,Yemeksepeti,Domino's Pizza,5,1,Promosyon İçecek İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-107,2025-06-13,2025-06,TR,Yemeksepeti,Domino's Pizza,6,1,Promosyon Tatlı İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-107,2025-06-13,2025-06,TR,Yemeksepeti,Domino's Pizza,7,1,Promosyon Sos İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-108,2025-06-14,2025-06,TR,Yemeksepeti,Popeyes,1,1,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,False,485.0
+TR-108,2025-06-14,2025-06,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandviç,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-108,2025-06-14,2025-06,TR,Yemeksepeti,Popeyes,3,1,Popeyes® XL Sandviç,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-108,2025-06-14,2025-06,TR,Yemeksepeti,Popeyes,4,1,8'li Nuggets,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-108,2025-06-14,2025-06,TR,Yemeksepeti,Popeyes,5,1,Patates Kızartması (Kova Boy),Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-108,2025-06-14,2025-06,TR,Yemeksepeti,Popeyes,6,1,4'lü Soğan Halkası,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-108,2025-06-14,2025-06,TR,Yemeksepeti,Popeyes,7,1,Fuse Tea Şeftali (1 L.),Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-108,2025-06-14,2025-06,TR,Yemeksepeti,Popeyes,8,1,Sarımsaklı Mayonez,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-108,2025-06-14,2025-06,TR,Yemeksepeti,Popeyes,9,1,Sarımsaklı Mayonez,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-108,2025-06-14,2025-06,TR,Yemeksepeti,Popeyes,10,1,4'lü Nuggets,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-108,2025-06-14,2025-06,TR,Yemeksepeti,Popeyes,11,1,Promosyon Tatlı İstemiyorum,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-108,2025-06-14,2025-06,TR,Yemeksepeti,Popeyes,12,1,Promosyon Ekstra İçecek İstemiyorum,Yemeksepeti Özel 2 Kişilik Ekonomik Menü,True,0.0
+TR-108,2025-06-14,2025-06,TR,Yemeksepeti,Popeyes,13,2,Sarımsaklı Mayonez,Sarımsaklı Mayonez,False,12.0
+TR-109,2025-06-17,2025-06,TR,Yemeksepeti,McDonald's,1,1,Double Quarter Pounder® with Cheese Menu,Double Quarter Pounder® with Cheese Menu,False,595.0
+TR-109,2025-06-17,2025-06,TR,Yemeksepeti,McDonald's,2,1,Double Quarter Pounder® with Cheese,Double Quarter Pounder® with Cheese Menu,True,0.0
+TR-109,2025-06-17,2025-06,TR,Yemeksepeti,McDonald's,3,1,Large,Double Quarter Pounder® with Cheese Menu,True,0.0
+TR-109,2025-06-17,2025-06,TR,Yemeksepeti,McDonald's,4,1,Ketchup,Double Quarter Pounder® with Cheese Menu,True,0.0
+TR-109,2025-06-17,2025-06,TR,Yemeksepeti,McDonald's,5,1,Garlic Mayonnaise,Double Quarter Pounder® with Cheese Menu,True,0.0
+TR-109,2025-06-17,2025-06,TR,Yemeksepeti,McDonald's,6,1,Promotional Barbecue & Buffalo & Honey Mustard & Ranch Sauces,Double Quarter Pounder® with Cheese Menu,True,0.0
+TR-109,2025-06-17,2025-06,TR,Yemeksepeti,McDonald's,7,1,No,Double Quarter Pounder® with Cheese Menu,True,0.0
+TR-109,2025-06-17,2025-06,TR,Yemeksepeti,McDonald's,8,1,Promotional Chicken McNuggets® - 9 Pieces,Double Quarter Pounder® with Cheese Menu,True,0.0
+TR-110,2025-06-18,2025-06,TR,Yemeksepeti,Maydonoz Döner,1,1,Algida Menüsü (Maytako (Tavuk Dönerden)),Algida Menüsü (Maytako (Tavuk Dönerden)),False,285.0
+TR-110,2025-06-18,2025-06,TR,Yemeksepeti,Maydonoz Döner,2,1,Maytako (Tavuk Dönerden),Algida Menüsü (Maytako (Tavuk Dönerden)),True,0.0
+TR-110,2025-06-18,2025-06,TR,Yemeksepeti,Maydonoz Döner,3,1,Maytako (Tavuk Dönerden),Algida Menüsü (Maytako (Tavuk Dönerden)),True,0.0
+TR-110,2025-06-18,2025-06,TR,Yemeksepeti,Maydonoz Döner,4,1,Magnum Mini Badem (60 gr.),Algida Menüsü (Maytako (Tavuk Dönerden)),True,0.0
+TR-110,2025-06-18,2025-06,TR,Yemeksepeti,Maydonoz Döner,5,1,Pepsi Max (33 cl.),Algida Menüsü (Maytako (Tavuk Dönerden)),True,0.0
+TR-110,2025-06-18,2025-06,TR,Yemeksepeti,Maydonoz Döner,6,1,Maytako (Tavuk Dönerden) 2 Adet,Maytako (Tavuk Dönerden) 2 Adet,False,220.0
+TR-110,2025-06-18,2025-06,TR,Yemeksepeti,Maydonoz Döner,7,1,Maytako (Tavuk Dönerden),Maytako (Tavuk Dönerden) 2 Adet,True,0.0
+TR-110,2025-06-18,2025-06,TR,Yemeksepeti,Maydonoz Döner,8,1,Maytako (Tavuk Dönerden),Maytako (Tavuk Dönerden) 2 Adet,True,0.0
+TR-110,2025-06-18,2025-06,TR,Yemeksepeti,Maydonoz Döner,9,1,No,Maytako (Tavuk Dönerden) 2 Adet,True,0.0
+TR-111,2025-06-19,2025-06,TR,Yemeksepeti,Domino's Pizza,1,1,Büyük Boy Pizza + Çikolatalı Sufle,Büyük Boy Pizza + Çikolatalı Sufle,False,515.0
+TR-111,2025-06-19,2025-06,TR,Yemeksepeti,Domino's Pizza,2,1,Büyük Boy Pizza,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-111,2025-06-19,2025-06,TR,Yemeksepeti,Domino's Pizza,3,1,Çikolatalı Sufle,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-111,2025-06-19,2025-06,TR,Yemeksepeti,Domino's Pizza,4,1,Promosyon İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-111,2025-06-19,2025-06,TR,Yemeksepeti,Domino's Pizza,5,1,Promosyon İçecek İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-111,2025-06-19,2025-06,TR,Yemeksepeti,Domino's Pizza,6,1,Promosyon Tatlı İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-111,2025-06-19,2025-06,TR,Yemeksepeti,Domino's Pizza,7,1,Promosyon Sos İstemiyorum,Büyük Boy Pizza + Çikolatalı Sufle,True,0.0
+TR-112,2025-06-24,2025-06,TR,Yemeksepeti,Popeyes,1,1,Yemeksepeti Special 2-Person Economic Menu,Yemeksepeti Special 2-Person Economic Menu,False,485.0
+TR-112,2025-06-24,2025-06,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandwich,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-112,2025-06-24,2025-06,TR,Yemeksepeti,Popeyes,3,1,Popeyes® XL Sandwich,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-112,2025-06-24,2025-06,TR,Yemeksepeti,Popeyes,4,1,8-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-112,2025-06-24,2025-06,TR,Yemeksepeti,Popeyes,5,1,French Fries (Bucket),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-112,2025-06-24,2025-06,TR,Yemeksepeti,Popeyes,6,1,4 pcs Onion Rings,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-112,2025-06-24,2025-06,TR,Yemeksepeti,Popeyes,7,1,Coca-Cola (1 L.),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-112,2025-06-24,2025-06,TR,Yemeksepeti,Popeyes,8,1,Garlic Mayonnaise,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-112,2025-06-24,2025-06,TR,Yemeksepeti,Popeyes,9,1,Garlic Mayonnaise,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-112,2025-06-24,2025-06,TR,Yemeksepeti,Popeyes,10,1,4-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-112,2025-06-24,2025-06,TR,Yemeksepeti,Popeyes,11,1,No Promotional Dessert,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-112,2025-06-24,2025-06,TR,Yemeksepeti,Popeyes,12,1,No Promotional Extra Drink,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-112,2025-06-24,2025-06,TR,Yemeksepeti,Popeyes,13,2,Garlic Mayonnaise,Garlic Mayonnaise,False,12.0
+TR-113,2025-06-25,2025-06,TR,Yemeksepeti,Maydonoz Döner,1,1,Algida Menüsü (Maytako (Tavuk Dönerden)),Algida Menüsü (Maytako (Tavuk Dönerden)),False,285.0
+TR-113,2025-06-25,2025-06,TR,Yemeksepeti,Maydonoz Döner,2,1,Maytako (Tavuk Dönerden),Algida Menüsü (Maytako (Tavuk Dönerden)),True,0.0
+TR-113,2025-06-25,2025-06,TR,Yemeksepeti,Maydonoz Döner,3,1,Maytako (Tavuk Dönerden),Algida Menüsü (Maytako (Tavuk Dönerden)),True,0.0
+TR-113,2025-06-25,2025-06,TR,Yemeksepeti,Maydonoz Döner,4,1,Magnum Mini Badem (60 gr.),Algida Menüsü (Maytako (Tavuk Dönerden)),True,0.0
+TR-113,2025-06-25,2025-06,TR,Yemeksepeti,Maydonoz Döner,5,1,Pepsi Max (33 cl.),Algida Menüsü (Maytako (Tavuk Dönerden)),True,0.0
+TR-113,2025-06-25,2025-06,TR,Yemeksepeti,Maydonoz Döner,6,1,Su (50 cl.),Su (50 cl.),False,15.0
+TR-114,2025-06-26,2025-06,TR,Yemeksepeti,McDonald's,1,1,Double McChicken® Menu,Double McChicken® Menu,False,495.0
+TR-114,2025-06-26,2025-06,TR,Yemeksepeti,McDonald's,2,1,Large,Double McChicken® Menu,True,0.0
+TR-114,2025-06-26,2025-06,TR,Yemeksepeti,McDonald's,3,1,Garlic Mayonnaise,Double McChicken® Menu,True,0.0
+TR-114,2025-06-26,2025-06,TR,Yemeksepeti,McDonald's,4,1,Promotional Barbecue & Buffalo & Honey Mustard & Ranch Sauces,Double McChicken® Menu,True,0.0
+TR-114,2025-06-26,2025-06,TR,Yemeksepeti,McDonald's,5,1,No,Double McChicken® Menu,True,0.0
+TR-114,2025-06-26,2025-06,TR,Yemeksepeti,McDonald's,6,1,Promotional Chicken McNuggets® - 9 Pieces,Double McChicken® Menu,True,0.0
+TR-114,2025-06-26,2025-06,TR,Yemeksepeti,McDonald's,7,1,No,Double McChicken® Menu,True,0.0
+TR-114,2025-06-26,2025-06,TR,Yemeksepeti,McDonald's,8,1,Double McChicken®,Double McChicken® Menu,True,0.0
+TR-114,2025-06-26,2025-06,TR,Yemeksepeti,McDonald's,9,1,Ketchup (Packet),Ketchup (Packet),False,5.0
+TR-115,2025-06-28,2025-06,TR,Yemeksepeti,Domino's Pizza,1,1,Large Pizza + Chocolate Soufflé,Large Pizza + Chocolate Soufflé,False,515.0
+TR-115,2025-06-28,2025-06,TR,Yemeksepeti,Domino's Pizza,2,1,Large Pizza,Large Pizza + Chocolate Soufflé,True,0.0
+TR-115,2025-06-28,2025-06,TR,Yemeksepeti,Domino's Pizza,3,1,Chocolate Soufflé,Large Pizza + Chocolate Soufflé,True,0.0
+TR-115,2025-06-28,2025-06,TR,Yemeksepeti,Domino's Pizza,4,1,I Don't Want Promotion,Large Pizza + Chocolate Soufflé,True,0.0
+TR-115,2025-06-28,2025-06,TR,Yemeksepeti,Domino's Pizza,5,1,I Don't Want Promotional Drinks,Large Pizza + Chocolate Soufflé,True,0.0
+TR-115,2025-06-28,2025-06,TR,Yemeksepeti,Domino's Pizza,6,1,Promotion I Don't Want Dessert,Large Pizza + Chocolate Soufflé,True,0.0
+TR-115,2025-06-28,2025-06,TR,Yemeksepeti,Domino's Pizza,7,1,I Don't Want Promotional Sauce,Large Pizza + Chocolate Soufflé,True,0.0
+TR-116,2025-06-29,2025-06,TR,Yemeksepeti,Popeyes,1,1,Maxi XL Menu,Maxi XL Menu,False,375.0
+TR-116,2025-06-29,2025-06,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandwich,Maxi XL Menu,True,0.0
+TR-116,2025-06-29,2025-06,TR,Yemeksepeti,Popeyes,3,1,2 Spicy Wings,Maxi XL Menu,True,0.0
+TR-116,2025-06-29,2025-06,TR,Yemeksepeti,Popeyes,4,1,4-Piece Nuggets,Maxi XL Menu,True,0.0
+TR-116,2025-06-29,2025-06,TR,Yemeksepeti,Popeyes,5,1,French Fries (Medium),Maxi XL Menu,True,0.0
+TR-116,2025-06-29,2025-06,TR,Yemeksepeti,Popeyes,6,1,Coca-Cola Zero Sugar (33 cl),Maxi XL Menu,True,0.0
+TR-116,2025-06-29,2025-06,TR,Yemeksepeti,Popeyes,7,1,Garlic Mayonnaise,Maxi XL Menu,True,0.0
+TR-116,2025-06-29,2025-06,TR,Yemeksepeti,Popeyes,8,1,Garlic Mayonnaise,Maxi XL Menu,True,0.0
+TR-116,2025-06-29,2025-06,TR,Yemeksepeti,Popeyes,9,1,4-Piece Nuggets,Maxi XL Menu,True,0.0
+TR-116,2025-06-29,2025-06,TR,Yemeksepeti,Popeyes,10,1,No Promotional Dessert,Maxi XL Menu,True,0.0
+TR-116,2025-06-29,2025-06,TR,Yemeksepeti,Popeyes,11,1,No Promotional Extra Drink,Maxi XL Menu,True,0.0
+TR-117,2025-09-30,2025-09,TR,Yemeksepeti,Domino's Pizza,1,1,Türkiye Pizza Günleri - Pizza X-Large (12 Dilim) Seçili Pizzalar,Türkiye Pizza Günleri - Pizza X-Large (12 Dilim) Seçili Pizzalar,False,490.0
+TR-117,2025-09-30,2025-09,TR,Yemeksepeti,Domino's Pizza,2,1,Chicken Pizza (XL),Türkiye Pizza Günleri - Pizza X-Large (12 Dilim) Seçili Pizzalar,True,0.0
+TR-117,2025-09-30,2025-09,TR,Yemeksepeti,Domino's Pizza,3,1,I Dont Want Promotion,Türkiye Pizza Günleri - Pizza X-Large (12 Dilim) Seçili Pizzalar,True,0.0
+TR-117,2025-09-30,2025-09,TR,Yemeksepeti,Domino's Pizza,4,1,I Dont Want Promotional Sauce,Türkiye Pizza Günleri - Pizza X-Large (12 Dilim) Seçili Pizzalar,True,0.0
+TR-117,2025-09-30,2025-09,TR,Yemeksepeti,Domino's Pizza,5,1,Promotional Want Dessert,Türkiye Pizza Günleri - Pizza X-Large (12 Dilim) Seçili Pizzalar,True,0.0
+TR-117,2025-09-30,2025-09,TR,Yemeksepeti,Domino's Pizza,6,1,I Dont Want Promotional Drinks,Türkiye Pizza Günleri - Pizza X-Large (12 Dilim) Seçili Pizzalar,True,0.0
+TR-117,2025-09-30,2025-09,TR,Yemeksepeti,Domino's Pizza,7,1,Ketchup,Ketchup,False,5.0
+TR-117,2025-09-30,2025-09,TR,Yemeksepeti,Domino's Pizza,8,1,Garlic bread,Garlic bread,False,55.0
+TR-118,2025-10-01,2025-10,TR,Yemeksepeti,Popeyes,1,1,Yemeksepeti Special 2-Person Economic Menu,Yemeksepeti Special 2-Person Economic Menu,False,454.0
+TR-118,2025-10-01,2025-10,TR,Yemeksepeti,Popeyes,2,1,Popchicken,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-118,2025-10-01,2025-10,TR,Yemeksepeti,Popeyes,3,1,Popchicken,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-118,2025-10-01,2025-10,TR,Yemeksepeti,Popeyes,4,1,8-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-118,2025-10-01,2025-10,TR,Yemeksepeti,Popeyes,5,1,French Fries (Medium),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-118,2025-10-01,2025-10,TR,Yemeksepeti,Popeyes,6,1,4 pcs Onion Rings,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-118,2025-10-01,2025-10,TR,Yemeksepeti,Popeyes,7,1,Sprite (1 L.),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-118,2025-10-01,2025-10,TR,Yemeksepeti,Popeyes,8,1,Spicy Mayonnaise Sauce,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-118,2025-10-01,2025-10,TR,Yemeksepeti,Popeyes,9,1,Chipotle Sauce,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-118,2025-10-01,2025-10,TR,Yemeksepeti,Popeyes,10,1,4-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-118,2025-10-01,2025-10,TR,Yemeksepeti,Popeyes,11,1,No Promotional Dessert,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-118,2025-10-01,2025-10,TR,Yemeksepeti,Popeyes,12,1,No Promotional Extra Drink,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-118,2025-10-01,2025-10,TR,Yemeksepeti,Popeyes,13,1,Spicy Barbecue Sauce,Spicy Barbecue Sauce,False,8.0
+TR-119,2025-10-04,2025-10,TR,Yemeksepeti,Maydonoz Döner,1,1,2'li Maytako Menü (Tavuk Dönerden),2'li Maytako Menü (Tavuk Dönerden),False,425.0
+TR-119,2025-10-04,2025-10,TR,Yemeksepeti,Maydonoz Döner,2,1,Maytako (Tavuk Dönerden),2'li Maytako Menü (Tavuk Dönerden),True,0.0
+TR-119,2025-10-04,2025-10,TR,Yemeksepeti,Maydonoz Döner,3,1,Maytako (Tavuk Dönerden),2'li Maytako Menü (Tavuk Dönerden),True,0.0
+TR-119,2025-10-04,2025-10,TR,Yemeksepeti,Maydonoz Döner,4,1,2'li Külah Patates Kızartması İstiyorum,2'li Maytako Menü (Tavuk Dönerden),True,0.0
+TR-119,2025-10-04,2025-10,TR,Yemeksepeti,Maydonoz Döner,5,1,Pepsi Zero Sugar (33 cl.),2'li Maytako Menü (Tavuk Dönerden),True,0.0
+TR-119,2025-10-04,2025-10,TR,Yemeksepeti,Maydonoz Döner,6,1,No,2'li Maytako Menü (Tavuk Dönerden),True,0.0
+TR-120,2025-10-05,2025-10,TR,Yemeksepeti,Popeyes,1,1,Yemeksepeti Special 2-Person Economic Menu,Yemeksepeti Special 2-Person Economic Menu,False,494.0
+TR-120,2025-10-05,2025-10,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandwich,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-120,2025-10-05,2025-10,TR,Yemeksepeti,Popeyes,3,1,Popeyes® XL Sandwich,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-120,2025-10-05,2025-10,TR,Yemeksepeti,Popeyes,4,1,8-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-120,2025-10-05,2025-10,TR,Yemeksepeti,Popeyes,5,1,French Fries (Medium),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-120,2025-10-05,2025-10,TR,Yemeksepeti,Popeyes,6,1,4 pcs Onion Rings,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-120,2025-10-05,2025-10,TR,Yemeksepeti,Popeyes,7,1,Coca-Cola Zero Sugar (1 L.),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-120,2025-10-05,2025-10,TR,Yemeksepeti,Popeyes,8,1,Spicy Mayonnaise Sauce,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-120,2025-10-05,2025-10,TR,Yemeksepeti,Popeyes,9,1,Spicy Mayonnaise Sauce,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-120,2025-10-05,2025-10,TR,Yemeksepeti,Popeyes,10,1,4-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-120,2025-10-05,2025-10,TR,Yemeksepeti,Popeyes,11,1,No Promotional Dessert,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-120,2025-10-05,2025-10,TR,Yemeksepeti,Popeyes,12,1,No Promotional Extra Drink,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-120,2025-10-05,2025-10,TR,Yemeksepeti,Popeyes,13,1,Chipotle Sauce,Chipotle Sauce,False,8.0
+TR-121,2025-10-10,2025-10,TR,Yemeksepeti,Popeyes,1,1,Yemeksepeti Special 2-Person Economic Menu,Yemeksepeti Special 2-Person Economic Menu,False,539.0
+TR-121,2025-10-10,2025-10,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandwich,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-121,2025-10-10,2025-10,TR,Yemeksepeti,Popeyes,3,1,Popeyes® XL Sandwich,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-121,2025-10-10,2025-10,TR,Yemeksepeti,Popeyes,4,1,8-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-121,2025-10-10,2025-10,TR,Yemeksepeti,Popeyes,5,1,French Fries (Mega),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-121,2025-10-10,2025-10,TR,Yemeksepeti,Popeyes,6,1,4 pcs Onion Rings,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-121,2025-10-10,2025-10,TR,Yemeksepeti,Popeyes,7,1,Coca-Cola Zero Sugar (1 L.),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-121,2025-10-10,2025-10,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sauce,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-121,2025-10-10,2025-10,TR,Yemeksepeti,Popeyes,9,1,Garlic Mayonnaise,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-121,2025-10-10,2025-10,TR,Yemeksepeti,Popeyes,10,1,4-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-121,2025-10-10,2025-10,TR,Yemeksepeti,Popeyes,11,1,No Promotional Dessert,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-121,2025-10-10,2025-10,TR,Yemeksepeti,Popeyes,12,1,No Promotional Extra Drink,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-122,2025-10-17,2025-10,TR,Yemeksepeti,Burger King,1,1,Coca-Cola Deal (Match Menu),Coca-Cola Deal (Match Menu),False,527.0
+TR-122,2025-10-17,2025-10,TR,Yemeksepeti,Burger King,2,1,Big King®,Coca-Cola Deal (Match Menu),True,0.0
+TR-122,2025-10-17,2025-10,TR,Yemeksepeti,Burger King,3,1,Chicken Big King®,Coca-Cola Deal (Match Menu),True,0.0
+TR-122,2025-10-17,2025-10,TR,Yemeksepeti,Burger King,4,1,Soğan Halkaları (6'lı),Coca-Cola Deal (Match Menu),True,0.0
+TR-122,2025-10-17,2025-10,TR,Yemeksepeti,Burger King,5,1,Crinkle Fries (Bucket),Coca-Cola Deal (Match Menu),True,0.0
+TR-122,2025-10-17,2025-10,TR,Yemeksepeti,Burger King,6,1,Coca-Cola Zero Sugar (1 L),Coca-Cola Deal (Match Menu),True,0.0
+TR-122,2025-10-17,2025-10,TR,Yemeksepeti,Burger King,7,1,Garlic Mayonnaise,Coca-Cola Deal (Match Menu),True,0.0
+TR-122,2025-10-17,2025-10,TR,Yemeksepeti,Burger King,8,1,Garlic Mayonnaise,Coca-Cola Deal (Match Menu),True,0.0
+TR-122,2025-10-17,2025-10,TR,Yemeksepeti,Burger King,9,1,BK King Nuggets® (9 pcs),Coca-Cola Deal (Match Menu),True,0.0
+TR-122,2025-10-17,2025-10,TR,Yemeksepeti,Burger King,10,1,No Dessert in Promotion,Coca-Cola Deal (Match Menu),True,0.0
+TR-122,2025-10-17,2025-10,TR,Yemeksepeti,Burger King,11,1,No Extra Drink in Promotion,Coca-Cola Deal (Match Menu),True,0.0
+TR-123,2025-10-18,2025-10,TR,Yemeksepeti,Popeyes,1,1,Yemeksepeti Special 2-Person Economic Menu,Yemeksepeti Special 2-Person Economic Menu,False,512.0
+TR-123,2025-10-18,2025-10,TR,Yemeksepeti,Popeyes,2,1,Popchicken,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-123,2025-10-18,2025-10,TR,Yemeksepeti,Popeyes,3,1,Popeyes® XL Sandwich,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-123,2025-10-18,2025-10,TR,Yemeksepeti,Popeyes,4,1,8-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-123,2025-10-18,2025-10,TR,Yemeksepeti,Popeyes,5,1,French Fries (Large),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-123,2025-10-18,2025-10,TR,Yemeksepeti,Popeyes,6,1,4 pcs Onion Rings,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-123,2025-10-18,2025-10,TR,Yemeksepeti,Popeyes,7,1,Sprite (1 L.),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-123,2025-10-18,2025-10,TR,Yemeksepeti,Popeyes,8,1,Garlic Mayonnaise,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-123,2025-10-18,2025-10,TR,Yemeksepeti,Popeyes,9,1,Garlic Mayonnaise,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-123,2025-10-18,2025-10,TR,Yemeksepeti,Popeyes,10,1,4-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-123,2025-10-18,2025-10,TR,Yemeksepeti,Popeyes,11,1,No Promotional Dessert,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-123,2025-10-18,2025-10,TR,Yemeksepeti,Popeyes,12,1,No Promotional Extra Drink,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-124,2025-10-21,2025-10,TR,Yemeksepeti,Pizza Bulls,1,1,Four Cheese (Medium),Four Cheese (Medium),False,389.9
+TR-124,2025-10-21,2025-10,TR,Yemeksepeti,Pizza Bulls,2,1,Water (50cl.),Water (50cl.),False,20.0
+TR-125,2025-10-22,2025-10,TR,Yemeksepeti,Popeyes,1,1,Yemeksepeti Special 2-Person Economic Menu,Yemeksepeti Special 2-Person Economic Menu,False,532.0
+TR-125,2025-10-22,2025-10,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandwich,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-125,2025-10-22,2025-10,TR,Yemeksepeti,Popeyes,3,1,Popeyes® XL Sandwich,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-125,2025-10-22,2025-10,TR,Yemeksepeti,Popeyes,4,1,8-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-125,2025-10-22,2025-10,TR,Yemeksepeti,Popeyes,5,1,French Fries (Large),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-125,2025-10-22,2025-10,TR,Yemeksepeti,Popeyes,6,1,4 pcs Onion Rings,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-125,2025-10-22,2025-10,TR,Yemeksepeti,Popeyes,7,1,Coca-Cola Zero Sugar (1 L.),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-125,2025-10-22,2025-10,TR,Yemeksepeti,Popeyes,8,1,Garlic Mayonnaise,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-125,2025-10-22,2025-10,TR,Yemeksepeti,Popeyes,9,1,Garlic Mayonnaise,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-125,2025-10-22,2025-10,TR,Yemeksepeti,Popeyes,10,1,4-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-125,2025-10-22,2025-10,TR,Yemeksepeti,Popeyes,11,1,No Promotional Dessert,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-125,2025-10-22,2025-10,TR,Yemeksepeti,Popeyes,12,1,No Promotional Extra Drink,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-126,2025-10-30,2025-10,TR,Yemeksepeti,Subway,1,1,Food Basket Special Subway® Menu,Food Basket Special Subway® Menu,False,515.0
+TR-126,2025-10-30,2025-10,TR,Yemeksepeti,Subway,2,1,Teriyaki Chicken Sandwich (15 cm.),Food Basket Special Subway® Menu,True,0.0
+TR-126,2025-10-30,2025-10,TR,Yemeksepeti,Subway,3,1,Teriyaki Chicken Sandwich (15 cm.),Food Basket Special Subway® Menu,True,0.0
+TR-126,2025-10-30,2025-10,TR,Yemeksepeti,Subway,4,1,Baked Potato,Food Basket Special Subway® Menu,True,0.0
+TR-126,2025-10-30,2025-10,TR,Yemeksepeti,Subway,5,1,Coca-Cola Zero Sugar (1 L.),Food Basket Special Subway® Menu,True,0.0
+TR-126,2025-10-30,2025-10,TR,Yemeksepeti,Subway,6,1,Double Chocolate Chip Cookies,Food Basket Special Subway® Menu,True,0.0
+TR-126,2025-10-30,2025-10,TR,Yemeksepeti,Subway,7,1,Promotion I Don&#39;t Want Ice Cream,Food Basket Special Subway® Menu,True,0.0
+TR-127,2025-10-31,2025-10,TR,Yemeksepeti,Popeyes,1,1,Yemeksepeti Special 2-Person Economic Menu,Yemeksepeti Special 2-Person Economic Menu,False,532.0
+TR-127,2025-10-31,2025-10,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandwich,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-127,2025-10-31,2025-10,TR,Yemeksepeti,Popeyes,3,1,Popeyes® XL Sandwich,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-127,2025-10-31,2025-10,TR,Yemeksepeti,Popeyes,4,1,8-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-127,2025-10-31,2025-10,TR,Yemeksepeti,Popeyes,5,1,French Fries (Large),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-127,2025-10-31,2025-10,TR,Yemeksepeti,Popeyes,6,1,4 pcs Onion Rings,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-127,2025-10-31,2025-10,TR,Yemeksepeti,Popeyes,7,1,Fuse Tea Peach (1 L.),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-127,2025-10-31,2025-10,TR,Yemeksepeti,Popeyes,8,1,Garlic Mayonnaise,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-127,2025-10-31,2025-10,TR,Yemeksepeti,Popeyes,9,1,Garlic Mayonnaise,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-127,2025-10-31,2025-10,TR,Yemeksepeti,Popeyes,10,1,4-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-127,2025-10-31,2025-10,TR,Yemeksepeti,Popeyes,11,1,No Promotional Dessert,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-127,2025-10-31,2025-10,TR,Yemeksepeti,Popeyes,12,1,No Promotional Extra Drink,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-127,2025-10-31,2025-10,TR,Yemeksepeti,Popeyes,13,1,Spicy Mayonnaise Sauce,Spicy Mayonnaise Sauce,False,8.0
+TR-128,2025-11-01,2025-11,TR,Yemeksepeti,Domino's Pizza,1,1,2 Medium Pizzas 2 Chocolate Soufflés,2 Medium Pizzas 2 Chocolate Soufflés,False,705.0
+TR-128,2025-11-01,2025-11,TR,Yemeksepeti,Domino's Pizza,2,1,Large Pizza,2 Medium Pizzas 2 Chocolate Soufflés,True,0.0
+TR-128,2025-11-01,2025-11,TR,Yemeksepeti,Domino's Pizza,3,1,Medium Pizza,2 Medium Pizzas 2 Chocolate Soufflés,True,0.0
+TR-128,2025-11-01,2025-11,TR,Yemeksepeti,Domino's Pizza,4,1,Chocolate Soufflé,2 Medium Pizzas 2 Chocolate Soufflés,True,0.0
+TR-128,2025-11-01,2025-11,TR,Yemeksepeti,Domino's Pizza,5,1,Chocolate Soufflé,2 Medium Pizzas 2 Chocolate Soufflés,True,0.0
+TR-128,2025-11-01,2025-11,TR,Yemeksepeti,Domino's Pizza,6,1,I Dont Want Promotion,2 Medium Pizzas 2 Chocolate Soufflés,True,0.0
+TR-128,2025-11-01,2025-11,TR,Yemeksepeti,Domino's Pizza,7,1,I Dont Want Promotional Drinks,2 Medium Pizzas 2 Chocolate Soufflés,True,0.0
+TR-128,2025-11-01,2025-11,TR,Yemeksepeti,Domino's Pizza,8,1,Promotional Want Dessert,2 Medium Pizzas 2 Chocolate Soufflés,True,0.0
+TR-128,2025-11-01,2025-11,TR,Yemeksepeti,Domino's Pizza,9,1,I Dont Want Promotional Sauce,2 Medium Pizzas 2 Chocolate Soufflés,True,0.0
+TR-129,2025-11-04,2025-11,TR,Yemeksepeti,Popeyes,1,1,Yemeksepeti Special 2-Person Economic Menu,Yemeksepeti Special 2-Person Economic Menu,False,552.0
+TR-129,2025-11-04,2025-11,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandwich,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-129,2025-11-04,2025-11,TR,Yemeksepeti,Popeyes,3,1,Popeyes® XL Sandwich,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-129,2025-11-04,2025-11,TR,Yemeksepeti,Popeyes,4,1,8-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-129,2025-11-04,2025-11,TR,Yemeksepeti,Popeyes,5,1,French Fries (Large),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-129,2025-11-04,2025-11,TR,Yemeksepeti,Popeyes,6,1,4 pcs Onion Rings,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-129,2025-11-04,2025-11,TR,Yemeksepeti,Popeyes,7,1,Coca-Cola Zero Sugar (1 L.),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-129,2025-11-04,2025-11,TR,Yemeksepeti,Popeyes,8,1,Garlic Mayonnaise,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-129,2025-11-04,2025-11,TR,Yemeksepeti,Popeyes,9,1,Garlic Mayonnaise,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-129,2025-11-04,2025-11,TR,Yemeksepeti,Popeyes,10,1,4-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-129,2025-11-04,2025-11,TR,Yemeksepeti,Popeyes,11,1,No Promotional Dessert,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-129,2025-11-04,2025-11,TR,Yemeksepeti,Popeyes,12,1,No Promotional Extra Drink,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-130,2025-11-07,2025-11,TR,Yemeksepeti,Subway,1,1,Teriyaki Chicken Sandwich (30 cm.) Menu,Teriyaki Chicken Sandwich (30 cm.) Menu,False,480.0
+TR-130,2025-11-07,2025-11,TR,Yemeksepeti,Subway,2,1,Teriyaki Chicken Sandwich (30 cm.),Teriyaki Chicken Sandwich (30 cm.) Menu,True,0.0
+TR-130,2025-11-07,2025-11,TR,Yemeksepeti,Subway,3,1,Double Chocolate Chip Cookies,Teriyaki Chicken Sandwich (30 cm.) Menu,True,0.0
+TR-130,2025-11-07,2025-11,TR,Yemeksepeti,Subway,4,1,Fuse Tea Mango (33 cl.),Teriyaki Chicken Sandwich (30 cm.) Menu,True,0.0
+TR-130,2025-11-07,2025-11,TR,Yemeksepeti,Subway,5,1,I Don&#39;t Want Promotional Side Products,Teriyaki Chicken Sandwich (30 cm.) Menu,True,0.0
+TR-130,2025-11-07,2025-11,TR,Yemeksepeti,Subway,6,1,Promotion I Don&#39;t Want Ice Cream,Teriyaki Chicken Sandwich (30 cm.) Menu,True,0.0
+TR-131,2025-11-11,2025-11,TR,Yemeksepeti,Popeyes,1,1,Yemeksepeti Special 2-Person Economic Menu,Yemeksepeti Special 2-Person Economic Menu,False,507.0
+TR-131,2025-11-11,2025-11,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandwich,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-131,2025-11-11,2025-11,TR,Yemeksepeti,Popeyes,3,1,Popeyes® XL Sandwich,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-131,2025-11-11,2025-11,TR,Yemeksepeti,Popeyes,4,1,8-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-131,2025-11-11,2025-11,TR,Yemeksepeti,Popeyes,5,1,French Fries (Medium),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-131,2025-11-11,2025-11,TR,Yemeksepeti,Popeyes,6,1,4 pcs Onion Rings,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-131,2025-11-11,2025-11,TR,Yemeksepeti,Popeyes,7,1,Coca-Cola Zero Sugar (1 L.),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-131,2025-11-11,2025-11,TR,Yemeksepeti,Popeyes,8,1,Garlic Mayonnaise,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-131,2025-11-11,2025-11,TR,Yemeksepeti,Popeyes,9,1,Garlic Mayonnaise,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-131,2025-11-11,2025-11,TR,Yemeksepeti,Popeyes,10,1,4-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-131,2025-11-11,2025-11,TR,Yemeksepeti,Popeyes,11,1,No Promotional Dessert,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-131,2025-11-11,2025-11,TR,Yemeksepeti,Popeyes,12,1,No Promotional Extra Drink,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-132,2025-11-13,2025-11,TR,Yemeksepeti,Domino's Pizza,1,1,2 Medium Pizzas + 2 Chocolate Soufflés,2 Medium Pizzas + 2 Chocolate Soufflés,False,890.0
+TR-132,2025-11-13,2025-11,TR,Yemeksepeti,Domino's Pizza,2,1,Large Pizza,2 Medium Pizzas + 2 Chocolate Soufflés,True,0.0
+TR-132,2025-11-13,2025-11,TR,Yemeksepeti,Domino's Pizza,3,1,Large Pizza,2 Medium Pizzas + 2 Chocolate Soufflés,True,0.0
+TR-132,2025-11-13,2025-11,TR,Yemeksepeti,Domino's Pizza,4,1,Chocolate Soufflé,2 Medium Pizzas + 2 Chocolate Soufflés,True,0.0
+TR-132,2025-11-13,2025-11,TR,Yemeksepeti,Domino's Pizza,5,1,Chocolate Soufflé,2 Medium Pizzas + 2 Chocolate Soufflés,True,0.0
+TR-132,2025-11-13,2025-11,TR,Yemeksepeti,Domino's Pizza,6,1,I Don't Want Promotion,2 Medium Pizzas + 2 Chocolate Soufflés,True,0.0
+TR-132,2025-11-13,2025-11,TR,Yemeksepeti,Domino's Pizza,7,1,I Don't Want Promotional Drinks,2 Medium Pizzas + 2 Chocolate Soufflés,True,0.0
+TR-132,2025-11-13,2025-11,TR,Yemeksepeti,Domino's Pizza,8,1,Promotion I Don't Want Dessert,2 Medium Pizzas + 2 Chocolate Soufflés,True,0.0
+TR-132,2025-11-13,2025-11,TR,Yemeksepeti,Domino's Pizza,9,1,I Don't Want Promotional Sauce,2 Medium Pizzas + 2 Chocolate Soufflés,True,0.0
+TR-133,2025-11-16,2025-11,TR,Yemeksepeti,Popeyes,1,1,8’li Golden But Kova,8’li Golden But Kova,False,660.0
+TR-133,2025-11-16,2025-11,TR,Yemeksepeti,Popeyes,2,1,8 Adet Golden But,8’li Golden But Kova,True,0.0
+TR-133,2025-11-16,2025-11,TR,Yemeksepeti,Popeyes,3,1,French Fries (Mega),8’li Golden But Kova,True,0.0
+TR-133,2025-11-16,2025-11,TR,Yemeksepeti,Popeyes,4,1,Coca-Cola Zero Sugar (1 L.),8’li Golden But Kova,True,0.0
+TR-133,2025-11-16,2025-11,TR,Yemeksepeti,Popeyes,5,1,Spicy Mayonnaise Sauce,8’li Golden But Kova,True,0.0
+TR-133,2025-11-16,2025-11,TR,Yemeksepeti,Popeyes,6,1,Garlic Mayonnaise,8’li Golden But Kova,True,0.0
+TR-133,2025-11-16,2025-11,TR,Yemeksepeti,Popeyes,7,1,No Promotion,8’li Golden But Kova,True,0.0
+TR-133,2025-11-16,2025-11,TR,Yemeksepeti,Popeyes,8,1,No Promotional Dessert,8’li Golden But Kova,True,0.0
+TR-133,2025-11-16,2025-11,TR,Yemeksepeti,Popeyes,9,1,No Promotional Extra Drink,8’li Golden But Kova,True,0.0
+TR-133,2025-11-16,2025-11,TR,Yemeksepeti,Popeyes,10,1,Sweet Sriracha Sauce (45 gr.),Sweet Sriracha Sauce (45 gr.),False,25.0
+TR-133,2025-11-16,2025-11,TR,Yemeksepeti,Popeyes,11,1,Garlic Mayonnaise,Garlic Mayonnaise,False,6.0
+TR-134,2025-11-19,2025-11,TR,Trendyol Go,Subway,1,1,Teriyaki Tavuk Sandviç (30 cm.) Menü,Teriyaki Tavuk Sandviç (30 cm.) Menü,False,400.0
+TR-135,2025-11-21,2025-11,TR,Yemeksepeti,Burger Yiyelim,1,1,Burger Yiyelim Menü,Burger Yiyelim Menü,False,443.0
+TR-136,2025-11-22,2025-11,TR,Yemeksepeti,Popeyes,1,1,Yemeksepeti Special 2-Person Economic Menu,Yemeksepeti Special 2-Person Economic Menu,False,524.0
+TR-136,2025-11-22,2025-11,TR,Yemeksepeti,Popeyes,2,1,Popeyes® XL Sandwich,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-136,2025-11-22,2025-11,TR,Yemeksepeti,Popeyes,3,1,Popeyes® XL Sandwich,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-136,2025-11-22,2025-11,TR,Yemeksepeti,Popeyes,4,1,8-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-136,2025-11-22,2025-11,TR,Yemeksepeti,Popeyes,5,1,French Fries (Large),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-136,2025-11-22,2025-11,TR,Yemeksepeti,Popeyes,6,1,4 pcs Onion Rings,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-136,2025-11-22,2025-11,TR,Yemeksepeti,Popeyes,7,1,Coca-Cola Zero Sugar (1 L.),Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-136,2025-11-22,2025-11,TR,Yemeksepeti,Popeyes,8,1,Chipotle Sauce,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-136,2025-11-22,2025-11,TR,Yemeksepeti,Popeyes,9,1,Spicy Mayonnaise Sauce,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-136,2025-11-22,2025-11,TR,Yemeksepeti,Popeyes,10,1,4-Piece Nuggets,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-136,2025-11-22,2025-11,TR,Yemeksepeti,Popeyes,11,1,No Promotional Dessert,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-136,2025-11-22,2025-11,TR,Yemeksepeti,Popeyes,12,1,No Promotional Extra Drink,Yemeksepeti Special 2-Person Economic Menu,True,0.0
+TR-137,2025-11-26,2025-11,TR,Yemeksepeti,Domino's Pizza,1,1,2 Medium Pizzas + 2 Chocolate Soufflés,2 Medium Pizzas + 2 Chocolate Soufflés,False,805.0
+TR-137,2025-11-26,2025-11,TR,Yemeksepeti,Domino's Pizza,2,1,Large Pizza,2 Medium Pizzas + 2 Chocolate Soufflés,True,0.0
+TR-137,2025-11-26,2025-11,TR,Yemeksepeti,Domino's Pizza,3,1,Medium Pizza,2 Medium Pizzas + 2 Chocolate Soufflés,True,0.0
+TR-137,2025-11-26,2025-11,TR,Yemeksepeti,Domino's Pizza,4,1,Chocolate Soufflé,2 Medium Pizzas + 2 Chocolate Soufflés,True,0.0
+TR-137,2025-11-26,2025-11,TR,Yemeksepeti,Domino's Pizza,5,1,Chocolate Soufflé,2 Medium Pizzas + 2 Chocolate Soufflés,True,0.0
+TR-137,2025-11-26,2025-11,TR,Yemeksepeti,Domino's Pizza,6,1,I Don't Want Promotion,2 Medium Pizzas + 2 Chocolate Soufflés,True,0.0
+TR-137,2025-11-26,2025-11,TR,Yemeksepeti,Domino's Pizza,7,1,I Don't Want Promotional Drinks,2 Medium Pizzas + 2 Chocolate Soufflés,True,0.0
+TR-137,2025-11-26,2025-11,TR,Yemeksepeti,Domino's Pizza,8,1,Promotion I Don't Want Dessert,2 Medium Pizzas + 2 Chocolate Soufflés,True,0.0
+TR-137,2025-11-26,2025-11,TR,Yemeksepeti,Domino's Pizza,9,1,I Don't Want Promotional Sauce,2 Medium Pizzas + 2 Chocolate Soufflés,True,0.0
+TR-138,2025-12-07,2025-12,TR,Trendyol Go,Subway,1,1,Teriyaki Tavuk Sandviç (30 cm.) Menü,Teriyaki Tavuk Sandviç (30 cm.) Menü,False,400.0
+TR-139,2025-12-15,2025-12,TR,Yemeksepeti,Burger King,1,1,Coca-Cola Deal (Match Menu),Coca-Cola Deal (Match Menu),False,470.0
+TR-139,2025-12-15,2025-12,TR,Yemeksepeti,Burger King,2,1,Big King®,Coca-Cola Deal (Match Menu),True,0.0
+TR-139,2025-12-15,2025-12,TR,Yemeksepeti,Burger King,3,1,Chicken Big King®,Coca-Cola Deal (Match Menu),True,0.0
+TR-139,2025-12-15,2025-12,TR,Yemeksepeti,Burger King,4,1,Soğan Halkaları (6'lı),Coca-Cola Deal (Match Menu),True,0.0
+TR-139,2025-12-15,2025-12,TR,Yemeksepeti,Burger King,5,1,Crinkle Fries (Bucket),Coca-Cola Deal (Match Menu),True,0.0
+TR-139,2025-12-15,2025-12,TR,Yemeksepeti,Burger King,6,1,Coca-Cola Zero Sugar (1 L),Coca-Cola Deal (Match Menu),True,0.0
+TR-139,2025-12-15,2025-12,TR,Yemeksepeti,Burger King,7,1,Garlic Mayonnaise,Coca-Cola Deal (Match Menu),True,0.0
+TR-139,2025-12-15,2025-12,TR,Yemeksepeti,Burger King,8,1,Hot Sauce,Coca-Cola Deal (Match Menu),True,0.0
+TR-139,2025-12-15,2025-12,TR,Yemeksepeti,Burger King,9,1,No Promotion,Coca-Cola Deal (Match Menu),True,0.0
+TR-139,2025-12-15,2025-12,TR,Yemeksepeti,Burger King,10,1,No Dessert in Promotion,Coca-Cola Deal (Match Menu),True,0.0
+TR-139,2025-12-15,2025-12,TR,Yemeksepeti,Burger King,11,1,No Extra Drink in Promotion,Coca-Cola Deal (Match Menu),True,0.0
+TR-140,2025-12-17,2025-12,TR,Yemeksepeti,Maydonoz Döner,1,1,Maytako Parti (Tavuk Dönerden),Maytako Parti (Tavuk Dönerden),False,715.0
+TR-140,2025-12-17,2025-12,TR,Yemeksepeti,Maydonoz Döner,2,1,Maytako (Tavuk Dönerden),Maytako Parti (Tavuk Dönerden),True,0.0
+TR-140,2025-12-17,2025-12,TR,Yemeksepeti,Maydonoz Döner,3,1,Maytako (Tavuk Dönerden),Maytako Parti (Tavuk Dönerden),True,0.0
+TR-140,2025-12-17,2025-12,TR,Yemeksepeti,Maydonoz Döner,4,1,Maytako (Tavuk Dönerden),Maytako Parti (Tavuk Dönerden),True,0.0
+TR-140,2025-12-17,2025-12,TR,Yemeksepeti,Maydonoz Döner,5,1,Maytako (Tavuk Dönerden),Maytako Parti (Tavuk Dönerden),True,0.0
+TR-140,2025-12-17,2025-12,TR,Yemeksepeti,Maydonoz Döner,6,1,2'li Külah Patates Kızartması İstiyorum,Maytako Parti (Tavuk Dönerden),True,0.0
+TR-140,2025-12-17,2025-12,TR,Yemeksepeti,Maydonoz Döner,7,1,No,Maytako Parti (Tavuk Dönerden),True,0.0
+TR-140,2025-12-17,2025-12,TR,Yemeksepeti,Maydonoz Döner,8,1,Pepsi Zero Sugar (1 L.),Maytako Parti (Tavuk Dönerden),True,0.0
+TR-141,2025-12-19,2025-12,TR,Trendyol Go,Popeyes,1,1,Maç Menüsü,Maç Menüsü,False,0.0
+TR-141,2025-12-19,2025-12,TR,Trendyol Go,Popeyes,2,1,Büyük Boy Çilekli Milkshake,Büyük Boy Çilekli Milkshake,False,0.0
+TR-141,2025-12-19,2025-12,TR,Trendyol Go,Popeyes,3,1,Büyük Boy Çikolatalı Milkshake,Büyük Boy Çikolatalı Milkshake,False,0.0
+TR-142,2025-12-21,2025-12,TR,Trendyol Go,Popeyes,1,1,2 Kişilik Ekonomik Menü,2 Kişilik Ekonomik Menü,False,515.0
+TR-143,2025-12-29,2025-12,TR,Trendyol Go,Unknown,1,1,Benim İkilim,Benim İkilim,False,362.0
+TR-144,2026-01-07,2026-01,TR,Yemeksepeti,McDonald's,1,1,Big Mac® Menu,Big Mac® Menu,False,605.0
+TR-144,2026-01-07,2026-01,TR,Yemeksepeti,McDonald's,2,1,Big Mac®,Big Mac® Menu,True,0.0
+TR-144,2026-01-07,2026-01,TR,Yemeksepeti,McDonald's,3,1,Medium,Big Mac® Menu,True,0.0
+TR-144,2026-01-07,2026-01,TR,Yemeksepeti,McDonald's,4,1,Garlic Mayonnaise,Big Mac® Menu,True,0.0
+TR-144,2026-01-07,2026-01,TR,Yemeksepeti,McDonald's,5,1,Ketchup,Big Mac® Menu,True,0.0
+TR-144,2026-01-07,2026-01,TR,Yemeksepeti,McDonald's,6,1,Promotional Barbecue & Buffalo & Honey Mustard & Ranch Sauces,Big Mac® Menu,True,0.0
+TR-144,2026-01-07,2026-01,TR,Yemeksepeti,McDonald's,7,1,No,Big Mac® Menu,True,0.0
+TR-144,2026-01-07,2026-01,TR,Yemeksepeti,McDonald's,8,1,Promotional Chicken McNuggets® - 9 Pieces,Big Mac® Menu,True,0.0
+TR-145,2026-01-09,2026-01,TR,Yemeksepeti,Domino's Pizza,1,1,Pizza X-Large with Extra Toppings (12 Slices),Pizza X-Large with Extra Toppings (12 Slices),False,645.0
+TR-145,2026-01-09,2026-01,TR,Yemeksepeti,Domino's Pizza,2,1,Chicken Pizza (XL),Pizza X-Large with Extra Toppings (12 Slices),True,0.0
+TR-145,2026-01-09,2026-01,TR,Yemeksepeti,Domino's Pizza,3,1,I Don't Want Promotion,Pizza X-Large with Extra Toppings (12 Slices),True,0.0
+TR-145,2026-01-09,2026-01,TR,Yemeksepeti,Domino's Pizza,4,1,I Don't Want Promotional Drinks,Pizza X-Large with Extra Toppings (12 Slices),True,0.0
+TR-145,2026-01-09,2026-01,TR,Yemeksepeti,Domino's Pizza,5,1,Promotion I Don't Want Dessert,Pizza X-Large with Extra Toppings (12 Slices),True,0.0
+TR-145,2026-01-09,2026-01,TR,Yemeksepeti,Domino's Pizza,6,1,I Don't Want Promotional Sauce,Pizza X-Large with Extra Toppings (12 Slices),True,0.0
+TR-146,2026-01-14,2026-01,TR,Yemeksepeti,McDonald's,1,1,Big Mac® Menu,Big Mac® Menu,False,545.0
+TR-146,2026-01-14,2026-01,TR,Yemeksepeti,McDonald's,2,1,Big Mac®,Big Mac® Menu,True,0.0
+TR-146,2026-01-14,2026-01,TR,Yemeksepeti,McDonald's,3,1,Medium,Big Mac® Menu,True,0.0
+TR-146,2026-01-14,2026-01,TR,Yemeksepeti,McDonald's,4,1,Garlic Mayonnaise,Big Mac® Menu,True,0.0
+TR-146,2026-01-14,2026-01,TR,Yemeksepeti,McDonald's,5,1,Ketchup,Big Mac® Menu,True,0.0
+TR-146,2026-01-14,2026-01,TR,Yemeksepeti,McDonald's,6,1,No,Big Mac® Menu,True,0.0
+TR-146,2026-01-14,2026-01,TR,Yemeksepeti,McDonald's,7,1,No,Big Mac® Menu,True,0.0
+TR-146,2026-01-14,2026-01,TR,Yemeksepeti,McDonald's,8,1,Promotional Chicken McNuggets® - 9 Pieces,Big Mac® Menu,True,0.0
+TR-146,2026-01-14,2026-01,TR,Yemeksepeti,McDonald's,9,1,Buffalo Sauce,Buffalo Sauce,False,12.0
+TR-147,2026-01-25,2026-01,TR,Yemeksepeti,Domino's Pizza,1,1,Large Pizza + Chocolate Soufflé,Large Pizza + Chocolate Soufflé,False,575.0
+TR-147,2026-01-25,2026-01,TR,Yemeksepeti,Domino's Pizza,2,1,Large Pizza,Large Pizza + Chocolate Soufflé,True,0.0
+TR-147,2026-01-25,2026-01,TR,Yemeksepeti,Domino's Pizza,3,1,Chocolate Soufflé,Large Pizza + Chocolate Soufflé,True,0.0
+TR-147,2026-01-25,2026-01,TR,Yemeksepeti,Domino's Pizza,4,1,I Don't Want Promotion,Large Pizza + Chocolate Soufflé,True,0.0
+TR-147,2026-01-25,2026-01,TR,Yemeksepeti,Domino's Pizza,5,1,I Don't Want Promotional Drinks,Large Pizza + Chocolate Soufflé,True,0.0
+TR-147,2026-01-25,2026-01,TR,Yemeksepeti,Domino's Pizza,6,1,Promotion I Don't Want Dessert,Large Pizza + Chocolate Soufflé,True,0.0
+TR-147,2026-01-25,2026-01,TR,Yemeksepeti,Domino's Pizza,7,1,I Don't Want Promotional Sauce,Large Pizza + Chocolate Soufflé,True,0.0
+TR-147,2026-01-25,2026-01,TR,Yemeksepeti,Domino's Pizza,8,1,X-Large Chipotle Sauce (80 gr.),X-Large Chipotle Sauce (80 gr.),False,65.0
+LT-001,2026-01-29,2026-01,LT,Wolt,Arabia,1,1,Kebab Combo,Kebab Combo,False,10.99
+LT-001,2026-01-29,2026-01,LT,Wolt,Arabia,2,1,meat: chicken,meat: chicken,False,0.0
+LT-001,2026-01-29,2026-01,LT,Wolt,Arabia,3,1,Sauce: Mix sauce,Sauce: Mix sauce,False,0.0
+LT-001,2026-01-29,2026-01,LT,Wolt,Arabia,4,1,Spiciness: Non spicy,Spiciness: Non spicy,False,0.0
+LT-001,2026-01-29,2026-01,LT,Wolt,Arabia,5,1,drinks: Pepsi max 0.33L,drinks: Pepsi max 0.33L,False,0.0
+LT-001,2026-01-29,2026-01,LT,Wolt,Arabia,6,2,Įrankiai,Įrankiai,False,0.0
+LT-002,2026-01-31,2026-01,LT,Wolt,KFC (Kaunas),1,1,kompleksas,kompleksas,False,10.25
+LT-002,2026-01-31,2026-01,LT,Wolt,KFC (Kaunas),2,1,Grander sumuštinis,Grander sumuštinis,False,0.0
+LT-002,2026-01-31,2026-01,LT,Wolt,KFC (Kaunas),3,1,porcija bulvyčių,porcija bulvyčių,False,0.0
+LT-002,2026-01-31,2026-01,LT,Wolt,KFC (Kaunas),4,1,Coca Cola Zero 500 ml PET,Coca Cola Zero 500 ml PET,False,0.0
+LT-002,2026-01-31,2026-01,LT,Wolt,KFC (Kaunas),5,1,KFC Nuggets 6 vnt. + 1 padažas,KFC Nuggets 6 vnt. + 1 padažas,False,3.95
+LT-002,2026-01-31,2026-01,LT,Wolt,KFC (Kaunas),6,1,KFC Nuggets: 6 x KFC Nuggets,KFC Nuggets: 6 x KFC Nuggets,False,0.0
+LT-002,2026-01-31,2026-01,LT,Wolt,KFC (Kaunas),7,1,padažas,padažas,False,0.0
+LT-003,2026-02-01,2026-02,LT,Wolt,Krinona (Baršausko g.),1,1,Elektrinis Virdulys ZY06WK,Elektrinis Virdulys ZY06WK,False,13.0
+LT-004,2026-02-01,2026-02,LT,Wolt,Wolt Market Kaunas,1,1,"Pringles Paprika, 165 g","Pringles Paprika, 165 g",False,2.31
+LT-004,2026-02-01,2026-02,LT,Wolt,Wolt Market Kaunas,2,2,Rasa Light negazuotas 5L,Rasa Light negazuotas 5L,False,3.98
+LT-004,2026-02-01,2026-02,LT,Wolt,Wolt Market Kaunas,3,1,"skustuvai, 4 vnt","skustuvai, 4 vnt",False,2.19
+LT-004,2026-02-01,2026-02,LT,Wolt,Wolt Market Kaunas,4,1,"Toste duona skrudinimui, 500 g","Toste duona skrudinimui, 500 g",False,1.79
+LT-004,2026-02-01,2026-02,LT,Wolt,Wolt Market Kaunas,5,1,"ramen, 70 g","ramen, 70 g",False,1.95
+LT-004,2026-02-01,2026-02,LT,Wolt,Wolt Market Kaunas,6,1,"Tikras sūris riekutėmis 45%, 150 g","Tikras sūris riekutėmis 45%, 150 g",False,2.49
+LT-004,2026-02-01,2026-02,LT,Wolt,Wolt Market Kaunas,7,1,"REESE'S Nutrageous, 48 g","REESE'S Nutrageous, 48 g",False,1.49
+LT-005,2026-02-01,2026-02,LT,Wolt,KFC (Kaunas),1,1,kompleksas,kompleksas,False,10.25
+LT-005,2026-02-01,2026-02,LT,Wolt,KFC (Kaunas),2,1,Grander sumuštinis,Grander sumuštinis,False,0.0
+LT-005,2026-02-01,2026-02,LT,Wolt,KFC (Kaunas),3,1,porcija bulvyčių,porcija bulvyčių,False,0.0
+LT-005,2026-02-01,2026-02,LT,Wolt,KFC (Kaunas),4,1,Coca Cola Zero 500 ml PET,Coca Cola Zero 500 ml PET,False,0.0
+LT-005,2026-02-01,2026-02,LT,Wolt,KFC (Kaunas),5,1,KFC Nuggets 6 vnt. + 1 padažas,KFC Nuggets 6 vnt. + 1 padažas,False,3.95
+LT-005,2026-02-01,2026-02,LT,Wolt,KFC (Kaunas),6,1,KFC Nuggets: 6 x KFC Nuggets,KFC Nuggets: 6 x KFC Nuggets,False,0.0
+LT-005,2026-02-01,2026-02,LT,Wolt,KFC (Kaunas),7,1,Padažai: Saldus čili padažas,Padažai: Saldus čili padažas,False,0.0
+LT-006,2026-02-02,2026-02,LT,Wolt,Arabia,1,1,Arabic Rice Bowl,Arabic Rice Bowl,False,9.44
+LT-006,2026-02-02,2026-02,LT,Wolt,Arabia,2,1,meat: chicken,meat: chicken,False,0.0
+LT-006,2026-02-02,2026-02,LT,Wolt,Arabia,3,1,Sauce: Chili mayo,Sauce: Chili mayo,False,0.0
+LT-006,2026-02-02,2026-02,LT,Wolt,Arabia,4,1,Spiciness: Non spicy,Spiciness: Non spicy,False,0.0
+LT-006,2026-02-02,2026-02,LT,Wolt,Arabia,5,1,Įrankiai,Įrankiai,False,0.3
+LT-007,2026-02-02,2026-02,LT,Wolt,KFC (Kaunas),1,1,kompleksas,kompleksas,False,10.25
+LT-007,2026-02-02,2026-02,LT,Wolt,KFC (Kaunas),2,1,Grander sumuštinis aštrus,Grander sumuštinis aštrus,False,0.0
+LT-007,2026-02-02,2026-02,LT,Wolt,KFC (Kaunas),3,1,porcija bulvyčių,porcija bulvyčių,False,0.0
+LT-007,2026-02-02,2026-02,LT,Wolt,KFC (Kaunas),4,1,Coca Cola 500 ml PET,Coca Cola 500 ml PET,False,0.0
+LT-008,2026-02-05,2026-02,LT,Wolt,Arabia,1,1,Shawarma combo,Shawarma combo,False,9.49
+LT-008,2026-02-05,2026-02,LT,Wolt,Arabia,2,1,meat: chicken,meat: chicken,False,0.0
+LT-008,2026-02-05,2026-02,LT,Wolt,Arabia,3,1,meat: chicken,meat: chicken,False,0.0
+LT-008,2026-02-05,2026-02,LT,Wolt,Arabia,4,1,Sauce: Chili mayo,Sauce: Chili mayo,False,0.0
+LT-008,2026-02-05,2026-02,LT,Wolt,Arabia,5,1,Sauce: Chili mayo,Sauce: Chili mayo,False,0.0
+LT-008,2026-02-05,2026-02,LT,Wolt,Arabia,6,1,Spiciness: Spicy,Spiciness: Spicy,False,0.0
+LT-008,2026-02-05,2026-02,LT,Wolt,Arabia,7,1,Spiciness: Spicy,Spiciness: Spicy,False,0.0
+LT-008,2026-02-05,2026-02,LT,Wolt,Arabia,8,1,drinks: Pepsi max 0.33L,drinks: Pepsi max 0.33L,False,0.0
+LT-008,2026-02-05,2026-02,LT,Wolt,Arabia,9,1,Shawarma combo,Shawarma combo,False,9.49
+LT-008,2026-02-05,2026-02,LT,Wolt,Arabia,10,1,meat: chicken,meat: chicken,False,0.0
+LT-008,2026-02-05,2026-02,LT,Wolt,Arabia,11,1,meat: chicken,meat: chicken,False,0.0
+LT-008,2026-02-05,2026-02,LT,Wolt,Arabia,12,1,Sauce: Chili mayo,Sauce: Chili mayo,False,0.0
+LT-008,2026-02-05,2026-02,LT,Wolt,Arabia,13,1,Sauce: Chili mayo,Sauce: Chili mayo,False,0.0
+LT-008,2026-02-05,2026-02,LT,Wolt,Arabia,14,1,Spiciness: Non spicy,Spiciness: Non spicy,False,0.0
+LT-008,2026-02-05,2026-02,LT,Wolt,Arabia,15,1,Spiciness: Non spicy,Spiciness: Non spicy,False,0.0
+LT-008,2026-02-05,2026-02,LT,Wolt,Arabia,16,1,drinks: Pepsi max 0.33L,drinks: Pepsi max 0.33L,False,0.0
+LT-009,2026-02-05,2026-02,LT,Wolt,KFC (Kaunas),1,1,Feed your cravings combo,Feed your cravings combo,False,24.81
+LT-009,2026-02-05,2026-02,LT,Wolt,KFC (Kaunas),2,1,sparneliai,sparneliai,False,0.0
+LT-009,2026-02-05,2026-02,LT,Wolt,KFC (Kaunas),3,1,recepto,recepto,False,0.0
+LT-009,2026-02-05,2026-02,LT,Wolt,KFC (Kaunas),4,1,Deluxe sumuštinis ypač traški,Deluxe sumuštinis ypač traški,False,0.0
+LT-009,2026-02-05,2026-02,LT,Wolt,KFC (Kaunas),5,2,Cola Zero 400 ml,Cola Zero 400 ml,False,0.0
+LT-009,2026-02-05,2026-02,LT,Wolt,KFC (Kaunas),6,2,padažas,padažas,False,0.0
+LT-009,2026-02-05,2026-02,LT,Wolt,KFC (Kaunas),7,1,Kentucky Gold padažas,Kentucky Gold padažas,False,0.85
+LT-010,2026-02-09,2026-02,LT,Wolt,Arabia,1,1,Kebab Combo,Kebab Combo,False,10.99
+LT-010,2026-02-09,2026-02,LT,Wolt,Arabia,2,1,meat: chicken,meat: chicken,False,0.0
+LT-010,2026-02-09,2026-02,LT,Wolt,Arabia,3,1,Sauce: Chili mayo,Sauce: Chili mayo,False,0.0
+LT-010,2026-02-09,2026-02,LT,Wolt,Arabia,4,1,Spiciness: Medium spicy,Spiciness: Medium spicy,False,0.0
+LT-010,2026-02-09,2026-02,LT,Wolt,Arabia,5,1,drinks: Pepsi 0.33L,drinks: Pepsi 0.33L,False,0.0
+LT-011,2026-02-15,2026-02,LT,Wolt,KFC (Kaunas),1,1,kompleksas,kompleksas,False,10.25
+LT-011,2026-02-15,2026-02,LT,Wolt,KFC (Kaunas),2,1,Grander sumuštinis,Grander sumuštinis,False,0.0
+LT-011,2026-02-15,2026-02,LT,Wolt,KFC (Kaunas),3,1,porcija bulvyčių,porcija bulvyčių,False,0.0
+LT-011,2026-02-15,2026-02,LT,Wolt,KFC (Kaunas),4,1,Coca Cola Zero 500 ml PET,Coca Cola Zero 500 ml PET,False,0.0
+LT-011,2026-02-15,2026-02,LT,Wolt,KFC (Kaunas),5,1,KFC Nuggets 6 vnt. + 1 padažas,KFC Nuggets 6 vnt. + 1 padažas,False,3.95
+LT-011,2026-02-15,2026-02,LT,Wolt,KFC (Kaunas),6,1,KFC Nuggets: 6 x KFC Nuggets,KFC Nuggets: 6 x KFC Nuggets,False,0.0
+LT-011,2026-02-15,2026-02,LT,Wolt,KFC (Kaunas),7,1,padažas,padažas,False,0.0
+LT-012,2026-02-17,2026-02,LT,Wolt,Guacamole Mexican Grill (Akropolis Kaunas),1,1,raudonosiomis pupelėmis 🌶,raudonosiomis pupelėmis 🌶,False,10.7
+LT-012,2026-02-17,2026-02,LT,Wolt,Guacamole Mexican Grill (Akropolis Kaunas),2,1,90 g,90 g,False,0.0
+LT-012,2026-02-17,2026-02,LT,Wolt,Guacamole Mexican Grill (Akropolis Kaunas),3,1,Pasirinkite padažą:: Guacamole,Pasirinkite padažą:: Guacamole,False,0.0
+LT-012,2026-02-17,2026-02,LT,Wolt,Guacamole Mexican Grill (Akropolis Kaunas),4,1,įrankiai?: Be įrankių,įrankiai?: Be įrankių,False,0.0
+LT-012,2026-02-17,2026-02,LT,Wolt,Guacamole Mexican Grill (Akropolis Kaunas),5,1,Pakuotės mokestis: Pakuotė,Pakuotės mokestis: Pakuotė,False,0.5
+LT-012,2026-02-17,2026-02,LT,Wolt,Guacamole Mexican Grill (Akropolis Kaunas),6,1,Coca-Cola Zero 250 ml,Coca-Cola Zero 250 ml,False,3.9
+LT-013,2026-02-25,2026-02,LT,Wolt,Burger King (Pramonės pr.),1,1,kompleksas,kompleksas,False,9.4
+LT-013,2026-02-25,2026-02,LT,Wolt,Burger King (Pramonės pr.),2,1,"Zero 0,5 l","Zero 0,5 l",False,0.0
+LT-013,2026-02-25,2026-02,LT,Wolt,Burger King (Pramonės pr.),3,1,bulvytės M,bulvytės M,False,0.0
+LT-013,2026-02-25,2026-02,LT,Wolt,Burger King (Pramonės pr.),4,1,pakuotė,pakuotė,False,0.4
+LT-014,2026-03-17,2026-03,LT,Wolt,KFC (Kaunas),1,1,Main character combo,Main character combo,False,13.45
+LT-014,2026-03-17,2026-03,LT,Wolt,KFC (Kaunas),2,1,Grander sumuštinis,Grander sumuštinis,False,0.0
+LT-014,2026-03-17,2026-03,LT,Wolt,KFC (Kaunas),3,1,Vidutinė porcija bulvyčių,Vidutinė porcija bulvyčių,False,0.0
+LT-014,2026-03-17,2026-03,LT,Wolt,KFC (Kaunas),4,1,sparneliai,sparneliai,False,0.0
+LT-014,2026-03-17,2026-03,LT,Wolt,KFC (Kaunas),5,1,Kentucky Gold padažas,Kentucky Gold padažas,False,1.1
+LT-015,2026-03-26,2026-03,LT,Wolt,KFC (Kaunas),1,1,Main character combo,Main character combo,False,13.45
+LT-015,2026-03-26,2026-03,LT,Wolt,KFC (Kaunas),2,1,Grander sumuštinis,Grander sumuštinis,False,0.0
+LT-015,2026-03-26,2026-03,LT,Wolt,KFC (Kaunas),3,1,Vidutinė porcija bulvyčių,Vidutinė porcija bulvyčių,False,0.0
+LT-015,2026-03-26,2026-03,LT,Wolt,KFC (Kaunas),4,1,sparneliai,sparneliai,False,0.0
+LT-015,2026-03-26,2026-03,LT,Wolt,KFC (Kaunas),5,1,Kentucky Gold padažas,Kentucky Gold padažas,False,1.1
+LT-016,2026-03-29,2026-03,LT,Wolt,Bonus Kebabai (Pramonės pr.),1,1,Kebabas lėkštėje,Kebabas lėkštėje,False,10.49
+LT-016,2026-03-29,2026-03,LT,Wolt,Bonus Kebabai (Pramonės pr.),2,1,Porcijos dydis: Didelė,Porcijos dydis: Didelė,False,2.49
+LT-016,2026-03-29,2026-03,LT,Wolt,Bonus Kebabai (Pramonės pr.),3,1,Mėsa: Vištiena,Mėsa: Vištiena,False,0.0
+LT-016,2026-03-29,2026-03,LT,Wolt,Bonus Kebabai (Pramonės pr.),4,1,Padažas: Mix,Padažas: Mix,False,0.0
+LT-016,2026-03-29,2026-03,LT,Wolt,Bonus Kebabai (Pramonės pr.),5,1,mokestis,mokestis,False,0.89
+LT-017,2026-04-10,2026-04,LT,Wolt,Rimi Hyper (Dainavos),1,1,"PAUKŠTYNAS, 500 g","PAUKŠTYNAS, 500 g",False,1.69
+LT-017,2026-04-10,2026-04,LT,Wolt,Rimi Hyper (Dainavos),2,1,l,l,False,1.49
+LT-017,2026-04-10,2026-04,LT,Wolt,Rimi Hyper (Dainavos),3,1,200 g,200 g,False,2.09
+LT-017,2026-04-10,2026-04,LT,Wolt,Rimi Hyper (Dainavos),4,1,120 g,120 g,False,1.55
+LT-017,2026-04-10,2026-04,LT,Wolt,Rimi Hyper (Dainavos),5,1,"CITRUS, 750 ml","CITRUS, 750 ml",False,3.49
+LT-017,2026-04-10,2026-04,LT,Wolt,Rimi Hyper (Dainavos),6,1,"3,6 % rieb. 350 g","3,6 % rieb. 350 g",False,1.39
+LT-017,2026-04-10,2026-04,LT,Wolt,Rimi Hyper (Dainavos),7,1,"GRALLA, 800 g","GRALLA, 800 g",False,2.99
+LT-017,2026-04-10,2026-04,LT,Wolt,Rimi Hyper (Dainavos),8,1,"MARIA, 30 g","MARIA, 30 g",False,1.05
+LT-017,2026-04-10,2026-04,LT,Wolt,Rimi Hyper (Dainavos),9,1,"ŽVAIGŽDĖS, 7 % rieb., 200 g","ŽVAIGŽDĖS, 7 % rieb., 200 g",False,1.49
+LT-018,2026-04-19,2026-04,LT,Wolt,KFC (Kaunas),1,1,kompleksas,kompleksas,False,10.6
+LT-018,2026-04-19,2026-04,LT,Wolt,KFC (Kaunas),2,1,Grander sumuštinis aštrus,Grander sumuštinis aštrus,False,0.0
+LT-018,2026-04-19,2026-04,LT,Wolt,KFC (Kaunas),3,1,Bulvytės: Didelė porcija bulvyčių,Bulvytės: Didelė porcija bulvyčių,False,0.0
+LT-018,2026-04-19,2026-04,LT,Wolt,KFC (Kaunas),4,1,Coca Cola Zero 500 ml PET,Coca Cola Zero 500 ml PET,False,0.0
+LT-018,2026-04-19,2026-04,LT,Wolt,KFC (Kaunas),5,1,glazūra (6 vnt.),glazūra (6 vnt.),False,4.6
+LT-018,2026-04-19,2026-04,LT,Wolt,KFC (Kaunas),6,1,Nuggets K-BBQ,Nuggets K-BBQ,False,0.0
+LT-019,2026-04-22,2026-04,LT,Wolt,KFC (Kaunas),1,3,kompleksas,kompleksas,False,31.2
+LT-019,2026-04-22,2026-04,LT,Wolt,KFC (Kaunas),2,3,burger,burger,False,0.0
+LT-019,2026-04-22,2026-04,LT,Wolt,KFC (Kaunas),3,3,porcija bulvyčių,porcija bulvyčių,False,0.0
+LT-019,2026-04-22,2026-04,LT,Wolt,KFC (Kaunas),4,3,Coca Cola 500 ml PET,Coca Cola 500 ml PET,False,0.0
+LT-019,2026-04-22,2026-04,LT,Wolt,KFC (Kaunas),5,1,Didelė bulvyčių porcija,Didelė bulvyčių porcija,False,3.3
+LT-019,2026-04-22,2026-04,LT,Wolt,KFC (Kaunas),6,1,ml,ml,False,2.7
+LT-020,2026-04-22,2026-04,LT,Wolt,KFC (Kaunas),1,2,kompleksas,kompleksas,False,20.8
+LT-020,2026-04-22,2026-04,LT,Wolt,KFC (Kaunas),2,2,burger,burger,False,0.0
+LT-020,2026-04-22,2026-04,LT,Wolt,KFC (Kaunas),3,2,porcija bulvyčių,porcija bulvyčių,False,0.0
+LT-020,2026-04-22,2026-04,LT,Wolt,KFC (Kaunas),4,2,Coca Cola 500 ml PET,Coca Cola 500 ml PET,False,0.0
+LT-021,2026-04-25,2026-04,LT,Wolt,KFC (Kaunas),1,1,kompleksas,kompleksas,False,10.6
+LT-021,2026-04-25,2026-04,LT,Wolt,KFC (Kaunas),2,1,Grander sumuštinis aštrus,Grander sumuštinis aštrus,False,0.0
+LT-021,2026-04-25,2026-04,LT,Wolt,KFC (Kaunas),3,1,Bulvytės: Didelė porcija bulvyčių,Bulvytės: Didelė porcija bulvyčių,False,0.0
+LT-021,2026-04-25,2026-04,LT,Wolt,KFC (Kaunas),4,1,Coca Cola Zero 500 ml PET,Coca Cola Zero 500 ml PET,False,0.0
+LT-021,2026-04-25,2026-04,LT,Wolt,KFC (Kaunas),5,1,kompleksas,kompleksas,False,10.6
+LT-021,2026-04-25,2026-04,LT,Wolt,KFC (Kaunas),6,1,Grander sumuštinis,Grander sumuštinis,False,0.0
+LT-021,2026-04-25,2026-04,LT,Wolt,KFC (Kaunas),7,1,Bulvytės: Didelė porcija bulvyčių,Bulvytės: Didelė porcija bulvyčių,False,0.0
+LT-021,2026-04-25,2026-04,LT,Wolt,KFC (Kaunas),8,1,Coca Cola Zero 500 ml PET,Coca Cola Zero 500 ml PET,False,0.0
+LT-022,2026-04-25,2026-04,LT,Wolt,KFC (Kaunas),1,1,kompleksas,kompleksas,False,10.4
+LT-022,2026-04-25,2026-04,LT,Wolt,KFC (Kaunas),2,1,burger,burger,False,0.0
+LT-022,2026-04-25,2026-04,LT,Wolt,KFC (Kaunas),3,1,porcija bulvyčių,porcija bulvyčių,False,0.0
+LT-022,2026-04-25,2026-04,LT,Wolt,KFC (Kaunas),4,1,Fanta 500 ml PET,Fanta 500 ml PET,False,0.0
+LT-022,2026-04-25,2026-04,LT,Wolt,KFC (Kaunas),5,1,Didelė bulvyčių porcija,Didelė bulvyčių porcija,False,3.3
+LT-023,2026-04-29,2026-04,LT,Wolt,KFC (Kaunas),1,1,kompleksas,kompleksas,False,10.4
+LT-023,2026-04-29,2026-04,LT,Wolt,KFC (Kaunas),2,1,burger,burger,False,0.0
+LT-023,2026-04-29,2026-04,LT,Wolt,KFC (Kaunas),3,1,porcija bulvyčių,porcija bulvyčių,False,0.0
+LT-023,2026-04-29,2026-04,LT,Wolt,KFC (Kaunas),4,1,Coca Cola 500 ml PET,Coca Cola 500 ml PET,False,0.0
+LT-023,2026-04-29,2026-04,LT,Wolt,KFC (Kaunas),5,1,tortilija,tortilija,False,11.4
+LT-023,2026-04-29,2026-04,LT,Wolt,KFC (Kaunas),6,2,Gold Twister tortilija,Gold Twister tortilija,False,0.0
+LT-024,2026-05-03,2026-05,LT,Wolt,KFC (Kaunas),1,1,kompleksas,kompleksas,False,8.5
+LT-024,2026-05-03,2026-05,LT,Wolt,KFC (Kaunas),2,1,sumuštinis,sumuštinis,False,0.0
+LT-024,2026-05-03,2026-05,LT,Wolt,KFC (Kaunas),3,1,Bulvytės: Didelė porcija bulvyčių,Bulvytės: Didelė porcija bulvyčių,False,0.0
+LT-024,2026-05-03,2026-05,LT,Wolt,KFC (Kaunas),4,1,Sprite 500 ml PET,Sprite 500 ml PET,False,0.0
+LT-024,2026-05-03,2026-05,LT,Wolt,KFC (Kaunas),5,1,Kentucky Gold Twister tortilija,Kentucky Gold Twister tortilija,False,5.7
+LT-024,2026-05-03,2026-05,LT,Wolt,KFC (Kaunas),6,1,ypač traškaus recepto,ypač traškaus recepto,False,0.0
+LT-025,2026-05-05,2026-05,LT,Wolt,Arabia,1,1,Popular),Popular),False,19.9
+LT-025,2026-05-05,2026-05,LT,Wolt,Arabia,2,1,(Default),(Default),False,0.0
+LT-025,2026-05-05,2026-05,LT,Wolt,Arabia,3,1,🍟  Fries: 2 × Regular Fries,🍟  Fries: 2 × Regular Fries,False,0.0
+LT-025,2026-05-05,2026-05,LT,Wolt,Arabia,4,1,🧄  Dips 1: Spicy Garlic,🧄  Dips 1: Spicy Garlic,False,0.0
+LT-025,2026-05-05,2026-05,LT,Wolt,Arabia,5,1,🧄  Dips 2: Spicy Garlic,🧄  Dips 2: Spicy Garlic,False,0.0
+LT-025,2026-05-05,2026-05,LT,Wolt,Arabia,6,1,🥤  Drinks 1: Pepsi,🥤  Drinks 1: Pepsi,False,0.0
+LT-025,2026-05-05,2026-05,LT,Wolt,Arabia,7,1,🥤  Drinks 2: Pepsi Max,🥤  Drinks 2: Pepsi Max,False,0.0
+LT-025,2026-05-05,2026-05,LT,Wolt,Arabia,8,1,Molasses,Molasses,False,0.0
+LT-025,2026-05-05,2026-05,LT,Wolt,Arabia,9,1,Spiciness: Medium spicy,Spiciness: Medium spicy,False,0.0
+LT-026,2026-05-10,2026-05,LT,Wolt,Arabia,1,1,Popular),Popular),False,19.9
+LT-026,2026-05-10,2026-05,LT,Wolt,Arabia,2,1,(Default),(Default),False,0.0
+LT-026,2026-05-10,2026-05,LT,Wolt,Arabia,3,1,🍟  Fries: 2 × Regular Fries,🍟  Fries: 2 × Regular Fries,False,0.0
+LT-026,2026-05-10,2026-05,LT,Wolt,Arabia,4,1,🧄  Dips 1: Spicy Garlic,🧄  Dips 1: Spicy Garlic,False,0.0
+LT-026,2026-05-10,2026-05,LT,Wolt,Arabia,5,1,🧄  Dips 2: Spicy Garlic,🧄  Dips 2: Spicy Garlic,False,0.0
+LT-026,2026-05-10,2026-05,LT,Wolt,Arabia,6,1,🥤  Drinks 1: Pepsi,🥤  Drinks 1: Pepsi,False,0.0
+LT-026,2026-05-10,2026-05,LT,Wolt,Arabia,7,1,🥤  Drinks 2: Pepsi Max,🥤  Drinks 2: Pepsi Max,False,0.0
+LT-026,2026-05-10,2026-05,LT,Wolt,Arabia,8,1,Molasses,Molasses,False,0.0
+LT-026,2026-05-10,2026-05,LT,Wolt,Arabia,9,1,Spiciness: Medium spicy,Spiciness: Medium spicy,False,0.0
+LT-027,2026-05-20,2026-05,LT,Wolt,KFC (Kaunas),1,1,Hungry Hero Combo,Hungry Hero Combo,False,22.5
+LT-027,2026-05-20,2026-05,LT,Wolt,KFC (Kaunas),2,2,Texas sumuštinis,Texas sumuštinis,False,0.0
+LT-027,2026-05-20,2026-05,LT,Wolt,KFC (Kaunas),3,1,Vidutinė porcija bulvyčių,Vidutinė porcija bulvyčių,False,0.0
+LT-027,2026-05-20,2026-05,LT,Wolt,KFC (Kaunas),4,1,KFC Nuggets: 6 x KFC Nuggets,KFC Nuggets: 6 x KFC Nuggets,False,0.0
+LT-027,2026-05-20,2026-05,LT,Wolt,KFC (Kaunas),5,1,Supercharger mayo,Supercharger mayo,False,0.0
+LT-028,2026-05-28,2026-05,LT,Wolt,KFC (Kaunas),1,1,Hungry Hero Combo,Hungry Hero Combo,False,22.5
+LT-028,2026-05-28,2026-05,LT,Wolt,KFC (Kaunas),2,2,Texas sumuštinis,Texas sumuštinis,False,0.0
+LT-028,2026-05-28,2026-05,LT,Wolt,KFC (Kaunas),3,1,Vidutinė porcija bulvyčių,Vidutinė porcija bulvyčių,False,0.0
+LT-028,2026-05-28,2026-05,LT,Wolt,KFC (Kaunas),4,1,KFC Nuggets: 6 x KFC Nuggets,KFC Nuggets: 6 x KFC Nuggets,False,0.0
+LT-028,2026-05-28,2026-05,LT,Wolt,KFC (Kaunas),5,1,padažas,padažas,False,0.0
+LT-029,2026-06-07,2026-06,LT,Wolt,KFC (Kaunas),1,1,Remix kibirėlis,Remix kibirėlis,False,16.95
+LT-029,2026-06-07,2026-06,LT,Wolt,KFC (Kaunas),2,8,sparneliai,sparneliai,False,0.0
+LT-029,2026-06-07,2026-06,LT,Wolt,KFC (Kaunas),3,3,kulšelė,kulšelė,False,0.0
+LT-029,2026-06-07,2026-06,LT,Wolt,KFC (Kaunas),4,1,bulvyčių porcija,bulvyčių porcija,False,0.0
+LT-030,2026-06-11,2026-06,LT,Wolt,KFC (Kaunas),1,2,Hot & Crispy combo,Hot & Crispy combo,False,52.52
+LT-030,2026-06-11,2026-06,LT,Wolt,KFC (Kaunas),2,2,sparneliai,sparneliai,False,0.0
+LT-030,2026-06-11,2026-06,LT,Wolt,KFC (Kaunas),3,2,sumuštinis,sumuštinis,False,0.0
+LT-030,2026-06-11,2026-06,LT,Wolt,KFC (Kaunas),4,2,sumuštinis,sumuštinis,False,0.0
+LT-030,2026-06-11,2026-06,LT,Wolt,KFC (Kaunas),5,4,padažas,padažas,False,0.0
+LT-031,2026-06-29,2026-06,LT,Wolt,KFC (Kaunas),1,1,Hot & Crispy combo,Hot & Crispy combo,False,26.26
+LT-031,2026-06-29,2026-06,LT,Wolt,KFC (Kaunas),2,1,sparneliai,sparneliai,False,0.0
+LT-031,2026-06-29,2026-06,LT,Wolt,KFC (Kaunas),3,1,sumuštinis,sumuštinis,False,0.0
+LT-031,2026-06-29,2026-06,LT,Wolt,KFC (Kaunas),4,1,sumuštinis,sumuštinis,False,0.0
+LT-031,2026-06-29,2026-06,LT,Wolt,KFC (Kaunas),5,2,padažas,padažas,False,0.0
+TR-148,2026-10-07,2026-10,TR,Trendyol Go,Popeyes,1,1,Ekonomix Menü,Ekonomix Menü,False,515.0
+TR-149,2026-10-17,2026-10,TR,Trendyol Go,Maydonoz Döner,1,1,Algida Menüsü (Doritos'lu Maytako (Tavuk Dönerden),Algida Menüsü (Doritos'lu Maytako (Tavuk Dönerden),False,0.0
+TR-149,2026-10-17,2026-10,TR,Trendyol Go,Maydonoz Döner,2,1,Külah Patates Kızartması,Külah Patates Kızartması,False,0.0
+TR-150,2026-10-29,2026-10,TR,Trendyol Go,Subway,1,1,Teriyaki Tavuk Sandviç (30 cm.) Menü,Teriyaki Tavuk Sandviç (30 cm.) Menü,False,505.0
+TR-151,2026-10-30,2026-10,TR,Yemeksepeti,Pizza Bulls,1,1,"Medium Pizza, Boxed Drink, Soufflé Sauce","Medium Pizza, Boxed Drink, Soufflé Sauce",False,834.7
+TR-151,2026-10-30,2026-10,TR,Yemeksepeti,Pizza Bulls,2,1,Pizza Los Angeles (Medium),"Medium Pizza, Boxed Drink, Soufflé Sauce",True,0.0
+TR-151,2026-10-30,2026-10,TR,Yemeksepeti,Pizza Bulls,3,1,Coca-Cola (33 cl.),"Medium Pizza, Boxed Drink, Soufflé Sauce",True,0.0
+TR-151,2026-10-30,2026-10,TR,Yemeksepeti,Pizza Bulls,4,1,Chocolate Soufflé,"Medium Pizza, Boxed Drink, Soufflé Sauce",True,0.0
+TR-152,2026-11-16,2026-11,TR,Yemeksepeti,Popeyes,1,1,Special Offer Menu for 2 People,Special Offer Menu for 2 People,False,720.0
+TR-152,2026-11-16,2026-11,TR,Yemeksepeti,Popeyes,2,1,Popchicken,Special Offer Menu for 2 People,True,0.0
+TR-152,2026-11-16,2026-11,TR,Yemeksepeti,Popeyes,3,1,Popchicken,Special Offer Menu for 2 People,True,0.0
+TR-152,2026-11-16,2026-11,TR,Yemeksepeti,Popeyes,4,1,8-Piece Nuggets,Special Offer Menu for 2 People,True,0.0
+TR-152,2026-11-16,2026-11,TR,Yemeksepeti,Popeyes,5,1,2 Tenders (Boneless),Special Offer Menu for 2 People,True,0.0
+TR-152,2026-11-16,2026-11,TR,Yemeksepeti,Popeyes,6,1,4 pcs Onion Rings,Special Offer Menu for 2 People,True,0.0
+TR-152,2026-11-16,2026-11,TR,Yemeksepeti,Popeyes,7,1,French Fries (Large),Special Offer Menu for 2 People,True,0.0
+TR-152,2026-11-16,2026-11,TR,Yemeksepeti,Popeyes,8,1,Spicy Mayonnaise Sauce,Special Offer Menu for 2 People,True,0.0
+TR-152,2026-11-16,2026-11,TR,Yemeksepeti,Popeyes,9,1,Garlic Mayonnaise,Special Offer Menu for 2 People,True,0.0
+TR-152,2026-11-16,2026-11,TR,Yemeksepeti,Popeyes,10,1,Coca-Cola Zero Sugar (1 L.),Special Offer Menu for 2 People,True,0.0
+TR-152,2026-11-16,2026-11,TR,Yemeksepeti,Popeyes,11,1,4-Piece Nuggets,Special Offer Menu for 2 People,True,0.0
+TR-152,2026-11-16,2026-11,TR,Yemeksepeti,Popeyes,12,1,No Promotional Dessert,Special Offer Menu for 2 People,True,0.0
+TR-152,2026-11-16,2026-11,TR,Yemeksepeti,Popeyes,13,1,No Promotional Extra Drink,Special Offer Menu for 2 People,True,0.0
+TR-152,2026-11-16,2026-11,TR,Yemeksepeti,Popeyes,14,1,Promosyon Çanta İstemiyorum,Special Offer Menu for 2 People,True,0.0
