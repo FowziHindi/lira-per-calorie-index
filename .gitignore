@@ -1,0 +1,19 @@
+# Raw exports and PII (never commit raw email archives)
+data/raw/
+*.mbox
+*.zip
+*.eml
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
