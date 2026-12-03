@@ -14,7 +14,7 @@ from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-ZIP_PATH = REPO_ROOT.parent / "Project data" / "food apps.zip"
+ZIP_PATH = REPO_ROOT / "data" / "raw" / "food apps.zip"
 OUT_DIR = REPO_ROOT / "data" / "processed"
 
 PRICE_RE = re.compile(r"^(-?[\d.]+,\d{2})\s*TL$")
