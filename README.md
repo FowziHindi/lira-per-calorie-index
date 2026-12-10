@@ -3,7 +3,7 @@
 **Personal Food Delivery CPI, Coupon-Driven Adaptation, and Nutritional Purchasing Power in Istanbul (Dec 2023 - Dec 2026)**
 
 > **DSA 210 (Introduction to Data Science) Term Project — Sabanci University**
-> **Status:** Milestone 2 complete (external TUIK CPI & ECB FX benchmarks, live Dec 3, 2026 Yemeksepeti menu snapshot, and initial EDA notebook). Chain nutrition mapping and hypothesis testing follow in Milestones 3-4.
+> **Status:** Milestone 3 complete (sourced chain nutrition table for 7 Turkish chains, `orders_enriched.csv` joined with TUIK CPI and ECB FX). Statistical hypothesis testing, fixed-basket CPI modeling, and final presentation follow in Milestones 4-5.
 
 ## Motivation
 
@@ -37,7 +37,8 @@ Raw Gmail Takeout receipts (`data/raw/food apps.zip`) are gitignored and stay lo
 
 | Subset | Source | Coverage | Rows | Notes |
 | :--- | :--- | :--- | :---: | :--- |
-| Turkey Restaurant Orders | Yemeksepeti (`144`), Trendyol Go (`8`) | 2023-12-28 to 2026-11-16 | 152 orders / 1,352 items | `95.4%` from 7 chains; `77,541.20 TL` gross / `63,026.30 TL` net |
+| Turkey Restaurant Orders | Yemeksepeti (`144`), Trendyol Go (`8`) | 2023-12-28 to 2026-11-16 | 152 orders / 1,352 items | `96.1%` (`146/152`) mapped to 7 chains (`133` exact, `13` proxy); `77,541.20 TL` gross / `63,026.30 TL` net |
+| Chain Nutrition Reference | Official TR chain disclosures (`SOURCES.md`) | Dec 2026 snapshot | 98 canonical items | `kcal`, `protein_g`, `carbs_g`, `fat_g` across 7 chains; zero double-counting on combo leaves |
 | Lithuania Erasmus Orders | Wolt PDF receipts | 2026-01-29 to 2026-06-29 | 31 orders / 189 items | `28` restaurant + `3` grocery (`is_grocery=True`) |
 | Official TUIK CPI | OECD COICOP-2018 + TUIK Nov 2026 bulletin | 2023-11 to 2026-11 | 37 months | All-Items, Food (`CP01`), Restaurants (`CP11`), rebased `2023-12 = 100` |
 | ECB Exchange Rate | ECB SDMX (`EXR/M.TRY.EUR.SP00.A`) | 2023-11 to 2026-11 | 37 months | Monthly average `EUR/TRY` (`55.7288` in Nov 2026) |
@@ -52,13 +53,18 @@ lira-per-calorie-index/
 │   │   ├── current_menu_prices.csv
 │   │   ├── ecb_eur_try.csv
 │   │   └── tuik_cpi.csv
-│   └── processed/
-│       ├── orders.csv
-│       └── order_items.csv
+│   ├── processed/
+│   │   ├── order_items.csv
+│   │   ├── orders.csv
+│   │   └── orders_enriched.csv
+│   └── reference/
+│       ├── SOURCES.md
+│       └── chain_nutrition.csv
 ├── notebooks/
 │   └── 01_eda_orders.ipynb
 ├── scripts/
 │   ├── fetch_benchmarks.py
+│   ├── map_nutrition.py
 │   └── parse_receipts.py
 ├── .gitignore
 ├── requirements.txt
@@ -69,6 +75,6 @@ lira-per-calorie-index/
 
 - [x] **Milestone 1 (Nov 26):** Receipt ingestion, PII removal, reconciliation, and repository setup.
 - [x] **Milestone 2 (Dec 3):** Official TUIK CPI & ECB `EUR/TRY` benchmarks, live Dec 3 menu snapshot, and initial EDA notebook.
-- [ ] **Milestone 3 (Dec 8-11):** Sourced chain nutrition reference table (`kcal`, `protein_g`, `carbs_g`, `fat_g`) joined to `order_items.csv`.
+- [x] **Milestone 3 (Dec 10):** Sourced chain nutrition reference table (`kcal`, `protein_g`, `carbs_g`, `fat_g`) joined to `order_items.csv` (`orders_enriched.csv`, `146/152` TR orders mapped).
 - [ ] **Milestone 4 (Dec 14-25):** Fixed-basket CPI vs. TUIK, nutrition-per-lira & macro-shift tests, fee/voucher decomposition, and Erasmus EUR benchmark.
 - [ ] **Milestone 5 (Dec 28-31):** Final publication-grade figures, polished `README.md` presentation, and end-to-end audit.
