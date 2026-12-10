@@ -58,14 +58,14 @@ def html_lines(msg):
 
 
 def infer_tg_seller(items_text):
-    t = items_text.lower()
+    t = items_text.replace("İ", "i").replace("I", "ı").lower()
     if "teriyaki" in t or "sandviç (30 cm" in t:
         return "Subway"
     if "maytako" in t or "döner" in t:
         return "Maydonoz Döner"
-    if "benim ikilim" in t or "whopper" in t:
+    if "benim ikilim" in t or "maç menüsü" in t or "whopper" in t:
         return "Burger King"
-    if "ekonomix" in t or "maç menüsü" in t or "2 kişilik ekonomik" in t:
+    if "ekonomix" in t or "2 kişilik ekonomik" in t:
         return "Popeyes"
     return "Unknown"
 

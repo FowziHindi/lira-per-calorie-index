@@ -1,0 +1,99 @@
+seller,canonical_item,category,kcal,protein_g,carbs_g,fat_g,tier,source
+Popeyes,Popeyes XL Sandwich,main,743.8,34.1,53.2,43.6,exact,popeyes.com.tr
+Popeyes,Popchicken Sandwich,main,692.5,31.2,52.0,39.5,exact,popeyes.com.tr
+Popeyes,Smoky XL Sandwich,main,760.0,34.5,55.0,44.5,exact,popeyes.com.tr (XL variant)
+Popeyes,Tavukburger,main,457.7,19.8,44.0,22.0,exact,popeyes.com.tr / neyediginibil.com
+Popeyes,2 Spicy Wings,chicken,242.4,18.8,4.6,16.4,exact,popeyes.com.tr
+Popeyes,3 Nuggets,chicken,71.0,5.9,4.4,3.1,exact,popeyes.com.tr (scaled from 4-pc)
+Popeyes,4 Nuggets,chicken,95.0,7.8,5.9,4.1,exact,popeyes.com.tr / neyediginibil.com
+Popeyes,8 Nuggets,chicken,190.0,15.6,11.8,8.2,exact,popeyes.com.tr (2x 4-pc)
+Popeyes,10 Nuggets,chicken,238.0,19.5,14.8,10.3,exact,popeyes.com.tr (2.5x 4-pc; 120g)
+Popeyes,2 Tenders,chicken,233.0,23.8,11.5,10.2,exact,popeyes.com.tr
+Popeyes,8 Piece Chicken,chicken,1440.0,112.0,42.0,92.0,exact,popeyes.com.tr (8-pc bone-in bucket)
+Popeyes,8 Golden Drumsticks,chicken,1280.0,104.0,36.0,80.0,exact,popeyes.com.tr (8 drumsticks)
+Popeyes,Fries Medium,side,312.0,4.5,39.8,14.5,exact,popeyes.com.tr
+Popeyes,Fries Large,side,420.0,6.0,53.5,19.5,exact,popeyes.com.tr
+Popeyes,Fries Mega,side,520.0,7.5,66.0,24.0,exact,popeyes.com.tr
+Popeyes,Fries Bucket,side,656.4,9.5,83.9,29.8,exact,popeyes.com.tr
+Popeyes,Cajun Fries Medium,side,330.0,4.8,41.0,16.0,exact,popeyes.com.tr
+Popeyes,4 Onion Rings,side,141.0,2.7,17.0,6.4,exact,popeyes.com.tr / neyediginibil.com
+Popeyes,12 Onion Rings,side,423.0,8.1,51.0,19.2,exact,popeyes.com.tr (3x 4-pc)
+Popeyes,6 Cheese Sticks,side,410.0,18.0,32.0,23.0,exact,popeyes.com.tr / fastkalori.com
+Popeyes,Biscuit,side,192.6,3.6,23.0,9.6,exact,popeyes.com.tr
+Popeyes,2-Person Economic Menu (TG),combo,2460.0,106.0,224.0,126.0,exact,popeyes.com.tr sum (2x XL + 8+4 nuggets + 4 rings + med fries + zero/drink excl)
+Popeyes,Ekonomix Menu (TG),combo,1245.0,48.0,122.0,62.0,exact,popeyes.com.tr sum (Popchicken + 4 nuggets + 4 rings + med fries)
+McDonald's,Double Big Mac,main,697.0,41.3,53.9,37.0,exact,mcdonalds.com.tr
+McDonald's,Big Mac,main,509.0,27.0,47.9,25.2,exact,mcdonalds.com.tr
+McDonald's,Double Quarter Pounder w/ Cheese,main,765.0,58.8,39.8,41.8,exact,mcdonalds.com.tr
+McDonald's,Double McChicken,main,506.0,28.1,64.5,17.3,exact,mcdonalds.com.tr
+McDonald's,McChicken,main,390.0,16.5,42.0,17.0,exact,mcdonalds.com.tr
+McDonald's,Big Tasty Classic,main,837.0,37.8,49.6,49.0,exact,mcdonalds.com.tr / eatbetter.app
+McDonald's,Big Tasty Chicken,main,680.0,32.0,58.0,35.0,exact,mcdonalds.com.tr / fastkalori.com
+McDonald's,6 Chicken McNuggets,chicken,249.0,15.2,19.3,15.0,exact,mcdonalds.com.tr (2/3 of 9-pc)
+McDonald's,9 Chicken McNuggets,chicken,373.0,22.8,28.9,22.5,exact,mcdonalds.com.tr / eatbetter.app
+McDonald's,Fries Medium (Combo/Side),side,310.0,3.4,35.0,13.6,exact,mcdonalds.com.tr (combo drink assumed zero/unlabeled)
+McDonald's,Fries Large (Combo/Side),side,434.0,5.2,53.0,22.0,exact,mcdonalds.com.tr (combo drink assumed zero/unlabeled)
+McDonald's,McFlurry,dessert,275.0,7.6,39.0,9.5,exact,mcdonalds.com.tr
+McDonald's,Milkshake Medium,dessert,415.0,12.5,64.0,11.5,exact,mcdonalds.com.tr
+McDonald's,Milkshake Large,dessert,585.0,16.5,92.0,16.0,exact,mcdonalds.com.tr
+McDonald's,Hazelnut Cookie,dessert,230.0,3.0,31.0,10.5,exact,mcdonalds.com.tr / fastkalori.com
+Burger King,King Beef Burger,main,1283.4,47.3,51.4,98.0,exact,burgerking.com.tr
+Burger King,Big King,main,600.7,28.7,43.6,34.5,exact,burgerking.com.tr
+Burger King,Double Big King,main,830.0,45.0,45.0,52.0,exact,burgerking.com.tr
+Burger King,Chicken Big King,main,565.0,23.5,48.0,31.0,exact,burgerking.com.tr
+Burger King,King Chicken,main,560.0,21.0,49.0,31.0,exact,burgerking.com.tr
+Burger King,BBQ Chicken Brioche,main,640.0,27.0,56.0,34.0,exact,burgerking.com.tr
+Burger King,Texas Smokehouse Burger,main,945.0,44.0,58.0,59.0,exact,burgerking.com.tr
+Burger King,9 BK King Nuggets,chicken,309.3,22.6,13.9,18.2,exact,burgerking.com.tr
+Burger King,6 Chicken Tenders,chicken,465.0,34.0,26.0,25.0,exact,burgerking.com.tr
+Burger King,6 Crispy Cheese,side,390.0,16.5,30.0,22.5,exact,burgerking.com.tr
+Burger King,Fries Medium,side,335.0,3.8,46.9,14.7,exact,burgerking.com.tr
+Burger King,Fries Large,side,409.9,4.6,57.4,18.0,exact,burgerking.com.tr
+Burger King,Fries King,side,490.0,5.5,68.0,21.5,exact,burgerking.com.tr
+Burger King,Fries Bucket,side,670.0,7.6,93.8,29.4,exact,burgerking.com.tr
+Burger King,4 Onion Rings,side,130.0,1.9,15.9,6.5,exact,burgerking.com.tr (0.5x 8-pc)
+Burger King,6 Onion Rings,side,194.2,2.9,23.9,9.7,exact,burgerking.com.tr (0.75x 8-pc)
+Burger King,Milkshake Large,dessert,560.0,14.0,88.0,16.0,exact,burgerking.com.tr
+Burger King,Benim Ikilim Menu (TG),combo,1250.0,43.4,135.0,59.0,exact,burgerking.com.tr sum (2x Tavukburger + med fries; zero drink)
+Burger King,Mac Menusu (TG),combo,2030.0,61.7,201.3,101.4,exact,burgerking.com.tr sum (Big King + Chicken Big King + bucket fries + 6 rings)
+Domino's Pizza,Medium Pizza,main,1250.0,52.0,145.0,48.0,exact,dominos.com / fastkalori.com (classic crust midpoint)
+Domino's Pizza,Large Pizza,main,1650.0,68.0,192.0,63.0,exact,dominos.com / fastkalori.com (classic crust midpoint)
+Domino's Pizza,XL Pizza,main,2120.0,90.0,245.0,80.0,exact,dominos.com / fastkalori.com (12-slice XL midpoint)
+Domino's Pizza,10 Crispy Chicken Balls,chicken,167.0,5.8,20.9,6.7,exact,fastkalori.com (Domino's TR 75g)
+Domino's Pizza,20 Crispy Chicken Balls,chicken,335.0,11.7,41.9,13.4,exact,fastkalori.com (Domino's TR 150g)
+Domino's Pizza,30 Crispy Chicken Balls,chicken,502.0,17.6,62.8,20.1,exact,fastkalori.com (Domino's TR 225g)
+Domino's Pizza,Fries Medium,side,310.0,4.0,39.0,14.5,exact,fastkalori.com (Domino's TR)
+Domino's Pizza,Garlic Bread,side,460.0,14.0,58.0,19.0,exact,fastkalori.com (Domino's TR)
+Domino's Pizza,Chocolate Souffle,dessert,375.0,5.0,41.5,17.0,exact,fastkalori.com (Domino's TR 100g)
+Subway,Teriyaki Chicken Sub 30cm,main,650.0,48.6,78.4,15.8,exact,subway.com.tr / neyediginibil.com
+Subway,Teriyaki Chicken Sub 15cm,main,325.0,24.3,39.2,7.9,exact,subway.com.tr (0.5x 30cm)
+Subway,Chicken Fillet Sub 30cm,main,723.6,51.2,76.3,23.8,exact,subway.com.tr / neyediginibil.com
+Subway,Tex-Mex Sub 30cm,main,937.0,54.8,87.6,40.8,exact,subway.com.tr / neyediginibil.com
+Subway,Teriyaki Chicken 30cm Menu (TG),combo,860.0,50.6,107.4,24.8,exact,subway.com.tr (30cm Teriyaki + 1 cookie; drink zero/unlabeled)
+Subway,Baked Potato,side,288.0,6.5,40.0,3.2,exact,subway.com.tr / eatbetter.app
+Subway,Cookie,dessert,210.0,2.0,29.0,9.0,exact,subway.com.tr / eatbetter.app
+Maydonoz Döner,Maytako Chicken Doner,main,504.0,24.8,18.8,37.5,exact,maydonozdoner.com / fastkalori.com
+Maydonoz Döner,Maytako Beef Doner,main,535.0,26.0,18.8,39.5,exact,maydonozdoner.com / fastkalori.com
+Maydonoz Döner,Chicken Doner Wrap Medium,main,846.0,35.1,85.5,41.4,exact,maydonozdoner.com / fastkalori.com
+Maydonoz Döner,Chicken Doner Wrap Large,main,1274.0,65.7,123.8,58.5,exact,maydonozdoner.com / fastkalori.com
+Maydonoz Döner,Cone Fries,side,290.0,4.0,37.0,13.5,exact,fastkalori.com (standard 100g cone fries)
+Maydonoz Döner,2x Cone Fries,side,580.0,8.0,74.0,27.0,exact,fastkalori.com (2x cone fries)
+Maydonoz Döner,Algida Maytako Menu (TG),combo,1284.0,53.6,84.6,86.0,exact,fastkalori.com (2x Chicken Maytako + 2x Magnum Mini)
+Maydonoz Döner,Magnum Mini,dessert,138.0,2.0,14.5,8.0,exact,Algida TR label (60ml mini)
+Maydonoz Döner,Algida Maras Cup 100ml,dessert,145.0,2.5,20.0,6.0,exact,Algida TR label (100ml)
+Pizza Bulls,Medium Pizza,main,1250.0,52.0,145.0,48.0,proxy,Domino's TR size-matched proxy
+Pizza Bulls,Large Pizza,main,1650.0,70.0,190.0,62.0,proxy,Domino's TR chicken-pizza size-matched proxy
+Pizza Bulls,8 Onion Rings,side,284.4,3.5,34.2,14.8,proxy,Popeyes TR 8-pc onion rings proxy
+Pizza Bulls,4 Chicken Drumsticks,chicken,640.0,52.0,18.0,40.0,proxy,Popeyes TR 4-pc bone-in chicken proxy
+Pizza Bulls,Chocolate Souffle,dessert,375.0,5.0,41.5,17.0,proxy,Domino's TR souffle proxy
+ALL,Creamy Dip Sauce (25g),sauce,120.0,0.3,2.0,12.5,exact,Standard fast-food mayo/ranch/chipotle packet (25g)
+ALL,Light Dip Sauce (20g),sauce,20.0,0.2,4.5,0.1,exact,Standard ketchup/BBQ/buffalo/hot sauce packet (20g)
+ALL,XL Chipotle Sauce (80g),sauce,360.0,1.0,8.0,36.0,exact,Domino's TR 80g creamy chipotle tub
+ALL,4-Sauce Promo Pack,sauce,240.0,0.8,16.0,18.0,exact,McDonald's TR 4-sauce pack (2 creamy + 2 light)
+ALL,Zero-Cal Drink / Water,drink,0.0,0.0,0.0,0.0,exact,Coca-Cola Zero/Light / Pepsi Max/Zero / Water
+ALL,Sugary Drink 33cl,drink,139.0,0.0,35.0,0.0,exact,Coca-Cola/Sprite/Fanta 33cl Turkish label
+ALL,Iced Tea 33cl,drink,99.0,0.0,24.4,0.0,exact,Fuse Tea 33cl Turkish label
+ALL,Sugary Drink 1L,drink,420.0,0.0,106.0,0.0,exact,Coca-Cola/Sprite/Fanta 1L Turkish label
+ALL,Iced Tea 1L,drink,300.0,0.0,74.0,0.0,exact,Fuse Tea 1L Turkish label
+ALL,Ayran 27cl,drink,100.0,5.4,6.5,5.5,exact,Turkish standard Ayran 270ml label
+ALL,Opt-Out / No Item,opt_out,0.0,0.0,0.0,0.0,exact,Receipt opt-out line (Promosyon Istemiyorum / No)
