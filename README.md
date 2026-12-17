@@ -3,7 +3,7 @@
 **Personal Food Delivery CPI, Coupon-Driven Adaptation, and Nutritional Purchasing Power in Istanbul (Dec 2023 - Dec 2026)**
 
 > **DSA 210 (Introduction to Data Science) Term Project — Sabanci University**
-> **Status:** Milestone 3 complete (sourced chain nutrition table for 7 Turkish chains, `orders_enriched.csv` joined with TUIK CPI and ECB FX). Statistical hypothesis testing, fixed-basket CPI modeling, and final presentation follow in Milestones 4-5.
+> **Status:** Milestone 4 Part 1 complete (fixed-basket CPI vs. TUIK & nutrition-per-lira/voucher analysis notebooks). Fee decomposition, Erasmus EUR benchmark, and final visuals follow on Dec 24-31.
 
 ## Motivation
 
@@ -61,7 +61,9 @@ lira-per-calorie-index/
 │       ├── SOURCES.md
 │       └── chain_nutrition.csv
 ├── notebooks/
-│   └── 01_eda_orders.ipynb
+│   ├── 01_eda_orders.ipynb
+│   ├── 02_cpi_and_adaptation.ipynb
+│   └── 03_nutrition_per_lira.ipynb
 ├── scripts/
 │   ├── fetch_benchmarks.py
 │   ├── map_nutrition.py
@@ -76,5 +78,6 @@ lira-per-calorie-index/
 - [x] **Milestone 1 (Nov 26):** Receipt ingestion, PII removal, reconciliation, and repository setup.
 - [x] **Milestone 2 (Dec 3):** Official TUIK CPI & ECB `EUR/TRY` benchmarks, live Dec 3 menu snapshot, and initial EDA notebook.
 - [x] **Milestone 3 (Dec 10):** Sourced chain nutrition reference table (`kcal`, `protein_g`, `carbs_g`, `fat_g`) joined to `order_items.csv` (`orders_enriched.csv`, `146/152` TR orders mapped).
-- [ ] **Milestone 4 (Dec 14-25):** Fixed-basket CPI vs. TUIK, nutrition-per-lira & macro-shift tests, fee/voucher decomposition, and Erasmus EUR benchmark.
+- [x] **Milestone 4a (Dec 17):** Fixed-basket CPI vs. TUIK (`02_cpi_and_adaptation.ipynb`) and nutrition-per-lira & voucher macro-shift tests (`03_nutrition_per_lira.ipynb`).
+- [ ] **Milestone 4b (Dec 24):** Fee/voucher decomposition, Erasmus EUR benchmark (`04_fees_and_erasmus.ipynb`), and final hypothesis-test consolidation.
 - [ ] **Milestone 5 (Dec 28-31):** Final publication-grade figures, polished `README.md` presentation, and end-to-end audit.
