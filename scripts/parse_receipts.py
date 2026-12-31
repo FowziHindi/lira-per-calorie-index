@@ -340,6 +340,7 @@ def main():
         mb = mailbox.mbox(mbox_path)
         cancellations = []
         raw_orders = []
+        excluded_market = 0
 
         for msg in mb:
             su = dec(msg.get("Subject", "")).strip()
@@ -350,6 +351,10 @@ def main():
                 ).replace(tzinfo=None)
                 seller = "Popeyes" if "Popeyes" in su else ("Domino's Pizza" if "Domino" in su else "Unknown")
                 cancellations.append((dt, seller))
+            elif su == "Thanks for your order!":
+                seller = lines[lines.index("Seller:") + 1] if "Seller:" in lines else ""
+                assert "Yemeksepeti Market" in seller, f"Unexpected non-Market seller in 'Thanks for your order!': {seller}"
+                excluded_market += 1
             elif su == "Your order has been placed":
                 raw_orders.append(parse_yemeksepeti(msg, lines))
             elif "Yemek Siparişini Aldık" in su:
@@ -357,6 +362,7 @@ def main():
             elif su == "Purchase receipt":
                 raw_orders.append(parse_wolt(msg, lines))
         mb.close()
+        assert excluded_market == 28, f"Expected 28 excluded Yemeksepeti Market pickups, got {excluded_market}"
     finally:
         os.remove(mbox_path)
 
@@ -389,7 +395,6 @@ def main():
         orders_rows.append(
             {
                 "order_id": oid,
-                "order_datetime": dt.strftime("%Y-%m-%d %H:%M:%S"),
                 "order_date": dt.strftime("%Y-%m-%d"),
                 "year_month": dt.strftime("%Y-%m"),
                 "hour": dt.hour,

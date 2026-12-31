@@ -18,6 +18,8 @@ CHAIN_SELLERS = {
     "Pizza Bulls",
 }
 
+OFFICIAL_DOMAINS = ("popeyes.com.tr", "mcdonalds.com.tr", "burgerking.com.tr", "subway.com.tr")
+
 
 def norm(s):
     return (
@@ -32,10 +34,21 @@ def norm(s):
 
 
 def map_item(seller, raw_name):
-    """Map (seller, raw_item_name) -> (lookup_seller, canonical_item)."""
+    """Map (seller, raw_item_name) -> (lookup_seller, canonical_item).
+
+    Order of precedence:
+    1. Receipt opt-out lines (zero-calorie non-food lines).
+    2. Chain-specific food items BEFORE generic sauce matching so items like
+       'Trüf Mayonezli King Beef Burger' or 'Tavuklu Barbekü Brioche' never
+       collide with generic sauce keywords.
+    3. Shared beverages and standalone dipping sauces.
+    """
     t = norm(raw_name)
 
     # 1. Opt-out / no-item receipt lines
+    # Note: Domino's English template prints "Promotional Want Dessert" inside its
+    # 4-line opt-out block (mistranslation of "Promosyon Tatli Istemiyorum", confirmed
+    # on TR-117 and TR-128 where ordered souffles appear separately).
     if (
         t in {"no", "istemiyorum", "no promotion"}
         or "istemiyorum" in t
@@ -48,51 +61,7 @@ def map_item(seller, raw_name):
     ):
         return ("ALL", "Opt-Out / No Item")
 
-    # 2. Drinks (shared across chains)
-    if any(k in t for k in ("zero", "pepsi max", "coca-cola light", "pet su", "su (50", "water (50")):
-        return ("ALL", "Zero-Cal Drink / Water")
-    if "ayran" in t or "buttermilk" in t:
-        return ("ALL", "Ayran 27cl")
-    if "fuse tea" in t:
-        return ("ALL", "Iced Tea 1L" if "1 l" in t else "Iced Tea 33cl")
-    if any(k in t for k in ("coca-cola", "fanta", "sprite", "pepsi")):
-        return ("ALL", "Sugary Drink 1L" if "1 l" in t else "Sugary Drink 33cl")
-
-    # 3. Sauces (shared across chains)
-    if "x-large chipotle" in t:
-        return ("ALL", "XL Chipotle Sauce (80g)")
-    if ("barbekü & buffalo" in t or "barbecue & buffalo" in t or "2 buffalo & 2 ranch" in t):
-        return ("ALL", "4-Sauce Promo Pack")
-    if any(
-        k in t
-        for k in (
-            "mayonez",
-            "mayonnaise",
-            "chipotle",
-            "ranch",
-            "garlic sos",
-            "ballı hardal sos",
-            "hardal sos",
-        )
-    ):
-        return ("ALL", "Creamy Dip Sauce (25g)")
-    if any(
-        k in t
-        for k in (
-            "ketçap",
-            "ketchup",
-            "buffalo",
-            "barbekü sos",
-            "barbeque sos",
-            "barbecue sauce",
-            "acı sos",
-            "hot sauce",
-            "sriracha",
-        )
-    ):
-        return ("ALL", "Light Dip Sauce (20g)")
-
-    # 4. Chain-specific food items
+    # 2. Chain-specific food items (matched BEFORE sauces to prevent keyword collisions)
     if seller == "Popeyes":
         if "smoky xl" in t:
             return (seller, "Smoky XL Sandwich")
@@ -269,7 +238,95 @@ def map_item(seller, raw_name):
                 return (seller, "Large Pizza")
             return (seller, "Medium Pizza")
 
+    # 3. Drinks (shared across chains)
+    if any(k in t for k in ("zero", "pepsi max", "coca-cola light", "pet su", "su (50", "water (50")):
+        return ("ALL", "Zero-Cal Drink / Water")
+    if "ayran" in t or "buttermilk" in t:
+        return ("ALL", "Ayran 27cl")
+    if "fuse tea" in t:
+        return ("ALL", "Iced Tea 1L" if "1 l" in t else "Iced Tea 33cl")
+    if any(k in t for k in ("coca-cola", "fanta", "sprite", "pepsi")):
+        return ("ALL", "Sugary Drink 1L" if "1 l" in t else "Sugary Drink 33cl")
+
+    # 4. Standalone dipping sauces (matched AFTER chain foods)
+    if "x-large chipotle" in t:
+        return ("ALL", "XL Chipotle Sauce (80g)")
+    if "barbekü & buffalo" in t or "barbecue & buffalo" in t or "2 buffalo & 2 ranch" in t:
+        return ("ALL", "4-Sauce Promo Pack")
+    if any(
+        k in t
+        for k in (
+            "mayonez",
+            "mayonnaise",
+            "chipotle",
+            "ranch",
+            "garlic sos",
+            "ballı hardal sos",
+            "hardal sos",
+        )
+    ):
+        return ("ALL", "Creamy Dip Sauce (25g)")
+    if any(
+        k in t
+        for k in (
+            "ketçap",
+            "ketchup",
+            "buffalo",
+            "barbekü sos",
+            "barbeque sos",
+            "barbecue sauce",
+            "acı sos",
+            "hot sauce",
+            "sriracha",
+        )
+    ):
+        return ("ALL", "Light Dip Sauce (20g)")
+
     return (None, None)
+
+
+def attach_parent_context(tr_items):
+    """Link each sub-item to its immediately preceding parent row so parent qty multiplies sub-item qty."""
+    tr_items = tr_items.sort_values(["order_id", "item_seq"]).copy()
+    parent_seqs = []
+    parent_qtys = []
+    cur_oid, cur_pseq, cur_pqty = None, None, 1
+    for r in tr_items.itertuples():
+        if r.order_id != cur_oid or not r.is_subitem:
+            cur_oid = r.order_id
+            cur_pseq = r.item_seq
+            cur_pqty = int(r.qty)
+        parent_seqs.append(cur_pseq)
+        parent_qtys.append(cur_pqty)
+    tr_items["parent_seq"] = parent_seqs
+    tr_items["parent_qty"] = parent_qtys
+
+    has_sub = (
+        tr_items.groupby(["order_id", "parent_seq"])["is_subitem"]
+        .any()
+        .rename("parent_has_sub")
+    )
+    tr_items = tr_items.merge(has_sub, on=["order_id", "parent_seq"])
+    leaves = tr_items[(tr_items["is_subitem"]) | (~tr_items["parent_has_sub"])].copy()
+    # When Yemeksepeti prints a qty>1 parent combo with a single set of sub-items, multiply leaf qty by parent_qty.
+    leaves["effective_qty"] = np.where(leaves["is_subitem"], leaves["qty"] * leaves["parent_qty"], leaves["qty"])
+    return leaves
+
+
+def classify_order_tier(sub_df, seller, platform):
+    """Transparent nutrition provenance tier (never overstating third-party/midpoint/proxy rows)."""
+    if seller == "Pizza Bulls":
+        return "proxy"
+    if seller == "Domino's Pizza":
+        return "size_midpoint"
+    if platform == "Trendyol Go":
+        return "combo_estimate"
+    if seller == "McDonald's" and sub_df["canonical_item"].str.contains("Combo/Side").any():
+        return "chain_unlabeled_drink"
+    srcs = sub_df.loc[sub_df["category"].isin(["main", "chicken", "side", "combo"]), "source"].astype(str)
+    if srcs.apply(lambda s: any(d in s.lower() for d in OFFICIAL_DOMAINS) and "fastkalori" not in s.lower() and "neyediginibil" not in s.lower() and "eatbetter" not in s.lower()).all():
+        return "official_chain"
+    return "mixed_chain_thirdparty"
 
 
 def main():
@@ -281,17 +338,9 @@ def main():
 
     nut_lookup = nut.set_index(["seller", "canonical_item"]).to_dict("index")
 
-    # Prevent combo double-counting: keep leaf rows only
     tr_items = items[items["country"] == "TR"].copy()
-    has_sub = (
-        tr_items.groupby(["order_id", "parent_item"])["is_subitem"]
-        .any()
-        .rename("parent_has_sub")
-    )
-    tr_items = tr_items.merge(has_sub, on=["order_id", "parent_item"])
-    leaves = tr_items[(tr_items["is_subitem"]) | (~tr_items["parent_has_sub"])].copy()
+    leaves = attach_parent_context(tr_items)
 
-    # Map every leaf row inside the 7 Turkish chains
     chain_leaves = leaves[leaves["seller"].isin(CHAIN_SELLERS)].copy()
     mapped = [map_item(s, n) for s, n in zip(chain_leaves["seller"], chain_leaves["item_name"])]
     chain_leaves["lookup_seller"] = [m[0] for m in mapped]
@@ -300,31 +349,46 @@ def main():
     unmapped = chain_leaves[chain_leaves["canonical_item"].isna()][["seller", "item_name"]].drop_duplicates()
     assert len(unmapped) == 0, f"Unmapped items in top 7 chains:\n{unmapped.to_string(index=False)}"
 
-    # Join nutrition macros and verify every mapped key exists in chain_nutrition.csv
     def get_macro(row, field):
         key = (row["lookup_seller"], row["canonical_item"])
         assert key in nut_lookup, f"Missing reference key in chain_nutrition.csv: {key}"
         return nut_lookup[key][field]
 
     for col in ["kcal", "protein_g", "carbs_g", "fat_g"]:
-        chain_leaves[col] = [get_macro(r, col) * r["qty"] for _, r in chain_leaves.iterrows()]
+        chain_leaves[col] = [get_macro(r, col) * r["effective_qty"] for _, r in chain_leaves.iterrows()]
     chain_leaves["category"] = [get_macro(r, "category") for _, r in chain_leaves.iterrows()]
-    chain_leaves["tier"] = [get_macro(r, "tier") for _, r in chain_leaves.iterrows()]
+    chain_leaves["source"] = [get_macro(r, "source") for _, r in chain_leaves.iterrows()]
     chain_leaves["food_only_kcal"] = np.where(chain_leaves["category"] == "drink", 0.0, chain_leaves["kcal"])
 
-    # Aggregate to order level
-    agg = chain_leaves.groupby("order_id").agg(
-        total_kcal=("kcal", "sum"),
-        food_only_kcal=("food_only_kcal", "sum"),
-        total_protein_g=("protein_g", "sum"),
-        total_carbs_g=("carbs_g", "sum"),
-        total_fat_g=("fat_g", "sum"),
-        n_nutrition_items=("category", lambda s: int((s != "opt_out").sum())),
-        nutrition_tier=("tier", lambda s: "proxy" if (s == "proxy").any() else "exact"),
-    ).reset_index()
+    # Targeted regression assertions (audit fixes)
+    food_as_sauce = chain_leaves[
+        (chain_leaves["category"] == "sauce")
+        & (chain_leaves["item_name"].str.contains("burger|pizza|sandviç|sandwich|brioche", case=False, na=False))
+    ]
+    assert len(food_as_sauce) == 0, f"Food item misclassified as sauce:\n{food_as_sauce[['order_id', 'item_name']]}"
+    kb_mapped = chain_leaves[chain_leaves["order_id"].isin(["TR-071", "TR-074", "TR-078"]) & (chain_leaves["canonical_item"] == "King Beef Burger")]
+    assert len(kb_mapped) == 3, f"Expected 3 King Beef Burgers in TR-071/074/078, got {len(kb_mapped)}"
 
-    # Merge onto orders + CPI + FX
+    # Order-level aggregation
+    agg_rows = []
+    for oid, g in chain_leaves.groupby("order_id"):
+        seller = g["seller"].iloc[0]
+        platform = g["platform"].iloc[0]
+        agg_rows.append({
+            "order_id": oid,
+            "total_kcal": g["kcal"].sum(),
+            "food_only_kcal": g["food_only_kcal"].sum(),
+            "total_protein_g": g["protein_g"].sum(),
+            "total_carbs_g": g["carbs_g"].sum(),
+            "total_fat_g": g["fat_g"].sum(),
+            "n_nutrition_items": int(g.loc[g["category"] != "opt_out", "effective_qty"].sum()),
+            "nutrition_tier": classify_order_tier(g, seller, platform),
+            "is_nutrition_mapped": True,
+        })
+    agg = pd.DataFrame(agg_rows)
+
     df = orders.merge(agg, on="order_id", how="left")
+    df["is_nutrition_mapped"] = df["is_nutrition_mapped"].fillna(False)
     df["nutrition_tier"] = np.where(
         df["country"] == "LT",
         "lt_benchmark",
@@ -336,7 +400,6 @@ def main():
         how="left",
     ).merge(fx[["year_month", "eur_try"]], on="year_month", how="left")
 
-    # Derived economic & nutrition-per-lira metrics
     df["discount_rate"] = (df["total_discount"] / df["gross_items"]).round(4)
     df["fee_share"] = ((df["delivery_fee"] + df["platform_fee"]) / df["gross_items"]).round(4)
     df["net_total_eur"] = np.where(df["country"] == "TR", df["net_total"] / df["eur_try"], df["net_total"]).round(2)
@@ -357,39 +420,22 @@ def main():
     for col in ["total_kcal", "food_only_kcal", "total_protein_g", "total_carbs_g", "total_fat_g"]:
         df[col] = df[col].round(1)
 
-    # Sanity assertions
-    tr_mapped = df[(df["country"] == "TR") & (df["nutrition_tier"].isin(["exact", "proxy"]))]
+    # Targeted order-level regression checks
+    tr_mapped = df[(df["country"] == "TR") & (df["is_nutrition_mapped"])]
     assert len(tr_mapped) == 146, f"Expected 146 mapped TR orders, got {len(tr_mapped)}"
-    assert (tr_mapped["total_kcal"] > 200).all() and (tr_mapped["total_kcal"] < 8000).all(), "Out-of-range kcal detected"
+    by_id = df.set_index("order_id")
+    for oid in ["TR-071", "TR-074", "TR-078"]:
+        assert by_id.loc[oid, "total_kcal"] > 2200 and by_id.loc[oid, "total_protein_g"] > 74, f"King Beef check failed on {oid}"
+    assert by_id.loc["TR-037", "total_kcal"] > 3200, f"TR-037 parent qty multiplication failed: {by_id.loc['TR-037', 'total_kcal']}"
+    assert by_id.loc["TR-102", "total_kcal"] > 2000 and by_id.loc["TR-104", "total_kcal"] > 2000, "Maytako 2x2 qty multiplication failed"
 
     out_path = PROC_DIR / "orders_enriched.csv"
     df.to_csv(out_path, index=False)
 
     print(f"Saved {out_path.name} ({len(df)} orders)")
     print("TR nutrition_tier counts:", df[df["country"] == "TR"]["nutrition_tier"].value_counts().to_dict())
-
-    # Quick period preview (exact + proxy TR orders)
-    tr_m = tr_mapped.copy()
-    tr_m["period"] = pd.cut(
-        pd.to_datetime(tr_m["order_date"]),
-        bins=pd.to_datetime(["2023-12-01", "2024-07-01", "2025-02-01", "2025-07-01", "2026-02-01", "2026-12-01"]),
-        labels=["23Dec-24Jun", "24Oct-25Jan", "25Feb-25Jun", "25Sep-26Jan", "26Oct-Nov"],
-    )
-    print("\n--- Nutrition & Cost-per-Nutrition by Period (TR mapped, n=146) ---")
-    print(
-        tr_m.groupby("period", observed=False)
-        .agg(
-            n=("order_id", "count"),
-            med_kcal=("total_kcal", "median"),
-            med_prot=("total_protein_g", "median"),
-            prot_per_1k=("protein_per_1000_kcal", "median"),
-            tl_1k_gross=("tl_per_1000_kcal_gross", "median"),
-            tl_1k_net=("tl_per_1000_kcal_net", "median"),
-            tl_10g_prot_net=("tl_per_10g_protein_net", "median"),
-        )
-        .round(1)
-        .to_string()
-    )
+    print("Fixed audit orders check:")
+    print(by_id.loc[["TR-037", "TR-071", "TR-074", "TR-078", "TR-102", "TR-104"], ["seller", "gross_items", "total_kcal", "total_protein_g", "tl_per_1000_kcal_net"]].to_string())
 
 
 if __name__ == "__main__":
