@@ -120,9 +120,9 @@ def make_fig1_cpi(tr_nut, items, cpi):
     axes[1].scatter(m["idx_food"], m["med_tl1k_g"], color="#c53030", s=46, alpha=0.88, edgecolors="none")
     axes[1].scatter(m["idx_food"], m["med_tl1k_n"], color="#2b6cb0", marker="s", s=44, alpha=0.88, edgecolors="none")
     plot_ols_with_ci(axes[1], m["idx_food"], m["med_tl1k_g"], "#c53030",
-                     f"Gross TL/1k kcal (raw r={rg:.2f}; detrended r={rg_d:.2f}, p={pg_d:.3f})")
+                     f"Gross raw OLS line/CI (r={rg:.2f}; detrended r={rg_d:.2f}, p={pg_d:.3f})")
     plot_ols_with_ci(axes[1], m["idx_food"], m["med_tl1k_n"], "#2b6cb0",
-                     f"Net TL/1k kcal (raw r={rn:.2f}; detrended r={rn_d:.2f}, p={pn_d:.2f})")
+                     f"Net raw OLS line/CI (r={rn:.2f}; detrended r={rn_d:.2f}, p={pn_d:.2f})")
     axes[1].set_xlabel("Official TUIK Food CPI (Dec 2023 = 100)")
     axes[1].set_ylabel("Monthly Median TRY per 1,000 kcal (k=15 mos, n>=3)")
     axes[1].set_title("B. Suggestive Detrended Gross Co-Movement (Weakens at n>=5)")
@@ -202,9 +202,9 @@ def make_fig3_nutrition(tr_nut):
     axes[0].scatter(tr_nut["years"], tr_nut["tl_per_1000_kcal_gross"], alpha=0.35, s=20, color="#c53030", edgecolors="none")
     axes[0].scatter(tr_nut["years"], tr_nut["tl_per_1000_kcal_net"], alpha=0.50, s=20, color="#2b6cb0", edgecolors="none")
     plot_ols_with_ci(axes[0], tr_nut["years"], tr_nut["tl_per_1000_kcal_gross"], "#c53030",
-                     f"Gross: +{rg_val(tr_nut, 'tl_per_1000_kcal_gross'):.1f}/yr (Chain FE +{fe_cg['years']['coef']:.1f})")
+                     f"Gross raw line/CI: +{rg_val(tr_nut, 'tl_per_1000_kcal_gross'):.1f}/yr (Chain FE +{fe_cg['years']['coef']:.1f})")
     plot_ols_with_ci(axes[0], tr_nut["years"], tr_nut["tl_per_1000_kcal_net"], "#2b6cb0",
-                     f"Net: +{rg_val(tr_nut, 'tl_per_1000_kcal_net'):.1f}/yr (Chain FE +{fe_cn['years']['coef']:.1f})")
+                     f"Net raw line/CI: +{rg_val(tr_nut, 'tl_per_1000_kcal_net'):.1f}/yr (Chain FE +{fe_cn['years']['coef']:.1f})")
     axes[0].set_ylim(50, 620)
     axes[0].set_xlabel("Years Since Dec 28, 2023 (n=146 mapped TR)")
     axes[0].set_ylabel("TRY per 1,000 kcal")
@@ -215,9 +215,9 @@ def make_fig3_nutrition(tr_nut):
     axes[1].scatter(tr_nut["years"], tr_nut["tl_per_10g_protein_gross"], alpha=0.35, s=20, color="#dd6b20", edgecolors="none")
     axes[1].scatter(tr_nut["years"], tr_nut["tl_per_10g_protein_net"], alpha=0.50, s=20, color="#2f855a", edgecolors="none")
     plot_ols_with_ci(axes[1], tr_nut["years"], tr_nut["tl_per_10g_protein_gross"], "#dd6b20",
-                     f"Gross: +{rg_val(tr_nut, 'tl_per_10g_protein_gross'):.1f}/yr (Chain FE +{fe_pg['years']['coef']:.1f})")
+                     f"Gross raw line/CI: +{rg_val(tr_nut, 'tl_per_10g_protein_gross'):.1f}/yr (Chain FE +{fe_pg['years']['coef']:.1f})")
     plot_ols_with_ci(axes[1], tr_nut["years"], tr_nut["tl_per_10g_protein_net"], "#2f855a",
-                     f"Net: +{rg_val(tr_nut, 'tl_per_10g_protein_net'):.1f}/yr (Chain FE +{fe_pn['years']['coef']:.1f})")
+                     f"Net raw line/CI: +{rg_val(tr_nut, 'tl_per_10g_protein_net'):.1f}/yr (Chain FE +{fe_pn['years']['coef']:.1f})")
     axes[1].set_ylim(15, 160)
     axes[1].set_xlabel("Years Since Dec 28, 2023 (n=146 mapped TR)")
     axes[1].set_ylabel("TRY per 10g Protein")
@@ -280,7 +280,7 @@ def make_fig4_robustness(tr, tr_nut):
     axes[1].set_xticks(x)
     axes[1].set_xticklabels(xlabels, fontsize=8.1)
     axes[1].set_ylabel("Orders per Month")
-    axes[1].set_title(f"B. Ordering Frequency Dropped; Protein Density Flat (HC3 p={fe_all_p['years']['p']:.2f})")
+    axes[1].set_title("B. Active Ordering Frequency Dropped After Spring 2025")
     axes[1].legend(loc="upper right", fontsize=8.1)
     clean_axis(axes[1], hide_y=True)
     axes[1].yaxis.set_ticks([])
