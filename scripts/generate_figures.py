@@ -54,7 +54,7 @@ def make_fig1_cpi(tr_nut, items, cpi):
     """Fig 1: Repeat-item menu tracker vs matched-window TUIK CPI + detrended monthly correlation."""
     cpi_idx = cpi.set_index("year_month")
     specs = [
-        ("Popeyes", "Maxi XL Menü", "Popeyes Maxi XL\n(Dec 2023, 28 ord.)", 500.0, True),
+        ("Popeyes", "MAXI_XL", "Popeyes Maxi XL\n(Dec 2023, 29 ord.)", 500.0, True),
         ("Pizza Bulls", "Pizza Kentucky (Büyük)", "Pizza Bulls Kentucky L\n(Jun 2024, 4 ord.)", 759.9, True),
         ("McDonald's", "Double Big Mac™ Menü", "McDonald's Double Big Mac\n(Oct 2024, 14 ord.)", 640.0, True),
         ("Burger King", "Trüf Mayonezli King Beef Burger Menü", "Burger King King Beef\n(Apr 2025, 3 ord.)", 625.0, True),
@@ -63,7 +63,9 @@ def make_fig1_cpi(tr_nut, items, cpi):
     ]
     rows = []
     for seller, pat, label, live_p, exact in specs:
-        if pat == "2_PERSON":
+        if pat == "MAXI_XL":
+            sub = items[(items["seller"] == seller) & (items["item_name"].str.contains("^Maxi XL Men", case=False, na=False)) & (~items["is_subitem"]) & (items["line_price"] > 0)]
+        elif pat == "2_PERSON":
             sub = items[(items["seller"] == seller) & (items["item_name"].str.contains("2 Kişilik Ekonomik|2-Person Economic")) & (~items["is_subitem"]) & (items["line_price"] > 0)]
         elif pat == "SUBWAY":
             sub = items[(items["seller"] == seller) & (items["item_name"].str.contains("Teriyaki.*30 cm.*Menü")) & (~items["is_subitem"]) & (items["line_price"] > 0)]
@@ -193,7 +195,7 @@ def make_fig3_nutrition(tr_nut):
     axes[0].set_ylim(50, 620)
     axes[0].set_xlabel("Years Since Dec 28, 2023 (n=146 mapped TR)")
     axes[0].set_ylabel("TRY per 1,000 kcal")
-    axes[0].set_title("A. Calorie Cost: Gross vs. Net (+95% CI)")
+    axes[0].set_title("A. Calorie Cost: Raw OLS Lines (Chain FE in Legend)")
     axes[0].legend(loc="upper left", fontsize=7.9)
 
     # Panel B: TL / 10g protein
@@ -206,7 +208,7 @@ def make_fig3_nutrition(tr_nut):
     axes[1].set_ylim(15, 160)
     axes[1].set_xlabel("Years Since Dec 28, 2023 (n=146 mapped TR)")
     axes[1].set_ylabel("TRY per 10g Protein")
-    axes[1].set_title("B. Protein Cost: Gross vs. Net (+95% CI)")
+    axes[1].set_title("B. Protein Cost: Raw OLS Lines (Chain FE in Legend)")
     axes[1].legend(loc="upper left", fontsize=7.9)
 
     # Panel C: Within-Popeyes core window (eliminates chain confounding!)
@@ -265,7 +267,7 @@ def make_fig4_robustness(tr, tr_nut):
     axes[1].set_xticks(x)
     axes[1].set_xticklabels(xlabels, fontsize=8.1)
     axes[1].set_ylabel("Orders per Month")
-    axes[1].set_title(f"B. Ordering Frequency Dropped; Protein Density Flat (FE p={fe_all_p['years']['p']:.2f})")
+    axes[1].set_title(f"B. Ordering Frequency Dropped; Protein Density Flat (HC3 p={fe_all_p['years']['p']:.2f})")
     axes[1].legend(loc="upper right", fontsize=8.0)
     plt.tight_layout()
     fig.savefig(FIG_DIR / "fig4_meal_size_and_frequency.png", bbox_inches="tight")

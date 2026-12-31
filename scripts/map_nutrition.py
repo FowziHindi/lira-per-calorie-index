@@ -321,7 +321,7 @@ def classify_order_tier(sub_df, seller, platform):
         return "size_midpoint"
     if platform == "Trendyol Go":
         return "combo_estimate"
-    if seller == "McDonald's" and sub_df["canonical_item"].str.contains("Combo/Side").any():
+    if seller == "McDonald's" and sub_df["canonical_item"].str.contains("Combo/Side").any() and not (sub_df["category"] == "drink").any():
         return "chain_unlabeled_drink"
     srcs = sub_df.loc[sub_df["category"].isin(["main", "chicken", "side", "combo"]), "source"].astype(str)
     if srcs.apply(lambda s: any(d in s.lower() for d in OFFICIAL_DOMAINS) and "fastkalori" not in s.lower() and "neyediginibil" not in s.lower() and "eatbetter" not in s.lower()).all():
@@ -427,7 +427,11 @@ def main():
     for oid in ["TR-071", "TR-074", "TR-078"]:
         assert by_id.loc[oid, "total_kcal"] > 2200 and by_id.loc[oid, "total_protein_g"] > 74, f"King Beef check failed on {oid}"
     assert by_id.loc["TR-037", "total_kcal"] > 3200, f"TR-037 parent qty multiplication failed: {by_id.loc['TR-037', 'total_kcal']}"
-    assert by_id.loc["TR-102", "total_kcal"] > 2000 and by_id.loc["TR-104", "total_kcal"] > 2000, "Maytako 2x2 qty multiplication failed"
+    # Note on TR-102 & TR-104: TR-110 proves 1x "Maytako (Tavuk Donerden) 2 Adet" costs 220 TL
+    # and prints 2 subitems; TR-102 and TR-104 are qty=2 at 440 TL (2 packs x 2 = 4 Maytakos = 2,016 kcal).
+    assert by_id.loc["TR-102", "total_kcal"] == 2016.0 and by_id.loc["TR-104", "total_kcal"] == 2016.0, "Maytako 2x2 qty multiplication failed"
+    assert by_id.loc["TR-054", "nutrition_tier"] != "chain_unlabeled_drink", "TR-054 has explicit 1L Coca-Cola and must not be unlabeled drink"
+    assert (df["nutrition_tier"] == "chain_unlabeled_drink").sum() == 24, "Expected exactly 24 McDonald's unlabeled-drink orders"
 
     out_path = PROC_DIR / "orders_enriched.csv"
     df.to_csv(out_path, index=False)

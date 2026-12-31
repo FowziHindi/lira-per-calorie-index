@@ -10,7 +10,7 @@ PERIOD_BINS = pd.to_datetime(
 PERIOD_LABELS = ["23Dec-24Jun", "24Oct-25Jan", "25Feb-25Jun", "25Sep-26Jan", "26Oct-Nov"]
 PERIOD_LABELS_PLOT = ["Dec 23-\nJun 24", "Oct 24-\nJan 25", "Feb 25-\nJun 25", "Sep 25-\nJan 26", "Oct 26-\nNov 26"]
 
-# Strict non-outcome multi-person / multi-meal menu keywords (NEVER uses total_kcal threshold)
+# Strict non-outcome multi-person / multi-meal menu keywords (never uses total_kcal threshold)
 MULTI_ITEM_PATTERN = (
     r"2 Kişilik|2-Person|2 People|3 Orta Boy|2 Orta Boy|2 Medium|Maç Menüsü|8 Parça Tavuk|8 Adet Golden But"
 )
@@ -31,7 +31,7 @@ def load_project_tables(repo_root):
     tr["years"] = (tr["order_date"] - pd.Timestamp("2023-12-28")).dt.days / 365.25
     tr["has_voucher"] = (tr["total_discount"] > 0).astype(int)
 
-    # Non-outcome multi-person/multi-meal flag: explicit menu label OR qty>=2 parent combo OR >=2 main priced meals
+    # Non-outcome multi-person/multi-meal flag: explicit menu label OR >=2 main priced meals (>=150 TL)
     tr_p = items[(items["country"] == "TR") & (~items["is_subitem"]) & (items["line_price"] >= 150)].copy()
     kw_ids = set(tr_p[tr_p["item_name"].str.contains(MULTI_ITEM_PATTERN, case=False, na=False)]["order_id"])
     qty_ids = set(tr_p.groupby("order_id")["qty"].sum().loc[lambda s: s >= 2].index)
@@ -42,41 +42,53 @@ def load_project_tables(repo_root):
     return tr, tr_nut, lt_food, items, cpi, live
 
 
-def ols_with_chain_fe(df, y_col, x_col="years", fe_col="seller", extra_x=None):
-    """OLS regression of y_col on x_col (+ optional extra_x) with seller fixed effects."""
-    sub = df.dropna(subset=[y_col, x_col, fe_col] + (extra_x or [])).copy()
-    dummies = pd.get_dummies(sub[fe_col], drop_first=True, dtype=float)
-    X_cols = [x_col] + (extra_x or [])
-    X = pd.concat(
-        [pd.Series(1.0, index=sub.index, name="intercept"), sub[X_cols].astype(float), dummies],
-        axis=1,
-    )
+def ols_fe_hc3(df, y_col, x_cols, fe_cols=("seller",)):
+    """OLS with categorical fixed effects and HC3 heteroskedasticity-robust standard errors."""
+    if isinstance(x_cols, str):
+        x_cols = [x_cols]
+    fe_cols = list(fe_cols)
+    sub = df.dropna(subset=[y_col] + list(x_cols) + fe_cols).copy()
+    parts = [pd.Series(1.0, index=sub.index, name="intercept"), sub[x_cols].astype(float)]
+    for fc in fe_cols:
+        parts.append(pd.get_dummies(sub[fc].astype(str), prefix=fc, drop_first=True, dtype=float))
+    X = pd.concat(parts, axis=1)
     y = sub[y_col].astype(float).values
     Xm = X.values
     n, k = Xm.shape
     beta, _, _, _ = np.linalg.lstsq(Xm, y, rcond=None)
     resid = y - Xm @ beta
-    s2 = float((resid @ resid) / (n - k))
-    cov = s2 * np.linalg.pinv(Xm.T @ Xm)
-    se = np.sqrt(np.diag(cov))
+
+    # HC3 robust covariance: (X'X)^-1 X' diag(e_i^2 / (1 - h_ii)^2) X (X'X)^-1
+    xtx_inv = np.linalg.pinv(Xm.T @ Xm)
+    hat = np.sum((Xm @ xtx_inv) * Xm, axis=1)
+    scale = np.clip(1.0 - hat, 1e-4, None)
+    weights = (resid / scale) ** 2
+    cov_hc3 = xtx_inv @ (Xm.T * weights) @ Xm @ xtx_inv
+    se = np.sqrt(np.maximum(np.diag(cov_hc3), 1e-12))
+
+    df_resid = max(n - k, 1)
     t_stat = beta / se
-    p_vals = 2 * stats.t.sf(np.abs(t_stat), df=n - k)
+    p_vals = 2 * stats.t.sf(np.abs(t_stat), df=df_resid)
+    t_crit = stats.t.ppf(0.975, df_resid)
     ss_tot = float(((y - y.mean()) ** 2).sum())
     r2 = 1.0 - float(resid @ resid) / ss_tot if ss_tot > 0 else np.nan
-    out = {}
+
+    out = {"n": int(n), "df_resid": int(df_resid), "r2": float(r2)}
     for idx, col in enumerate(X.columns):
-        if col in X_cols:
+        if col in x_cols:
             out[col] = {
                 "coef": float(beta[idx]),
-                "se": float(se[idx]),
+                "se_hc3": float(se[idx]),
                 "t": float(t_stat[idx]),
                 "p": float(p_vals[idx]),
-                "ci95": (float(beta[idx] - stats.t.ppf(0.975, n - k) * se[idx]),
-                         float(beta[idx] + stats.t.ppf(0.975, n - k) * se[idx])),
+                "ci95": (float(beta[idx] - t_crit * se[idx]), float(beta[idx] + t_crit * se[idx])),
             }
-    out["n"] = int(n)
-    out["r2"] = float(r2)
     return out
+
+
+def ols_with_chain_fe(df, y_col, x_col="years", fe_col="seller", extra_x=None):
+    """Backward-compatible wrapper: Chain FE with optional linear covariates and HC3 robust SEs."""
+    return ols_fe_hc3(df, y_col, [x_col] + (extra_x or []), fe_cols=(fe_col,))
 
 
 def detrended_pearson(t_num, x, y):
@@ -88,7 +100,7 @@ def detrended_pearson(t_num, x, y):
 
 
 def period_activity_table(tr):
-    """Compute order rate using exact observed date spans and calendar month counts (zero magic constants)."""
+    """Compute order rate using exact observed date spans and calendar month counts."""
     rows = []
     for p in PERIOD_LABELS:
         sub = tr[tr["period"] == p]
